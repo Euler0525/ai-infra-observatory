@@ -1,189 +1,189 @@
 {
-  "updatedAt": "2026-12-08T07:49:39+00:00",
-  "attemptedAt": "2026-12-08T07:49:39+00:00",
-  "lastSuccessfulAt": "2026-12-08T07:49:39+00:00",
+  "updatedAt": "2026-12-08T07:52:11+00:00",
+  "attemptedAt": "2026-12-08T07:52:11+00:00",
+  "lastSuccessfulAt": "2026-12-08T07:52:11+00:00",
   "health": [
     {
       "id": "mlsys",
       "status": "ok",
       "count": 101,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-08T07:49:20+00:00"
+      "checkedAt": "2026-12-08T07:51:54+00:00"
     },
     {
       "id": "nips",
       "status": "ok",
-      "count": 6,
+      "count": 4,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-08T07:49:24+00:00"
+      "checkedAt": "2026-12-08T07:52:03+00:00"
     },
     {
       "id": "icml",
       "status": "ok",
       "count": 3,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-08T07:49:29+00:00"
+      "checkedAt": "2026-12-08T07:51:59+00:00"
     },
     {
       "id": "iclr",
       "status": "ok",
       "count": 206,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-08T07:49:20+00:00"
+      "checkedAt": "2026-12-08T07:51:54+00:00"
     },
     {
       "id": "sosp",
-      "status": "ok",
-      "count": 19,
-      "method": "Crossref fallback",
-      "checkedAt": "2026-12-08T07:49:25+00:00"
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-08T07:51:57+00:00"
     },
     {
       "id": "osdi",
       "status": "ok",
       "count": 25,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-08T07:49:24+00:00"
+      "checkedAt": "2026-12-08T07:51:55+00:00"
     },
     {
       "id": "nsdi",
       "status": "ok",
       "count": 18,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-08T07:49:29+00:00"
+      "checkedAt": "2026-12-08T07:51:59+00:00"
     },
     {
       "id": "eurosys",
-      "status": "ok",
-      "count": 19,
-      "method": "Crossref fallback",
-      "checkedAt": "2026-12-08T07:49:32+00:00"
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-08T07:52:00+00:00"
     },
     {
       "id": "usenix",
-      "status": "error",
-      "count": 0,
-      "error": "HTTPError",
-      "checkedAt": "2026-12-08T07:49:28+00:00"
+      "status": "ok",
+      "count": 7,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-08T07:52:04+00:00"
     },
     {
       "id": "asplos",
-      "status": "error",
-      "count": 0,
-      "error": "HTTPError",
-      "checkedAt": "2026-12-08T07:49:31+00:00"
+      "status": "ok",
+      "count": 14,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-08T07:52:05+00:00"
     },
     {
       "id": "isca",
-      "status": "ok",
-      "count": 5,
-      "method": "Crossref fallback",
-      "checkedAt": "2026-12-08T07:49:34+00:00"
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-08T07:52:03+00:00"
     },
     {
       "id": "micro",
-      "status": "ok",
-      "count": 22,
-      "method": "Crossref fallback",
-      "checkedAt": "2026-12-08T07:49:33+00:00"
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-08T07:52:06+00:00"
     },
     {
       "id": "hpca",
       "status": "ok",
-      "count": 18,
+      "count": 17,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-08T07:49:39+00:00"
+      "checkedAt": "2026-12-08T07:52:11+00:00"
     },
     {
       "id": "arxiv",
       "status": "ok",
       "count": 141,
       "method": "feed",
-      "checkedAt": "2026-12-08T07:49:34+00:00"
+      "checkedAt": "2026-12-08T07:52:06+00:00"
     },
     {
       "id": "nvidia",
       "status": "ok",
       "count": 39,
       "method": "feed",
-      "checkedAt": "2026-12-08T07:49:34+00:00"
+      "checkedAt": "2026-12-08T07:52:06+00:00"
     },
     {
       "id": "meta",
       "status": "ok",
       "count": 3,
       "method": "feed",
-      "checkedAt": "2026-12-08T07:49:34+00:00"
+      "checkedAt": "2026-12-08T07:52:06+00:00"
     },
     {
       "id": "google",
       "status": "ok",
       "count": 1,
       "method": "feed",
-      "checkedAt": "2026-12-08T07:49:35+00:00"
+      "checkedAt": "2026-12-08T07:52:06+00:00"
     },
     {
       "id": "pytorch",
       "status": "ok",
       "count": 5,
       "method": "feed",
-      "checkedAt": "2026-12-08T07:49:34+00:00"
+      "checkedAt": "2026-12-08T07:52:06+00:00"
     },
     {
       "id": "huggingface",
       "status": "ok",
       "count": 11,
       "method": "feed",
-      "checkedAt": "2026-12-08T07:49:34+00:00"
+      "checkedAt": "2026-12-08T07:52:06+00:00"
     },
     {
       "id": "vllm-blog",
       "status": "ok",
       "count": 8,
       "method": "blog",
-      "checkedAt": "2026-12-08T07:49:36+00:00"
+      "checkedAt": "2026-12-08T07:52:08+00:00"
     },
     {
       "id": "sglang-blog",
       "status": "error",
       "count": 0,
       "error": "ValueError",
-      "checkedAt": "2026-12-08T07:49:35+00:00"
+      "checkedAt": "2026-12-08T07:52:07+00:00"
     },
     {
       "id": "vllm-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-08T07:49:35+00:00"
+      "checkedAt": "2026-12-08T07:52:07+00:00"
     },
     {
       "id": "sglang-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-08T07:49:35+00:00"
+      "checkedAt": "2026-12-08T07:52:08+00:00"
     },
     {
       "id": "pytorch-releases",
       "status": "ok",
       "count": 14,
       "method": "release",
-      "checkedAt": "2026-12-08T07:49:36+00:00"
+      "checkedAt": "2026-12-08T07:52:08+00:00"
     },
     {
       "id": "triton-releases",
       "status": "ok",
       "count": 8,
       "method": "release",
-      "checkedAt": "2026-12-08T07:49:36+00:00"
+      "checkedAt": "2026-12-08T07:52:08+00:00"
     },
     {
       "id": "transformers-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-08T07:49:36+00:00"
+      "checkedAt": "2026-12-08T07:52:08+00:00"
     }
   ],
   "articles": [
@@ -4293,6 +4293,40 @@
       "summaryOrigin": "source_excerpt"
     },
     {
+      "id": "6c877945cfb2caa0",
+      "title": "Automatic History Matching of Strain Data Using Machine Learning and Markov Chain Monte Carlo: Comparative Study of Two Wells in the Delaware Basin",
+      "url": "https://doi.org/10.2118/234174-ms",
+      "publishedAt": "2026-10-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:52:04+00:00",
+      "source": "ATC",
+      "sourceId": "usenix",
+      "type": "paper",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Abstract Fiber-measured strain can infer fracture geometry and cluster-level production profiles, enabling completion design optimization and improved production. This study develops a machine learning-assisted Markov Chain Monte Carlo (MCMC) workflow for automated history matching strain measured by Rayleigh Frequency Shift Distributed Strain Sensing (RFS-DSS). The workflow is demonstrated on two comparable wells (B4H and 3H) in Delaware Basin t",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "723d6f3c10352c97",
+      "title": "A History-Response-Conditioned FiLM-CNN and Transfer Learning–Based Approach for Pressure Transient Analysis of Multiphase Fractured Horizontal Wells",
+      "url": "https://doi.org/10.2118/234142-ms",
+      "publishedAt": "2026-10-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:52:04+00:00",
+      "source": "ATC",
+      "sourceId": "usenix",
+      "type": "paper",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Abstract Pressure-transient responses of fractured horizontal wells under multiphase-flow conditions are jointly affected by phase behavior, relative permeability, saturation distribution, and fracture conductivity, resulting in complex pressure and pressure-derivative signatures. Conventional numerical simulation is computationally expensive, whereas direct deep-learning training is constrained by the limited availability of multiphase samples. ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
       "id": "edd4d617d60c88a1",
       "title": "Integrated Drilling–Production Optimization Framework Using Reinforcement Learning and Digital Twin Simulation",
       "url": "https://doi.org/10.2118/233862-ms",
@@ -6134,6 +6168,22 @@
       ],
       "summary": "PyTorch 2.11.0 Release Notes - [Highlights](highlights) - [Backwards Incompatible Changes](backwards-incompatible-changes) - [Deprecations](deprecations) - [New Features](new-features) - [Improvements](improvements) - [Bug fixes](bug-fixes) - [Performance](performance) - [Documentation](documentation) - [Developers](developers) - [Security](security) Highlights Added Support for Differentiable Collectives for Distributed Training FlexAttention no",
       "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "96c14e5e3440e405",
+      "title": "PF-LLM: L arge L anguage M odel Hinted Hardware P re f etching",
+      "url": "https://doi.org/10.1145/3779212.3790202",
+      "publishedAt": "2026-03-22",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:52:05+00:00",
+      "source": "ASPLOS",
+      "sourceId": "asplos",
+      "type": "paper",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
     },
     {
       "id": "9f3c7fc973426c89",
@@ -13963,6 +14013,39 @@
       "summaryOrigin": "metadata"
     },
     {
+      "id": "15eb973cb5cd0298",
+      "title": "K lotski : Efficient Mixture-of-Expert Inference via Expert-Aware Multi-Batch Pipeline",
+      "url": "https://doi.org/10.1145/3676641.3716261",
+      "publishedAt": "2025-03-30",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:52:05+00:00",
+      "source": "ASPLOS",
+      "sourceId": "asplos",
+      "type": "paper",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "577813bb73cd5a10",
+      "title": "OS2G: A High-Performance DPU Offloading Architecture for GPU-based Deep Learning with Object Storage",
+      "url": "https://doi.org/10.1145/3676641.3716265",
+      "publishedAt": "2025-03-30",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:52:05+00:00",
+      "source": "ASPLOS",
+      "sourceId": "asplos",
+      "type": "paper",
+      "topics": [
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
       "id": "e46fba5e38a917aa",
       "title": "CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion",
       "url": "https://doi.org/10.1145/3689031.3696098",
@@ -14372,6 +14455,23 @@
       "type": "blog",
       "topics": [
         "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "07bdc4effa9c45c8",
+      "title": "DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency",
+      "url": "https://doi.org/10.1109/hpca61900.2025.00102",
+      "publishedAt": "2025-03-01",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:52:11+00:00",
+      "source": "HPCA",
+      "sourceId": "hpca",
+      "type": "paper",
+      "topics": [
+        "推理与服务",
+        "集群与网络"
       ],
       "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
       "summaryOrigin": "metadata"
