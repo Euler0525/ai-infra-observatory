@@ -1,0 +1,374 @@
+[
+  {
+    "id": "mlsys",
+    "name": "MLSys",
+    "url": "https://mlsys.org/",
+    "indexUrl": "https://proceedings.mlsys.org/",
+    "kind": "dblp",
+    "key": "mlsys",
+    "type": "paper",
+    "group": "机器学习系统",
+    "description": "机器学习系统与软硬件协同设计",
+    "crossref": "Machine Learning and Systems",
+    "venueAliases": [
+      "Machine Learning and Systems",
+      "MLSys"
+    ],
+    "infraOnly": true
+  },
+  {
+    "id": "nips",
+    "name": "NeurIPS",
+    "url": "https://neurips.cc/",
+    "indexUrl": "https://proceedings.neurips.cc/",
+    "kind": "dblp",
+    "key": "nips",
+    "type": "paper",
+    "group": "机器学习系统",
+    "description": "高效训练、推理与机器学习研究",
+    "crossref": "Advances in Neural Information Processing Systems",
+    "venueAliases": [
+      "Neural Information Processing",
+      "NeurIPS"
+    ],
+    "infraOnly": false
+  },
+  {
+    "id": "icml",
+    "name": "ICML",
+    "url": "https://icml.cc/",
+    "indexUrl": "https://proceedings.mlr.press/",
+    "kind": "dblp",
+    "key": "icml",
+    "type": "paper",
+    "group": "机器学习系统",
+    "description": "机器学习方法与计算效率",
+    "crossref": "International Conference on Machine Learning",
+    "venueAliases": [
+      "International Conference on Machine Learning",
+      "ICML"
+    ],
+    "infraOnly": false
+  },
+  {
+    "id": "iclr",
+    "name": "ICLR",
+    "url": "https://iclr.cc/",
+    "indexUrl": "https://openreview.net/group?id=ICLR.cc/2026/Conference",
+    "kind": "dblp",
+    "key": "iclr",
+    "type": "paper",
+    "group": "机器学习系统",
+    "description": "表征学习、大模型与高效计算",
+    "crossref": "International Conference on Learning Representations",
+    "venueAliases": [
+      "Learning Representations",
+      "ICLR"
+    ],
+    "infraOnly": false
+  },
+  {
+    "id": "sosp",
+    "name": "SOSP",
+    "url": "https://sigops.org/s/conferences/sosp/2026/",
+    "indexUrl": "https://dblp.org/db/conf/sosp/sosp2026.html",
+    "kind": "dblp",
+    "key": "sosp",
+    "type": "paper",
+    "group": "系统与网络",
+    "description": "操作系统、分布式系统与 AI 服务",
+    "crossref": "Symposium on Operating Systems Principles",
+    "venueAliases": [
+      "Operating Systems Principles",
+      "SOSP"
+    ],
+    "infraOnly": false
+  },
+  {
+    "id": "osdi",
+    "name": "OSDI",
+    "url": "https://www.usenix.org/conference/osdi26",
+    "indexUrl": "https://www.usenix.org/conference/osdi26/technical-sessions",
+    "kind": "dblp",
+    "key": "osdi",
+    "type": "paper",
+    "group": "系统与网络",
+    "description": "系统架构与大规模模型训练服务",
+    "crossref": "Operating Systems Design and Implementation",
+    "venueAliases": [
+      "Operating Systems Design and Implementation",
+      "OSDI"
+    ],
+    "infraOnly": false
+  },
+  {
+    "id": "nsdi",
+    "name": "NSDI",
+    "url": "https://www.usenix.org/conference/nsdi26",
+    "indexUrl": "https://www.usenix.org/conference/nsdi26/technical-sessions",
+    "kind": "dblp",
+    "key": "nsdi",
+    "type": "paper",
+    "group": "系统与网络",
+    "description": "数据中心网络、RDMA 与集群调度",
+    "crossref": "Networked Systems Design and Implementation",
+    "venueAliases": [
+      "Networked Systems Design and Implementation",
+      "NSDI"
+    ],
+    "infraOnly": false
+  },
+  {
+    "id": "eurosys",
+    "name": "EuroSys",
+    "url": "https://www.eurosys.org/",
+    "indexUrl": "https://dblp.org/db/conf/eurosys/index.html",
+    "kind": "dblp",
+    "key": "eurosys",
+    "type": "paper",
+    "group": "系统与网络",
+    "description": "云系统、资源管理与 AI 基础设施",
+    "crossref": "European Conference on Computer Systems",
+    "venueAliases": [
+      "European Conference on Computer Systems",
+      "EuroSys"
+    ],
+    "infraOnly": false
+  },
+  {
+    "id": "usenix",
+    "name": "ATC",
+    "url": "https://atc.sigops.org/2026/",
+    "indexUrl": "https://atc.sigops.org/2026/accepted.html",
+    "kind": "dblp",
+    "key": "usenix",
+    "type": "paper",
+    "group": "系统与网络",
+    "description": "系统工程；2026 年由 ACM SIGOPS 继续举办",
+    "crossref": "Annual Technical Conference",
+    "venueAliases": [
+      "Annual Technical Conference",
+      "USENIX ATC"
+    ],
+    "infraOnly": false
+  },
+  {
+    "id": "asplos",
+    "name": "ASPLOS",
+    "url": "https://www.asplos-conference.org/asplos2026/index.html",
+    "indexUrl": "https://www.asplos-conference.org/asplos2026/program/",
+    "kind": "dblp",
+    "key": "asplos",
+    "type": "paper",
+    "group": "体系结构",
+    "description": "编译器、操作系统和体系结构协同",
+    "crossref": "Architectural Support for Programming Languages and Operating Systems",
+    "venueAliases": [
+      "Architectural Support for Programming Languages",
+      "ASPLOS"
+    ],
+    "infraOnly": false
+  },
+  {
+    "id": "isca",
+    "name": "ISCA",
+    "url": "https://www.iscaconf.org/isca2026/index.php",
+    "indexUrl": "https://dblp.org/db/conf/isca/index.html",
+    "kind": "dblp",
+    "key": "isca",
+    "type": "paper",
+    "group": "体系结构",
+    "description": "计算机体系结构与 AI 加速器",
+    "crossref": "International Symposium on Computer Architecture",
+    "venueAliases": [
+      "Symposium on Computer Architecture",
+      "ISCA"
+    ],
+    "infraOnly": false
+  },
+  {
+    "id": "micro",
+    "name": "MICRO",
+    "url": "https://microarch.org/micro59/",
+    "indexUrl": "https://microarch.org/micro59/program/",
+    "kind": "dblp",
+    "key": "micro",
+    "type": "paper",
+    "group": "体系结构",
+    "description": "微架构、指令与底层优化",
+    "crossref": "International Symposium on Microarchitecture",
+    "venueAliases": [
+      "Microarchitecture",
+      "MICRO"
+    ],
+    "infraOnly": false
+  },
+  {
+    "id": "hpca",
+    "name": "HPCA",
+    "url": "https://2026.hpca-conf.org/",
+    "indexUrl": "https://2026.hpca-conf.org/track/hpca-2026-main-conference",
+    "kind": "dblp",
+    "key": "hpca",
+    "type": "paper",
+    "group": "体系结构",
+    "description": "高性能异构计算系统与硬件设计",
+    "crossref": "High Performance Computer Architecture",
+    "venueAliases": [
+      "High Performance Computer Architecture",
+      "HPCA"
+    ],
+    "infraOnly": false
+  },
+  {
+    "id": "arxiv",
+    "name": "arXiv",
+    "url": "https://arxiv.org/",
+    "kind": "feed",
+    "feed": "https://rss.arxiv.org/rss/cs.DC+cs.LG+cs.AR+cs.PF",
+    "type": "preprint",
+    "group": "预印本",
+    "description": "cs.DC / cs.LG / cs.AR / cs.PF，按 AI Infra 相关主题筛选"
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA Developer Blog",
+    "url": "https://developer.nvidia.com/blog/",
+    "kind": "feed",
+    "feed": "https://developer.nvidia.com/blog/feed/",
+    "type": "blog",
+    "group": "工业界与社区",
+    "description": "GPU 性能、CUDA、TensorRT 与软硬件优化"
+  },
+  {
+    "id": "meta",
+    "name": "Meta Engineering",
+    "url": "https://engineering.fb.com/",
+    "kind": "feed",
+    "feed": "https://engineering.fb.com/feed/",
+    "type": "blog",
+    "group": "工业界与社区",
+    "description": "训练基础设施、分布式系统与数据中心"
+  },
+  {
+    "id": "google",
+    "name": "Google Research",
+    "url": "https://research.google/blog/",
+    "kind": "feed",
+    "feed": "https://research.google/blog/rss/",
+    "type": "blog",
+    "group": "工业界与社区",
+    "description": "TPU、机器学习系统与规模化研究"
+  },
+  {
+    "id": "pytorch",
+    "name": "PyTorch Blog",
+    "url": "https://pytorch.org/blog/",
+    "kind": "feed",
+    "feed": "https://pytorch.org/blog/feed/",
+    "type": "blog",
+    "group": "工业界与社区",
+    "description": "PyTorch 编译、分布式训练与生态进展"
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/blog",
+    "kind": "feed",
+    "feed": "https://huggingface.co/blog/feed.xml",
+    "type": "blog",
+    "group": "工业界与社区",
+    "description": "推理部署、量化和开源工具实践"
+  },
+  {
+    "id": "vllm-blog",
+    "name": "vLLM Blog",
+    "url": "https://vllm.ai/blog",
+    "kind": "blog",
+    "linkPattern": "/blog/\\d{4}-\\d{2}-\\d{2}-",
+    "type": "blog",
+    "group": "工业界与社区",
+    "description": "高吞吐推理、KV Cache 与生产服务优化",
+    "infraOnly": true
+  },
+  {
+    "id": "sglang-blog",
+    "name": "LMSYS / SGLang Blog",
+    "url": "https://www.lmsys.org/blog/",
+    "kind": "blog",
+    "linkPattern": "/blog/\\d{4}-\\d{2}-\\d{2}-",
+    "type": "blog",
+    "group": "工业界与社区",
+    "description": "SGLang 架构、推理工程与大规模部署"
+  },
+  {
+    "id": "vllm-releases",
+    "name": "vLLM",
+    "repo": "vllm-project/vllm",
+    "url": "https://github.com/vllm-project/vllm/releases",
+    "kind": "release",
+    "type": "release",
+    "group": "开源 Release Notes",
+    "description": "vLLM 正式版本发布记录；排除草稿和预发布版本",
+    "infraOnly": true,
+    "topics": [
+      "推理与服务"
+    ]
+  },
+  {
+    "id": "sglang-releases",
+    "name": "SGLang",
+    "repo": "sgl-project/sglang",
+    "url": "https://github.com/sgl-project/sglang/releases",
+    "kind": "release",
+    "type": "release",
+    "group": "开源 Release Notes",
+    "description": "SGLang 正式版本发布记录；排除草稿和预发布版本",
+    "infraOnly": true,
+    "topics": [
+      "推理与服务"
+    ]
+  },
+  {
+    "id": "pytorch-releases",
+    "name": "PyTorch",
+    "repo": "pytorch/pytorch",
+    "url": "https://github.com/pytorch/pytorch/releases",
+    "kind": "release",
+    "type": "release",
+    "group": "开源 Release Notes",
+    "description": "PyTorch 正式版本发布记录；排除草稿和预发布版本",
+    "infraOnly": true,
+    "topics": [
+      "分布式训练"
+    ]
+  },
+  {
+    "id": "triton-releases",
+    "name": "Triton",
+    "repo": "triton-lang/triton",
+    "url": "https://github.com/triton-lang/triton/releases",
+    "kind": "release",
+    "type": "release",
+    "group": "开源 Release Notes",
+    "description": "Triton 正式版本发布记录；排除草稿和预发布版本",
+    "infraOnly": true,
+    "topics": [
+      "编译器与算子"
+    ]
+  },
+  {
+    "id": "transformers-releases",
+    "name": "Transformers",
+    "repo": "huggingface/transformers",
+    "url": "https://github.com/huggingface/transformers/releases",
+    "kind": "release",
+    "type": "release",
+    "group": "开源 Release Notes",
+    "description": "Transformers 正式版本发布记录；排除草稿和预发布版本",
+    "infraOnly": true,
+    "topics": [
+      "推理与服务"
+    ]
+  }
+]

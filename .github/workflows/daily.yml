@@ -1,0 +1,116 @@
+name: Daily observatory
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['README.md', 'docs/**']
+  schedule:
+    - cron: '0 1 * * *' # 09:00 Asia/Shanghai; GitHub may delay scheduled runs.
+  workflow_dispatch:
+    inputs:
+      send_email:
+        description: 'Send the daily edition through Brevo (requires configured secrets)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: observatory-production
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      mail_ready: ${{ steps.mail-config.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Collect source updates
+        id: collect
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/collect.py
+      - name: Preserve the collected data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/feed.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update AI Infra observations [skip ci]'
+            git push
+          fi
+      - name: Build site
+        env:
+          BREVO_FORM_URL: ${{ vars.BREVO_FORM_URL }}
+        run: python scripts/build.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - name: Check email configuration
+        id: mail-config
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_LIST_ID: ${{ secrets.BREVO_LIST_ID }}
+          BREVO_SENDER_EMAIL: ${{ secrets.BREVO_SENDER_EMAIL }}
+        run: |
+          if [ -n "$BREVO_API_KEY" ] && [ -n "$BREVO_LIST_ID" ] && [ -n "$BREVO_SENDER_EMAIL" ]; then
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'ready=false' >> "$GITHUB_OUTPUT"
+            echo '### Email is not enabled' >> "$GITHUB_STEP_SUMMARY"
+            echo 'Configure BREVO_API_KEY, BREVO_LIST_ID and BREVO_SENDER_EMAIL in repository secrets.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Source health report
+        env:
+          COLLECTION_RESULT: ${{ steps.collect.outcome }}
+        run: |
+          python - <<'PY'
+          import json, os
+          data = json.load(open('data/feed.json'))
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as report:
+              report.write('\n### Source health\n\n')
+              for source in data.get('health', []):
+                  report.write(f"- {source['id']}: {source['status']} ({source['count']})\n")
+              if os.environ['COLLECTION_RESULT'] != 'success':
+                  report.write('\nCollection failed; existing content has been preserved.\n')
+          PY
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+  newsletter:
+    needs: [update, deploy]
+    if: needs.update.outputs.mail_ready == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.send_email))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Send confirmed subscribers their daily edition
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_LIST_ID: ${{ secrets.BREVO_LIST_ID }}
+          BREVO_SENDER_EMAIL: ${{ secrets.BREVO_SENDER_EMAIL }}
+        run: python scripts/newsletter.py --send

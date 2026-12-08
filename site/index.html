@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="追踪 AI Infra 前沿研究与工程进展。每日更新，长期置顶里程碑。">
+  <meta name="theme-color" content="#122b27"><title>Infra Observatory · AI Infra 观测站</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="AI Infra 日报" href="feed.xml">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#feed"><span class="brand-icon">i<span>o</span></span><span>INFRA<br><b>OBSERVATORY</b></span></a>
+    <div class="side-caption">研究与工程的交汇处</div>
+    <nav aria-label="主导航"><a href="#feed" data-view="feed" class="nav active"><span>◫</span>每日动态</a><a href="#milestones" data-view="milestones" class="nav"><span>◇</span>里程碑研究</a><a href="#sources" data-view="sources" class="nav"><span>◎</span>会议与来源</a><a href="#saved" data-view="saved" class="nav"><span>▱</span>我的收藏 <small id="saved-count">0</small></a></nav>
+    <div class="side-label">关注的研究方向 <button id="edit-topics" aria-label="编辑主题订阅">＋</button></div><div id="sidebar-topics"></div>
+    <div class="sidebar-bottom"><div class="daily-label"><span class="signal-dot"></span>每日自动观测</div><p>北京时间 09:00<br>由 GitHub Actions 驱动</p><a id="repo-link" href="https://github.com/Euler0525/ai-infra-observatory" target="_blank" rel="noopener noreferrer">GitHub 开源仓库 ↗</a></div>
+  </aside>
+  <div class="shell"><header class="topbar"><span class="breadcrumb">AI 基础设施 <span>/</span> <b id="breadcrumb-view">每日动态</b></span><div class="top-actions"><a href="feed.xml" class="rss-link">RSS</a><button class="button primary" id="subscribe-top">订阅日报</button></div></header>
+    <main id="main"><section class="hero"><div><div class="eyebrow">THE SYSTEMS BEHIND INTELLIGENCE</div><h1>看见智能背后的<span>每一次进步。</span></h1><p>从 GPU 集群到每一个算子，追踪值得关注的研究与工程实践。</p><div class="hero-meta"><span class="signal-dot"></span><span id="updated-at">正在读取观测数据…</span><span class="meta-divider"></span><span>原始来源 · 持续积累</span></div></div><div class="hero-art" aria-hidden="true"><div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div><div class="chip">AI<span>INFRA</span></div><span class="art-label label-a">COMPUTE</span><span class="art-label label-b">SYSTEMS</span><span class="art-label label-c">RESEARCH</span><i class="node n1"></i><i class="node n2"></i><i class="node n3"></i></div></section>
+      <section class="stats" aria-label="观测站统计"><div><strong id="stat-articles">—</strong><span>收录动态</span></div><div><strong id="stat-conferences">13</strong><span>核心会议</span></div><div><strong id="stat-milestones">—</strong><span>里程碑研究</span></div><div><strong id="stat-sources">—</strong><span>观测来源</span></div></section>
+      <section id="pinned-section" class="pinned-section"><div class="section-title"><h2><span class="pin-icon">⌖</span> 站在巨人的肩上</h2><span class="small-label">里程碑 · 长期置顶</span><a href="#milestones">查看全部</a></div><div id="pinned-grid" class="pinned-grid"></div></section>
+      <section class="content-section"><div class="section-title"><h2 id="section-heading">最新动态</h2><span class="small-label" id="section-subtitle">把注意力留给真正重要的进展</span><button class="text-button" id="follow-toggle" aria-pressed="false">只看已订阅</button></div>
+        <div class="toolbar"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="搜索论文、项目、关键词…" aria-label="搜索论文、项目和关键词"><kbd>/</kbd></label><select id="source-filter" aria-label="筛选来源类型"><option value="all">全部来源</option><option value="paper">会议论文</option><option value="preprint">arXiv 预印本</option><option value="blog">技术博客</option><option value="release">开源发布</option></select><select id="sort" aria-label="排序"><option value="recent">最新发表</option><option value="discovered">最新收录</option></select></div>
+        <div class="topic-tabs" id="topic-tabs" aria-label="研究方向筛选"></div><div class="result-meta" id="result-meta"></div><div id="article-list" aria-live="polite"></div><button class="button load-more" id="load-more" hidden>加载更多</button>
+      </section>
+      <section class="newsletter-banner"><div><div class="eyebrow">LESS NOISE. MORE SIGNAL.</div><h2>每天一封，把前沿留在收件箱。</h2><p>研究动态、开源进展与值得重读的经典。随时可以退订。</p></div><button id="subscribe-bottom" class="button primary">管理我的订阅</button></section>
+      <footer><span>INFRA OBSERVATORY <span class="footer-dot">·</span> 为构建者而观测</span><span>论文归属以原始出版页为准 <a href="#sources">来源与采集状态</a></span></footer>
+    </main>
+  </div>
+  <dialog id="subscribe-dialog"><form method="dialog"><button class="dialog-close" aria-label="关闭">×</button></form><div class="eyebrow">YOUR PERSONAL OBSERVATORY</div><h2>订阅你关心的进展</h2><p>选择研究方向，在“只看已订阅”中集中阅读。偏好保存在当前浏览器。</p><div id="subscription-options" class="subscription-options"></div><button id="save-subscriptions" class="button primary full">保存站内订阅</button><div class="email-section"><h3>邮件日报</h3><p id="email-description">每天汇总全站重点动态。通过邮件确认订阅，也可一键退订。</p><a id="brevo-form" class="button secondary full" target="_blank" rel="noopener noreferrer" hidden>登记邮箱并订阅</a><p id="email-pending" class="notice" hidden>邮件订阅尚未开放。你现在可以使用站内主题订阅与 RSS。</p></div></dialog>
+  <dialog id="detail-dialog"><form method="dialog"><button class="dialog-close" aria-label="关闭">×</button></form><div id="detail-content"></div></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body></html>

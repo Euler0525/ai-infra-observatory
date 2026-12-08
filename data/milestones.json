@@ -1,0 +1,132 @@
+[
+  {
+    "id": "flashattention",
+    "title": "FlashAttention",
+    "year": 2022,
+    "venue": "NeurIPS 2022 · Main Conference",
+    "url": "https://proceedings.neurips.cc/paper/2022/hash/67d57c32e20fd0a7a302cb81d36e40d5-Abstract-Conference.html",
+    "summary": "通过分块与 IO 感知减少 HBM 和片上 SRAM 之间的数据移动，重新定义精确注意力的实现方式。",
+    "topics": [
+      "编译器与算子"
+    ],
+    "why": "理解现代 Attention Kernel 与长上下文效率的基础。",
+    "pinned": true
+  },
+  {
+    "id": "pagedattention",
+    "title": "vLLM / PagedAttention",
+    "year": 2023,
+    "venue": "SOSP 2023",
+    "url": "https://doi.org/10.1145/3600006.3613165",
+    "summary": "借鉴虚拟内存分页管理 KV Cache，减少碎片并支持跨请求共享，提高可批处理请求数量。",
+    "topics": [
+      "推理与服务"
+    ],
+    "why": "现代大模型高吞吐服务的关键设计。",
+    "pinned": true
+  },
+  {
+    "id": "zero",
+    "title": "ZeRO",
+    "year": 2020,
+    "venue": "SC 2020",
+    "url": "https://doi.org/10.1109/SC41405.2020.00024",
+    "summary": "将优化器状态、梯度和参数分片，减少数据并行训练中的显存冗余。",
+    "topics": [
+      "分布式训练"
+    ],
+    "why": "DeepSpeed ZeRO 与现代分片数据并行的重要基础。",
+    "pinned": true
+  },
+  {
+    "id": "megatron-lm",
+    "title": "Megatron-LM",
+    "year": 2019,
+    "venue": "arXiv 2019 · 原始论文",
+    "url": "https://arxiv.org/abs/1909.08053",
+    "summary": "通过 Transformer 层内张量并行，将大模型矩阵运算分布到多张 GPU，控制必要的通信。",
+    "topics": [
+      "分布式训练"
+    ],
+    "why": "理解 Tensor Parallelism 与大规模 Transformer 训练的基础；原始论文不应标为 OSDI/SOSP。",
+    "pinned": true
+  },
+  {
+    "id": "alpa",
+    "title": "Alpa",
+    "year": 2022,
+    "venue": "OSDI 2022",
+    "url": "https://www.usenix.org/conference/osdi22/presentation/zheng-lianmin",
+    "summary": "将算子内并行与算子间并行分层搜索，自动为模型和集群生成分布式执行计划。",
+    "topics": [
+      "分布式训练"
+    ],
+    "why": "自动并行与编译驱动的分布式训练代表性系统。",
+    "pinned": true
+  },
+  {
+    "id": "orca",
+    "title": "Orca",
+    "year": 2022,
+    "venue": "OSDI 2022",
+    "url": "https://www.usenix.org/conference/osdi22/presentation/yu",
+    "summary": "引入迭代级调度与选择性批处理，让生成请求在每个 token 迭代重新组成批次。",
+    "topics": [
+      "推理与服务"
+    ],
+    "why": "理解持续批处理与 LLM 服务调度的重要起点。",
+    "pinned": true
+  },
+  {
+    "id": "tvm",
+    "title": "TVM",
+    "year": 2018,
+    "venue": "OSDI 2018",
+    "url": "https://www.usenix.org/conference/osdi18/presentation/chen",
+    "summary": "联动计算图与算子优化，结合学习式代价模型，在不同硬件后端自动搜索高效实现。",
+    "topics": [
+      "编译器与算子"
+    ],
+    "why": "深度学习编译器与性能可移植性的代表工作。",
+    "pinned": true
+  },
+  {
+    "id": "gshard",
+    "title": "GShard",
+    "year": 2021,
+    "venue": "ICLR 2021",
+    "url": "https://research.google/pubs/gshard-scaling-giant-models-with-conditional-computation-and-automatic-sharding/",
+    "summary": "用轻量分片标注与 XLA 编译扩展支持大型 MoE 模型，把条件计算和自动分片结合。",
+    "topics": [
+      "分布式训练"
+    ],
+    "why": "理解稀疏专家模型、SPMD 编译与大规模分片的关键工作。",
+    "pinned": true
+  },
+  {
+    "id": "sglang",
+    "title": "SGLang / RadixAttention",
+    "year": 2024,
+    "venue": "NeurIPS 2024 · Main Conference",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/724be4472168f31ba1c9ac630f15dec8-Abstract-Conference.html",
+    "summary": "协同设计语言模型程序前端与运行时，利用 RadixAttention 重用 KV Cache，并加速结构化生成。",
+    "topics": [
+      "推理与服务"
+    ],
+    "why": "将多轮调用和程序级执行模式纳入推理系统优化。",
+    "pinned": true
+  },
+  {
+    "id": "triton",
+    "title": "Triton",
+    "year": 2019,
+    "venue": "MAPL 2019 · PLDI Workshop",
+    "url": "https://pldi19.sigplan.org/details/mapl-2019-papers/1/Triton-An-Intermediate-Language-and-Compiler-for-Tiled-Neural-Network-Computations",
+    "summary": "以 tile 为核心的语言和中间表示，自动完成部分 GPU 低层优化，降低自定义高性能算子的开发成本。",
+    "topics": [
+      "编译器与算子"
+    ],
+    "why": "现代 GPU Kernel 开发的重要抽象；原始论文为 MAPL workshop，而非 PLDI 主会。",
+    "pinned": true
+  }
+]

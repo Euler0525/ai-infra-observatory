@@ -1,0 +1,194 @@
+{
+  "updatedAt": "2026-12-08T07:39:43+00:00",
+  "lastSuccessfulAt": "2026-12-08T07:39:43+00:00",
+  "health": [],
+  "articles": [
+    {
+      "id": "vllm-sleep-20261207",
+      "title": "vLLM 休眠优化：为训练释放几乎整张 GPU",
+      "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+      "source": "vLLM",
+      "summary": "团队在 DeepSeek-V4.1-Flash 的 GB300 实验中，将休眠时每卡残留显存从 16,730 MiB 降至 3 MiB，以便训练器复用 GPU。部分单机能力已合入主分支，DP+EP 与跨机方案仍依赖补丁，应区分已发布能力与实验结果。",
+      "publishedAt": "2026-12-07",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:39:43+00:00",
+      "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "why": "值得关注 RL rollout 与训练共置时的显存回收、CUDA checkpoint 和通信资源恢复。",
+      "curated": true,
+      "summaryOrigin": "editorial"
+    },
+    {
+      "id": "sglang-v1-20261204",
+      "title": "SGLang v1.0：推理框架进入兼容性优先阶段",
+      "url": "https://www.lmsys.org/blog/2026-12-04-sglang-v1",
+      "source": "LMSYS / SGLang",
+      "summary": "v1.0 整合 v0.5 系列的缓存、投机解码和分离式服务能力，并明确弃用与配置校验规则。Rust 路由器成为统一路由入口，但 Rust 服务栈仍属实验功能，升级还需检查被移除的配置与网关能力差异。",
+      "publishedAt": "2026-12-04",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:39:43+00:00",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "why": "生产部署应重点阅读破坏性变更、路由器迁移和管理接口鉴权变化。",
+      "curated": true,
+      "summaryOrigin": "editorial"
+    },
+    {
+      "id": "nvidia-tfu-20261204",
+      "title": "NVIDIA 提出 TFU：用遥测观察 GPU 集群计算效率",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+      "source": "NVIDIA Developer Blog",
+      "summary": "Tensor Flop Utilization 将 Tensor Core 活动率与时钟比例结合，避免为每个模型重新推导 FLOPs 公式。该指标适合集群级筛查，但包含重计算等工作，仍需结合 tokens/s、步时与模型质量判断优化效果。",
+      "publishedAt": "2026-12-04",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:39:43+00:00",
+      "type": "blog",
+      "topics": [
+        "集群与网络"
+      ],
+      "why": "为大规模异构工作负载提供统一的效率观察入口，同时避免将 GPU 忙碌率误当有效训练效率。",
+      "curated": true,
+      "summaryOrigin": "editorial"
+    },
+    {
+      "id": "vllm-router-20261202",
+      "title": "vLLM Semantic Router v0.5：统一决策与可追溯路由",
+      "url": "https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release",
+      "source": "vLLM",
+      "summary": "Ariadne 用统一决策模型处理路由判断，并由 Router 直接提供 API 服务，减少对 Envoy 的依赖。版本增加面向 Agent 的接入和路由证据记录，属于需要迁移配置的破坏性更新。",
+      "publishedAt": "2026-12-02",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:39:43+00:00",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "why": "关注多模型服务中的成本归因、策略执行与请求路径可解释性。",
+      "curated": true,
+      "summaryOrigin": "editorial"
+    },
+    {
+      "id": "aws-vera-rubin-20261201",
+      "title": "NVIDIA 与 AWS 宣布 Vera Rubin EC2 实例正式可用",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "source": "NVIDIA",
+      "summary": "NVIDIA 宣布基于 Vera Rubin 平台的 Amazon EC2 P7 UltraServers 与实例进入正式可用阶段。发布同时涉及推理、数据处理和机器人软件集成，具体资源可用区域与实例配置应以 AWS 文档为准。",
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:39:43+00:00",
+      "type": "release",
+      "topics": [
+        "硬件架构"
+      ],
+      "why": "硬件供给落地会影响新一代训练和推理系统的部署选择。",
+      "curated": true,
+      "summaryOrigin": "editorial"
+    },
+    {
+      "id": "vllm-suffix-20261130",
+      "title": "vLLM 将无草稿模型的 Suffix Decoding 搬到 GPU",
+      "url": "https://vllm.ai/blog/2026-11-30-suffix-decoding-mrv2",
+      "source": "vLLM",
+      "summary": "vLLM v0.34.0 在 Model Runner V2 内提供 GPU 原生后缀解码，通过历史输出检索候选 token，无需独立草稿模型。新实现消除提议路径的主机同步，支持异步调度，并在官方测试中改善高并发吞吐。",
+      "publishedAt": "2026-11-30",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:39:43+00:00",
+      "type": "blog",
+      "topics": [
+        "编译器与算子"
+      ],
+      "why": "适合关注代码编辑、结构化输出与 RL rollout 等重复模式较强的工作负载。",
+      "curated": true,
+      "summaryOrigin": "editorial"
+    },
+    {
+      "id": "vllm-nvme-kv-20261123",
+      "title": "MoRI UMBP：把 Agent KV 缓存池放到 NVMe",
+      "url": "https://vllm.ai/blog/2026-11-23-skip-the-dram-tier",
+      "source": "vLLM / AMD",
+      "summary": "团队使用 AMD MI355X、vLLM 与 MoRI UMBP 测试 NVMe KV 缓存池，在所测 Kimi-K3 场景下与同容量 DRAM 池的吞吐差距保持在 1% 内。方案依赖异步加载隐藏 I/O 延迟，SSD 写入寿命与缓存保留时间仍是容量规划的重要约束。",
+      "publishedAt": "2026-11-23",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:39:43+00:00",
+      "type": "blog",
+      "topics": [
+        "集群与网络"
+      ],
+      "why": "展示长会话推理中缓存容量、命中率与存储成本之间的系统权衡。",
+      "curated": true,
+      "summaryOrigin": "editorial"
+    },
+    {
+      "id": "isomoe-2611.27604",
+      "title": "IsoMoE：保持输出一致性的 CPU–GPU 混合 MoE 推理",
+      "url": "https://arxiv.org/abs/2611.27604",
+      "source": "arXiv · cs.DC",
+      "summary": "IsoMoE 让 GPU 专家算子逐位复现 CPU 算术，使专家在 CPU 与 GPU 间重新放置时不改变贪心解码输出。论文结合无损 12-bit 专家布局与双微批流水线，在三个 MoE 模型上报告一致输出和平均 1.26 倍解码加速；目前应标为预印本。",
+      "publishedAt": "2026-11-20",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:39:43+00:00",
+      "type": "preprint",
+      "topics": [
+        "推理与服务"
+      ],
+      "why": "将异构推理的正确性与内存带宽优化放在同一设计中讨论。",
+      "curated": true,
+      "summaryOrigin": "editorial"
+    },
+    {
+      "id": "tpu-sync-20261109",
+      "title": "TPU Sync 开源：统一 KV 缓存与权重传输路径",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/introducing-tpu-sync-fast-kv-cache-and-weight-transfer-on-tpu",
+      "source": "Google Cloud",
+      "summary": "TPU Sync 通过保持 TPU 原生布局的异步 DMA，在 HBM、主机内存和网络之间移动 KV 缓存与模型权重。它对接 vLLM、SGLang 与 llm-d，RL 传输和部分存储分层仍带有实验性标记。",
+      "publishedAt": "2026-11-09",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:39:43+00:00",
+      "type": "release",
+      "topics": [
+        "集群与网络"
+      ],
+      "why": "关注分离式推理与 RL 的状态移动瓶颈，以及数据传输和计算重叠。",
+      "curated": true,
+      "summaryOrigin": "editorial"
+    },
+    {
+      "id": "cloud-pathways-20261109",
+      "title": "Cloud Pathways 在 GKE 正式可用",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/cloud-pathways-a-distributed-ml-runtime-is-ga",
+      "source": "Google Cloud",
+      "summary": "Cloud Pathways 以单控制器运行时统一编排多个 TPU slice，并支持弹性训练、主机内存快照与交互式执行。GKE 版本已正式可用，面向 Slurm 的 Cluster Director 集成仍为预览。",
+      "publishedAt": "2026-11-09",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:39:43+00:00",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "why": "为大规模 JAX 训练与异构多程序工作流提供更统一的资源编排。",
+      "curated": true,
+      "summaryOrigin": "editorial"
+    },
+    {
+      "id": "pytorch-215-20261028",
+      "title": "PyTorch 2.15：通信后端、FSDP2 与低精度算子更新",
+      "url": "https://pytorch.org/blog/pytorch-2-15-release-blog/",
+      "source": "PyTorch",
+      "summary": "2.15 将重写的 NCCL 后端设为默认，并加入 NIXL 单边传输、FSDP2 与流水并行的内存和通信控制。版本同时优化 Blackwell NVFP4 解码与多平台支持，若依赖不稳定 API，应逐项检查版本说明。",
+      "publishedAt": "2026-10-28",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:39:43+00:00",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "why": "影响训练通信、故障诊断与编译后算子的基础框架更新。",
+      "curated": true,
+      "summaryOrigin": "editorial"
+    }
+  ]
+}
