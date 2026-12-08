@@ -1,5 +1,6 @@
 """Build the GitHub Pages artifact and an RSS feed without dependencies."""
 import json
+import hashlib
 import os
 import shutil
 import xml.etree.ElementTree as ET
@@ -20,6 +21,15 @@ def build():
     config["brevoFormUrl"] = os.environ.get("BREVO_FORM_URL") or config.get("brevoFormUrl", "")
     config["siteUrl"] = (os.environ.get("PUBLIC_SITE_URL") or config["siteUrl"]).rstrip("/") + "/"
     (dist / "config.json").write_text(json.dumps(config, ensure_ascii=False), encoding="utf-8")
+    # Version both assets and JSON URLs so each daily deployment has fresh data,
+    # even when a browser/CDN still has yesterday's asset cache.
+    fingerprint = hashlib.sha256(b''.join((dist / p).read_bytes() for p in ['app.js', 'style.css', 'data/feed.json', 'config.json'])).hexdigest()[:12]
+    app = dist / 'app.js'
+    app.write_text(app.read_text(encoding='utf-8').replace('fetch(url)', f'fetch(url + "?v={fingerprint}", {{cache:"no-cache"}})'), encoding='utf-8')
+    app.rename(dist / f'app.{fingerprint}.js')
+    (dist / 'style.css').rename(dist / f'style.{fingerprint}.css')
+    index = dist / 'index.html'
+    index.write_text(index.read_text(encoding='utf-8').replace('src="app.js"', f'src="app.{fingerprint}.js"').replace('href="style.css"', f'href="style.{fingerprint}.css"'), encoding='utf-8')
     (dist / ".nojekyll").touch()
     data = json.loads((ROOT / "data/feed.json").read_text(encoding="utf-8"))
     rss = ET.Element("rss", version="2.0")
