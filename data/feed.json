@@ -1,8 +1,223 @@
 {
-  "updatedAt": "2026-12-08T07:39:43+00:00",
-  "lastSuccessfulAt": "2026-12-08T07:39:43+00:00",
-  "health": [],
+  "updatedAt": "2026-12-08T07:41:31+00:00",
+  "lastSuccessfulAt": "2026-12-08T07:41:31+00:00",
+  "health": [
+    {
+      "id": "mlsys",
+      "status": "ok",
+      "count": 0,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-08T07:41:18+00:00"
+    },
+    {
+      "id": "nips",
+      "status": "ok",
+      "count": 0,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-08T07:41:14+00:00"
+    },
+    {
+      "id": "icml",
+      "status": "ok",
+      "count": 0,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-08T07:41:13+00:00"
+    },
+    {
+      "id": "iclr",
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-08T07:41:09+00:00"
+    },
+    {
+      "id": "sosp",
+      "status": "ok",
+      "count": 0,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-08T07:41:22+00:00"
+    },
+    {
+      "id": "osdi",
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-08T07:41:16+00:00"
+    },
+    {
+      "id": "nsdi",
+      "status": "ok",
+      "count": 0,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-08T07:41:20+00:00"
+    },
+    {
+      "id": "eurosys",
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-08T07:41:19+00:00"
+    },
+    {
+      "id": "usenix",
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-08T07:41:22+00:00"
+    },
+    {
+      "id": "asplos",
+      "status": "ok",
+      "count": 0,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-08T07:41:26+00:00"
+    },
+    {
+      "id": "isca",
+      "status": "ok",
+      "count": 0,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-08T07:41:31+00:00"
+    },
+    {
+      "id": "micro",
+      "status": "ok",
+      "count": 0,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-08T07:41:25+00:00"
+    },
+    {
+      "id": "hpca",
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-08T07:41:25+00:00"
+    },
+    {
+      "id": "arxiv",
+      "status": "ok",
+      "count": 0,
+      "method": "feed",
+      "checkedAt": "2026-12-08T07:41:25+00:00"
+    },
+    {
+      "id": "nvidia",
+      "status": "ok",
+      "count": 54,
+      "method": "feed",
+      "checkedAt": "2026-12-08T07:41:25+00:00"
+    },
+    {
+      "id": "meta",
+      "status": "ok",
+      "count": 3,
+      "method": "feed",
+      "checkedAt": "2026-12-08T07:41:25+00:00"
+    },
+    {
+      "id": "google",
+      "status": "ok",
+      "count": 4,
+      "method": "feed",
+      "checkedAt": "2026-12-08T07:41:26+00:00"
+    },
+    {
+      "id": "pytorch",
+      "status": "ok",
+      "count": 8,
+      "method": "feed",
+      "checkedAt": "2026-12-08T07:41:26+00:00"
+    },
+    {
+      "id": "huggingface",
+      "status": "ok",
+      "count": 49,
+      "method": "feed",
+      "checkedAt": "2026-12-08T07:41:26+00:00"
+    },
+    {
+      "id": "vllm-blog",
+      "status": "ok",
+      "count": 8,
+      "method": "blog",
+      "checkedAt": "2026-12-08T07:41:27+00:00"
+    },
+    {
+      "id": "sglang-blog",
+      "status": "error",
+      "count": 0,
+      "error": "ValueError",
+      "checkedAt": "2026-12-08T07:41:26+00:00"
+    },
+    {
+      "id": "vllm-releases",
+      "status": "ok",
+      "count": 15,
+      "method": "release",
+      "checkedAt": "2026-12-08T07:41:27+00:00"
+    },
+    {
+      "id": "sglang-releases",
+      "status": "ok",
+      "count": 15,
+      "method": "release",
+      "checkedAt": "2026-12-08T07:41:27+00:00"
+    },
+    {
+      "id": "pytorch-releases",
+      "status": "ok",
+      "count": 14,
+      "method": "release",
+      "checkedAt": "2026-12-08T07:41:28+00:00"
+    },
+    {
+      "id": "triton-releases",
+      "status": "ok",
+      "count": 8,
+      "method": "release",
+      "checkedAt": "2026-12-08T07:41:28+00:00"
+    },
+    {
+      "id": "transformers-releases",
+      "status": "ok",
+      "count": 15,
+      "method": "release",
+      "checkedAt": "2026-12-08T07:41:28+00:00"
+    }
+  ],
   "articles": [
+    {
+      "id": "d8e657b2dcb0d0d2",
+      "title": "Transformers · Release v5.27.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+      "publishedAt": "2026-12-07",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Transformers",
+      "sourceId": "transformers-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Release v5.27.0 ## New Model additions ### Cohere ASR v2 Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to Cohere ASR. It comes in two sizes, 2.15B parameters and a 0.45B \"nano\" version. It adds rotary position embeddings, QK normalization, SwiGLU feed-forward layers, RMSNorm, and grouped-query attention in the decoder. It transcribes 14 languages, with optional language detection, verbatim o",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "783d66600e023795",
+      "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+      "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+      "publishedAt": "2026-12-07",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "Meta Engineering",
+      "sourceId": "meta",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first four months, ASEA contributed to about two-thirds of the capacity efficiency target for our ads inference service and helped one [...] Read More... The post From Domain Expertise to AI Agents",
+      "summaryOrigin": "source_excerpt"
+    },
     {
       "id": "vllm-sleep-20261207",
       "title": "vLLM 休眠优化：为训练释放几乎整张 GPU",
@@ -19,6 +234,72 @@
       "why": "值得关注 RL rollout 与训练共置时的显存回收、CUDA checkpoint 和通信资源恢复。",
       "curated": true,
       "summaryOrigin": "editorial"
+    },
+    {
+      "id": "768085c860f849e9",
+      "title": "Transformers · Release v5.26.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+      "publishedAt": "2026-12-04",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Transformers",
+      "sourceId": "transformers-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "## New Model additions ### Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, `Qwen4ForCausalLM` handles text generation, and `Qwen4ForConditionalGeneration` handles image and video inputs. The documentation shows usage with the `Qwen/Qwen4-27B` checkpoint. **Links:** [Documentation](https://huggingface.co/docs/transfor",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "fd9f9562ecf164b9",
+      "title": "SGLang · v1.0.0",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "publishedAt": "2026-12-04",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "SGLang",
+      "sourceId": "sglang-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. **What changes when you upgrade** * **Unsupported settings are rejected.** Settings that SGLang adjusted or ignored with a warning in 0.5 now fail at startup or with a 4xx, for the cases fixed in this release. * **A cleaner interface.** The options deprecated in 0.5 are removed, and a",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "f75d1290ecc14f50",
+      "title": "Qwen4-35B-A3B on vLLM: Day-0 Support",
+      "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+      "publishedAt": "2026-12-04",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "vLLM Blog",
+      "sourceId": "vllm-blog",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "编译器与算子"
+      ],
+      "summary": "vLLM supports Qwen4-35B-A3B from day 0: hybrid Gated DeltaNet and Qwen Sparse Attention, an NVFP4 KV cache, N-gram embeddings in host memory and MTP, at 514 tok",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "173dc41b4f6961ff",
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "publishedAt": "2026-12-04",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "分布式训练"
+      ],
+      "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+      "summaryOrigin": "source_excerpt"
     },
     {
       "id": "sglang-v1-20261204",
@@ -55,6 +336,136 @@
       "summaryOrigin": "editorial"
     },
     {
+      "id": "0914e3eb707e6525",
+      "title": "From Models to Moments: What Developers Built During ExecuTorch Hackathon",
+      "url": "https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/",
+      "publishedAt": "2026-12-03",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "PyTorch Blog",
+      "sourceId": "pytorch",
+      "type": "blog",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "TL;DR What happens when you put open source AI, powerful edge hardware, and a room full of highly motivated developers together for 48 hours? At the ExecuTorch Hackathon at Founder’s... The post From Models to Moments: What Developers Built During ExecuTorch Hackathon appeared first on PyTorch .",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "b46c8115fcc057ab",
+      "title": "PyTorch Foundation Projects Featured in the Cloud Native AI Stack at KubeCon + CloudNativeCon North America 2026",
+      "url": "https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026/",
+      "publishedAt": "2026-12-03",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "PyTorch Blog",
+      "sourceId": "pytorch",
+      "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "TL;DR At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, PyTorch Foundation projects showed up on the keynote stage again and again: PyTorch and DeepSpeed in Kubeflow’s graduation,... The post PyTorch Foundation Projects Featured in the Cloud Native AI Stack at KubeCon + CloudNativeCon North America 2026 appeared first on PyTorch .",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "7fb8836609693650",
+      "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+      "publishedAt": "2026-12-03",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result....",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "c67e06cdec4ecc76",
+      "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+      "publishedAt": "2026-12-03",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "df4d582138149c86",
+      "title": "Transformers · Patch release v5.25.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+      "publishedAt": "2026-12-02",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Transformers",
+      "sourceId": "transformers-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Patch release v5.25.1 A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below: - Honor tokenizer-configured control-token sanitization in chat templates (#51599) by @younggyoseo - Fix Gemma 4 per-layer inputs under tensor parallelism (#51566) by @dacorvo - Fix activate_past_recording default value (#51640) by @Cyrilvallez - [kernels] Use mamba-ssm v6 and flash-attn4 v2 (#51587) by @kashif - [Kernels] Adju",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a9180c1841a9ad46",
+      "title": "TorchCodec 1.0: The Media Layer of PyTorch",
+      "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/",
+      "publishedAt": "2026-12-02",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "PyTorch Blog",
+      "sourceId": "pytorch",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "TorchCodec 1.0 is here! TorchCodec started out as a video decoding library with a simple goal: efficiently turning encoded videos into RGB video frame tensors. Since then, it has grown... The post TorchCodec 1.0: The Media Layer of PyTorch appeared first on PyTorch .",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "e5e272e7744c80be",
+      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+      "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+      "publishedAt": "2026-12-02",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "c304407594bd76da",
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+      "publishedAt": "2026-12-02",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
       "id": "vllm-router-20261202",
       "title": "vLLM Semantic Router v0.5：统一决策与可追溯路由",
       "url": "https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release",
@@ -70,6 +481,104 @@
       "why": "关注多模型服务中的成本归因、策略执行与请求路径可解释性。",
       "curated": true,
       "summaryOrigin": "editorial"
+    },
+    {
+      "id": "b3a2cbf3b0d4c5f2",
+      "title": "Transformers · Release v5.25.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Transformers",
+      "sourceId": "transformers-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Release v5.25.0 ## New Model additions ### Ergo Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window. **Links:** [Documentation](https://huggingface.co/docs/transformers/main/en/model_doc/ergo) ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "7614136c26e5a116",
+      "title": "Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open",
+      "url": "https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding",
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM Blog",
+      "sourceId": "vllm-blog",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "Inferact and Red Hat AI release DSpark and DFlash2 draft models for Kimi K3.1 Pro and Muse Spark Open, with evaluation results and vLLM KV cache improvements th",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "2fb1ea62e4cbb39e",
+      "title": "Day 0 support for Amazon Ergo on vLLM",
+      "url": "https://vllm.ai/blog/2026-12-01-amazon-ergo",
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM Blog",
+      "sourceId": "vllm-blog",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "vLLM supports Amazon Ergo (1.1T MoE, 55B active, 1M context) on day 0 across GB300, GB200, B300, and H200 with DeepGEMM MegaMoE, selective FP8 KV cache, DSpark",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "cdc5ca642e0653f2",
+      "title": "TorchTLX",
+      "url": "https://pytorch.org/blog/torchtlx/",
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "PyTorch Blog",
+      "sourceId": "pytorch",
+      "type": "blog",
+      "topics": [
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "TL;DR TorchTLX brings architecture-specific TLX kernels and richer fusion capabilities into TorchInductor across NVIDIA (Hopper/Blackwell) and AMD (Instinct MI300X/MI350X/MI450X) GPUs. Integration: TorchTLX extends TorchInductor’s kernel selection and fusion capabilities, providing... The post TorchTLX appeared first on PyTorch .",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "ce9bbf09fda7f5f8",
+      "title": "TLX.ops: Bridging Kernel Research and Real-World Performance",
+      "url": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/",
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "PyTorch Blog",
+      "sourceId": "pytorch",
+      "type": "blog",
+      "topics": [
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "High-performance GPU kernels are rarely one-size-fits-all. Their optimization strategies are impacted by GPU architectures, tensor shapes and evolving real-world workload demand. Even SOTA kernels optimized for specific cases can be... The post TLX.ops: Bridging Kernel Research and Real-World Performance appeared first on PyTorch .",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "49f1c76ba4385c28",
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "集群与网络"
+      ],
+      "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
+      "summaryOrigin": "source_excerpt"
     },
     {
       "id": "aws-vera-rubin-20261201",
@@ -106,6 +615,189 @@
       "summaryOrigin": "editorial"
     },
     {
+      "id": "5bf4fdd7d50150ff",
+      "title": "Explore the PyTorch Day China 2026 Schedule",
+      "url": "https://pytorch.org/blog/explore-the-pytorch-day-china-2026-schedule/",
+      "publishedAt": "2026-11-26",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "PyTorch Blog",
+      "sourceId": "pytorch",
+      "type": "blog",
+      "topics": [
+        "集群与网络"
+      ],
+      "summary": "The next wave of AI innovation is happening now. Join the developers, researchers, engineers, and industry leaders driving that progress at PyTorch Day China 2026, taking place December 12 in... The post Explore the PyTorch Day China 2026 Schedule appeared first on PyTorch .",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "016c741a60c0ac33",
+      "title": "vLLM Singapore Meetup: Faster Prefill, Agent-Written Kernels and the Road to Vera Rubin",
+      "url": "https://pytorch.org/blog/vllm-singapore-meetup-faster-prefill-agent-written-kernels-and-the-road-to-vera-rubin/",
+      "publishedAt": "2026-11-25",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "PyTorch Blog",
+      "sourceId": "pytorch",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "TL;DR At the Singapore vLLM meetup, engineers from Inferact, NVIDIA, and Alibaba Cloud showcased how the community is advancing open source AI inference through pipeline parallelism optimizations, agent-written kernels, real-time... The post vLLM Singapore Meetup: Faster Prefill, Agent-Written Kernels and the Road to Vera Rubin appeared first on PyTorch .",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "df3be113c8aed13f",
+      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "publishedAt": "2026-11-25",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "f09aeb2897d18148",
+      "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+      "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
+      "publishedAt": "2026-11-25",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "Attention can be a major bottleneck when serving world foundation models, where long sequences make inference computationally demanding. On NVIDIA Hopper and...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "417be228cec59f8a",
+      "title": "Transformers · Patch release v5.24.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.1",
+      "publishedAt": "2026-11-24",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Transformers",
+      "sourceId": "transformers-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Patch release v5.24.1 A patch to fix a bunch of stuff for vLLM, a few distributed issues, and some model fixes (llama4, dory); see the full list ### vLLM related - Fix backward compatibility of the cache rename for remote code (#51085) by @hmellor - Restore modeling_attn_mask_utils for remote code (one-off to unblock vLLM) (#51124) by @hmellor - Expose past_key_values in MBartDecoderLayer.forward signature for remote code (#51177) by @hmellor -",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "e51f1d2a874386b9",
+      "title": "Announcing vLLM-GR: Efficient Inference for Generative Recommendation",
+      "url": "https://vllm.ai/blog/2026-11-24-vllm-gr-announcement",
+      "publishedAt": "2026-11-24",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM Blog",
+      "sourceId": "vllm-blog",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "vLLM-GR extends vLLM to serve generative recommendation models with accelerator-side beam search, catalog constraints, and shared KV caching across candidate pa",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "1173301e4bceb248",
+      "title": "vLLM Day-0 Support for ERNIE 5.5 Flash Preview: Plugin Deployment and E2E Inference Acceleration",
+      "url": "https://vllm.ai/blog/2026-11-24-ernie-5-5-flash-preview",
+      "publishedAt": "2026-11-24",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM Blog",
+      "sourceId": "vllm-blog",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "编译器与算子"
+      ],
+      "summary": "vLLM supports Baidu's ERNIE 5.5 Flash Preview on day 0 through the vLLM-ERNIE plugin on the released vllm==0.32.0 wheel, with structure-aware kernel fusion, Fla",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "5926e24ce6d75a7e",
+      "title": "ExecuTorch-TensorRT: PyTorch Robot Policies at NVIDIA TensorRT Speed",
+      "url": "https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed/",
+      "publishedAt": "2026-11-24",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "PyTorch Blog",
+      "sourceId": "pytorch",
+      "type": "blog",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "TL;DR With Torch-TensorRT 2.15 and ExecuTorch 1.6 you can compile a PyTorch model with TensorRT, save it as an ExecuTorch program, and run it from C++ or Python without loading... The post ExecuTorch-TensorRT: PyTorch Robot Policies at NVIDIA TensorRT Speed appeared first on PyTorch .",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "c0d507596078021a",
+      "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
+      "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/",
+      "publishedAt": "2026-11-24",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "Running video generation models locally can be challenging when model weights and intermediate data exceed available GPU memory. NVIDIA Cosmos 3 Nano is a world...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "aeea7456d8046f44",
+      "title": "Prepare Market Data for Forecasting with NVIDIA Megatron Core",
+      "url": "https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core/",
+      "publishedAt": "2026-11-24",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "Market data arrives as a stream of trades and quotes: every execution, bid, and ask, timestamped to the microsecond. Preparing this data for AI-based market...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "8be96404238dc665",
+      "title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
+      "url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/",
+      "publishedAt": "2026-11-23",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "As datasets grow, analytical queries can take longer to run, slowing down data exploration, pipelines, and applications. For developers using DuckDB, reducing...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
       "id": "vllm-nvme-kv-20261123",
       "title": "MoRI UMBP：把 Agent KV 缓存池放到 NVMe",
       "url": "https://vllm.ai/blog/2026-11-23-skip-the-dram-tier",
@@ -123,6 +815,22 @@
       "summaryOrigin": "editorial"
     },
     {
+      "id": "4bdb6d39f683fd87",
+      "title": "Transformers · Release v5.24.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
+      "publishedAt": "2026-11-21",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Transformers",
+      "sourceId": "transformers-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Release v5.24.0 ## New Model additions ### Inkling 2 Mini Inkling 2 Mini is a multimodal model from Thinking Machines Lab that accepts text and image inputs and generates text outputs. It is a smaller sibling of Inkling 2 Small, added in v5.23.0. It has 24 decoder layers instead of 48, and compensates with a looping mechanism in which layers 6 to 17 run three times. A learned message-passing mechanism mixes the residuals of the previous pass in",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
       "id": "isomoe-2611.27604",
       "title": "IsoMoE：保持输出一致性的 CPU–GPU 混合 MoE 推理",
       "url": "https://arxiv.org/abs/2611.27604",
@@ -138,6 +846,336 @@
       "why": "将异构推理的正确性与内存带宽优化放在同一设计中讨论。",
       "curated": true,
       "summaryOrigin": "editorial"
+    },
+    {
+      "id": "e4a1155f01dc6f57",
+      "title": "Manage Liquid-Cooled AI Factories with NVIDIA Mission Control",
+      "url": "https://developer.nvidia.com/blog/manage-liquid-cooled-ai-factories-with-nvidia-mission-control/",
+      "publishedAt": "2026-11-19",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "Managing AI infrastructure such as NVIDIA Vera Rubin NVL72 requires coordinated operation of compute, power, and cooling systems. In liquid-cooled AI factories,...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "fdf247289ced7fca",
+      "title": "Reducing Rollout Bottlenecks in Reinforcement Learning with NVIDIA Dynamo",
+      "url": "https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo/",
+      "publishedAt": "2026-11-19",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "分布式训练"
+      ],
+      "summary": "Reinforcement learning (RL) uses rewards to train models to solve problems and complete tasks more successfully. Inference drives this process. Workers generate...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a165ab416a9d4037",
+      "title": "Enabling Real-Time AI for Scientific Instruments with GPU-Native Data Acquisition",
+      "url": "https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition/",
+      "publishedAt": "2026-11-19",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "In science and industry, analyzing sensor measurements in real time can enable AI to adjust processes, guide experiments, and search for better operating...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "2d01b6350c2d3fb2",
+      "title": "Build Tool-Calling Parsers in Rust with AI Agents",
+      "url": "https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents/",
+      "publishedAt": "2026-11-19",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "A tool call can arrive in pieces, an argument can be cut short, or model-specific markup can leak into the answer. A frontend parser turns that output, received...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "ec56b5eff9affb1c",
+      "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+      "url": "https://huggingface.co/blog/moe-expert-streaming",
+      "publishedAt": "2026-11-18",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "e0a5680da648bf1e",
+      "title": "Build Training-Ready Physical AI Datasets with Two Prompts in NVIDIA Cosmos",
+      "url": "https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos/",
+      "publishedAt": "2026-11-18",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "World model accuracy starts with high-quality, diverse training datasets. Yet capturing rare defects, nighttime incidents, and other challenging scenarios is...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "2023faf93d7d342d",
+      "title": "Tackling GPU Bottlenecks in Plane-Wave DFT with K-Point Batching and Mixed Precision",
+      "url": "https://developer.nvidia.com/blog/tackling-gpu-bottlenecks-in-plane-wave-dft-with-k-point-batching-and-mixed-precision/",
+      "publishedAt": "2026-11-18",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "Training a next-generation machine learning interatomic potential (MLIP) requires ground truth: tens to hundreds of millions of density functional theory (DFT)...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "3d16b33e276c2c79",
+      "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
+      "url": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
+      "publishedAt": "2026-11-18",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "Meta Engineering",
+      "sourceId": "meta",
+      "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "Our previous post in this series introduced the Ranking Engineer Agent (REA), an autonomous system that generates hypotheses, designs experiments, and proves new machine learning (ML) techniques on ads ranking models. Now, we’re sharing how we propagate ranking model improvements like architectural advancements and training optimizations efficiently across a large and diverse fleet of ads [...] Read More... The post How Meta Uses AI Agents to Sca",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "ef0668bcb4a436fa",
+      "title": "Co-Designing Sparse Attention for Efficient Long-Context Inference",
+      "url": "https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference/",
+      "publishedAt": "2026-11-17",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "编译器与算子"
+      ],
+      "summary": "Agentic workloads, long documents, and large codebases are pushing context lengths from tens of thousands of tokens to hundreds of thousands. At those lengths,...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "c876496118766282",
+      "title": "vLLM · v0.34.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+      "publishedAt": "2026-11-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM",
+      "sourceId": "vllm-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most models get a bigger cache and more throughput - in most cases you should now **remove `gpu_memory_utilization`** from your configs. - **Model Runner V1 is gone",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "bd4930e0839976d3",
+      "title": "NVIDIA Vera Rubin NVL72 Leads Agentic Inference Performance on MLPerf Endpoints v1.0",
+      "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0/",
+      "publishedAt": "2026-11-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "硬件架构"
+      ],
+      "summary": "Agentic workloads are demanding more from inference systems. AI agents carry growing conversation histories across turns and generate a mix of reasoning, tool...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "7ec90737528b7237",
+      "title": "NVIDIA Vera Rubin NVL72 Achieves up to 2x Blackwell Ultra Performance in MLPerf Training v6.1",
+      "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1/",
+      "publishedAt": "2026-11-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "As AI agents tackle increasingly complex workflows, reducing time-to-train is critical for rapidly iterating on both models and the agents they power. MLPerf...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a1c4ce12170e4f18",
+      "title": "Transformers · Release v5.23.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.23.0",
+      "publishedAt": "2026-11-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Transformers",
+      "sourceId": "transformers-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Release v5.23.0 ## New Model additions ### Inkling2 Inkling 2 Small is a multimodal model from Thinking Machines Lab that accepts text and image inputs and generates text outputs, and it is intended for use in English and other languages and across multiple coding languages. Its language backbone has 48 mixture-of-experts decoder layers, each routing tokens to 8 of 384 experts, for 594B total and 17B active parameters. It keeps the Inkling deco",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "8fc5d8ced20e6bdd",
+      "title": "Run GPU-Powered Black Hole Interferometry with NVIDIA cuPhoton",
+      "url": "https://developer.nvidia.com/blog/run-gpu-powered-black-hole-interferometry-with-nvidia-cuphoton/",
+      "publishedAt": "2026-11-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "Imaging black holes is challenging because they are distant and appear tiny in the sky—for example, M87*’s observed ring spans just 42 microarcseconds. The...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "b46b6bb43e745acd",
+      "title": "Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA",
+      "url": "https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla/",
+      "publishedAt": "2026-11-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "AI applications at the edge often need to run multiple neural networks within limited compute and power budgets. NVIDIA Deep Learning Accelerator (DLA)...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "afe19bd014a42e97",
+      "title": "When One GPU Isn’t Enough: Serving GLM-5.3 Across Two NVIDIA DGX Stations with vLLM",
+      "url": "https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm/",
+      "publishedAt": "2026-11-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "硬件架构"
+      ],
+      "summary": "Running a frontier-scale model locally means keeping all its weights in GPU memory; the largest models no longer fit on one machine. Two NVIDIA DGX Stations...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "4b30bf9e8a4d0303",
+      "title": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory",
+      "url": "https://developer.nvidia.com/blog/validating-gpu-platforms-with-runtime-ai-inventory-via-the-nvidia-dsx-ai-factory/",
+      "publishedAt": "2026-11-11",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "As teams deploy and scale AI workloads using NVIDIA Dynamo, Kubeflow, or Slurm, tracking what actually runs requires visibility beyond the platform...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a9d455a278e954da",
+      "title": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
+      "url": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/",
+      "publishedAt": "2026-11-11",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "Meta Engineering",
+      "sourceId": "meta",
+      "type": "blog",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "Ads ranking models are growing toward LLM scale faster than the hardware to run them can keep up. An extra unit of compute has more impact on some ad requests, models, and chips than on others. The challenge is deciding where to allocate it to get the best outcome for the entire system. We built [...] Read More... The post Intelligent Delivery: Making Every Unit of Compute Serve Better Ads appeared first on Engineering at Meta .",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "25d05ca668539a66",
+      "title": "Start and Restore GPU Workloads in Seconds with NVIDIA Snapshot",
+      "url": "https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot/",
+      "publishedAt": "2026-11-10",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "硬件架构"
+      ],
+      "summary": "NVIDIA Snapshot, a new open-source component of the NVIDIA DSX AI Factory Platform, makes initialized GPU workloads reusable across inference...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "5cd7ff8934485154",
+      "title": "Manage Kubernetes Clusters for GPU Infrastructure with NVIDIA Kubernetes Engine",
+      "url": "https://developer.nvidia.com/blog/manage-kubernetes-clusters-for-gpu-infrastructure-with-nvidia-kubernetes-engine/",
+      "publishedAt": "2026-11-10",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "NVIDIA is announcing two open source projects for building and operating managed Kubernetes services on GPU infrastructure—NVIDIA Kubernetes Engine (NVKE) and...",
+      "summaryOrigin": "source_excerpt"
     },
     {
       "id": "tpu-sync-20261109",
@@ -174,6 +1212,293 @@
       "summaryOrigin": "editorial"
     },
     {
+      "id": "878fd3793321c4bb",
+      "title": "Transformers · Patch release v5.22.2",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.2",
+      "publishedAt": "2026-11-06",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Transformers",
+      "sourceId": "transformers-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Patch release v5.22.2 Some in between patch for security and distributed fixes. See the included commits :hugs: - [Distributed] Set device_id only for NCCL (#50281) by @michaelbenayoun and @3outeille - Harden our Jinja sandboxing (#50431) by @Rocketknight1 **Full Changelog**: https://github.com/huggingface/transformers/compare/v5.22.1...v5.22.2",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "4e0aa3919fe104e5",
+      "title": "Speed Up Image Generation with FLUX 3 Image Klein on NVIDIA Blackwell GPUs",
+      "url": "https://developer.nvidia.com/blog/speed-up-image-generation-with-flux-3-image-klein-on-nvidia-blackwell-gpus/",
+      "publishedAt": "2026-11-06",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "When deploying diffusion models in design tools, image editors, and visual production workflows, developers must account for inference latency. Generating an...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "581dcf5cabc7cf17",
+      "title": "Accelerating Reinforcement Learning Weight Refit with the Reshard Collective",
+      "url": "https://developer.nvidia.com/blog/accelerating-reinforcement-learning-weight-refit-with-the-reshard-collective/",
+      "publishedAt": "2026-11-06",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "During reinforcement learning (RL) post-training, training trajectories are generated on the fly by running inference with the current policy model. For...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "5ef5685b9690ae6c",
+      "title": "Configure, Certify, and Operate Kubernetes GPU Clusters with NVIDIA DSX OS",
+      "url": "https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os/",
+      "publishedAt": "2026-11-05",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "One underperforming GPU can slow an entire distributed training job. The node may pass basic health checks and show normal utilization, leaving operators to...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "4376fc05a5786b49",
+      "title": "How NVIDIA Uses AI Agents to Streamline AI Factory Operations",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-uses-ai-agents-to-streamline-ai-factory-operations/",
+      "publishedAt": "2026-11-04",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "As GPU clusters scale, operations span compute, network, hardware, and scheduling. Site reliability engineers (SREs) often have to examine multiple dashboards...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "109261365670d335",
+      "title": "vLLM · v0.33.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+      "publishedAt": "2026-11-02",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM",
+      "sourceId": "vllm-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727, #63147), NVIDIA Alpamayo 2 Super (#62957), Nemotron-Labs Dory1.0-4B (#60149), Nemotron Parse 3.5 (#61651), MiniCPM-OCR 1",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "383355db37c4680a",
+      "title": "SGLang · v0.5.23",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.23",
+      "publishedAt": "2026-11-02",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "SGLang",
+      "sourceId": "sglang-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Highlights *1007 PRs from 257 contributors.* ## New models | Model | Type | Cookbook | |---|---|---| | Muse Spark Open | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/Meta/MuseSparkOpen) | | Beam-1.0 | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/Reflection/Beam-1_0) | | MiniMax-M3.1-Flash | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/MiniMax/MiniMax-M3.1) | | MiniCPM-V 4.7 | LLM / ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "0dde73a752eec265",
+      "title": "Diagnose Distributed AI Workload Failures with NVIDIA Attribution",
+      "url": "https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution/",
+      "publishedAt": "2026-11-02",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "In distributed AI workloads, a single error can produce a cascade of symptoms. A GPU or fabric event may surface as NCCL errors on other ranks, scheduler state...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "6d49bd650ae9b86b",
+      "title": "Keep Distributed Training Running with Automated Workload Recovery",
+      "url": "https://developer.nvidia.com/blog/keep-distributed-training-running-with-automated-workload-recovery/",
+      "publishedAt": "2026-11-02",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "分布式训练",
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "As distributed AI training scales, failures across hardware and software dependencies increasingly disrupt training progress, making fast, reliable recovery...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "6663ba9af98ba4a1",
+      "title": "Making Kubernetes AI-Ready for NVIDIA Vera Rubin on Day One",
+      "url": "https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one/",
+      "publishedAt": "2026-11-02",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "编译器与算子",
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "Configuring and optimizing Kubernetes for new GPU hardware such as NVIDIA Vera Rubin is complex and error-prone. Drivers, kernels, runtimes, networking,...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "75a20b079e3b9559",
+      "title": "Transformers · Patch release v5.22.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.1",
+      "publishedAt": "2026-10-30",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Transformers",
+      "sourceId": "transformers-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Patch release v5.22.1 We just had to fix the documentation! ** [Fix] Remove WIP doc for Ml4 (https://github.com/huggingface/transformers/pull/50124) from @remi-or",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "869014b81cc7bf41",
+      "title": "Build a Validated Kubernetes Runtime for NVIDIA Dynamo",
+      "url": "https://developer.nvidia.com/blog/build-a-validated-kubernetes-runtime-for-nvidia-dynamo/",
+      "publishedAt": "2026-10-30",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "集群与网络"
+      ],
+      "summary": "Teams building AI applications need a repeatable path from a model configuration to a working inference endpoint. NVIDIA Dynamo is a distributed inference...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "cfb4189f31938d74",
+      "title": "Run AI Models for Edge Application Development with Just a Few Commands",
+      "url": "https://developer.nvidia.com/blog/run-ai-models-for-edge-application-development-with-just-a-few-commands/",
+      "publishedAt": "2026-10-30",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "AI is expanding beyond the data center as developers build a new generation of agents to act at the edge: monitoring driver attention and cabin conditions,...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "457063de4ee2957a",
+      "title": "How to Check and Configure NVIDIA GPUDirect Storage for Your Platform",
+      "url": "https://developer.nvidia.com/blog/how-to-check-and-configure-nvidia-gpudirect-storage-for-your-platform/",
+      "publishedAt": "2026-10-30",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "NVIDIA GPUDirect Storage (GDS) accelerates GPU storage access in on-premises and cloud environments. It provides a robust, portable, and efficient data path...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "128755116b8b9c05",
+      "title": "Transformers · v5.22.0: Mistral Large 4 (Le Chonk)",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.0",
+      "publishedAt": "2026-10-29",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Transformers",
+      "sourceId": "transformers-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "## New Models ### Mistral Large 4 (Le Chonk) Mistral Large 4 is Mistral's largest and most capable model to date: a 1 trillion-parameter natively multimodal Mixture-of-Experts model with 49 billion active parameters per token (52 billion including embeddings and output layers), trained from scratch on 3,800 NVIDIA Grace Blackwell GPUs in Mistral's own datacenters in Europe. Mistral Large 4 unifies instruction following, reasoning, coding, and age",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "bf42268542540e5c",
+      "title": "Transformers · Patch release v5.21.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.21.1",
+      "publishedAt": "2026-10-29",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Transformers",
+      "sourceId": "transformers-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Patch release v5.21.1 ** Fix rope_scaling setter for configs that assign it during init (#50080 ) We broke remote code loading in vllm, this fixes it sorry everyone!",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "5b8b12525ad43ea9",
+      "title": "PyTorch · PyTorch 2.15.0 Release",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.15.0",
+      "publishedAt": "2026-10-28",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "PyTorch",
+      "sourceId": "pytorch-releases",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "# PyTorch 2.15.0 Release Notes - [Highlights](#highlights) - [Backwards Incompatible Changes](#backwards-incompatible-changes) - [Deprecations](#deprecations) - [New Features](#new-features) - [Improvements](#improvements) - [Bug fixes](#bug-fixes) - [Performance](#performance) - [Documentation](#documentation) - [Security](#security) - [Developers](#developers) # Highlights Rewritten NCCL backend becomes the default , with a flight recorder that",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
       "id": "pytorch-215-20261028",
       "title": "PyTorch 2.15：通信后端、FSDP2 与低精度算子更新",
       "url": "https://pytorch.org/blog/pytorch-2-15-release-blog/",
@@ -189,6 +1514,1948 @@
       "why": "影响训练通信、故障诊断与编译后算子的基础框架更新。",
       "curated": true,
       "summaryOrigin": "editorial"
+    },
+    {
+      "id": "c6b93ad83ccead70",
+      "title": "Triton · Triton 3.9.0 Release Notes",
+      "url": "https://github.com/triton-lang/triton/releases/tag/v3.9.0",
+      "publishedAt": "2026-10-27",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Triton",
+      "sourceId": "triton-releases",
+      "type": "release",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "# Triton 3.9.0 Release Notes ## Table of Contents - [Dialect & Frontend](#dialect--frontend-39) - [Backend & Compiler](#backend--compiler-39) - [AMD/HIP Backend](#amdhip-backend-39) - [NVIDIA Backend](#nvidia-backend-39) - [Gluon & Layout Improvements](#gluon--layout-improvements-39) - [Kernels & Benchmarks](#kernels--benchmarks-39) - [Proton Profiling](#proton-profiling-39) - [Testing & CI](#testing--ci-39) - [Build & Infrastructure](#build--inf",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "449070727cbfb984",
+      "title": "Memory-Enforced GPU Sharing in Kubernetes with NVIDIA CUDA 13.4",
+      "url": "https://developer.nvidia.com/blog/memory-enforced-gpu-sharing-in-kubernetes-with-nvidia-cuda-13-4/",
+      "publishedAt": "2026-10-27",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "Many AI workloads need only a fraction of a GPU. Giving each one an entire device can leave capacity idle; sharing GPUs lets platform teams serve more workloads...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a9a41b70941237e4",
+      "title": "NVIDIA RTX Spark Powers Neural Rendering and AI Characters in Games",
+      "url": "https://developer.nvidia.com/blog/nvidia-rtx-spark-powers-neural-rendering-and-ai-characters-in-games/",
+      "publishedAt": "2026-10-27",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "NVIDIA RTX Spark is a new Windows PC platform for AI development, creation, and gaming in slim laptops and compact desktops. Powered by an NVIDIA Blackwell RTX...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "b836eb939c37ffa5",
+      "title": "3 Ways to Boost MoE Inference on NVIDIA DGX Spark",
+      "url": "https://developer.nvidia.com/blog/3-ways-to-boost-moe-inference-on-nvidia-dgx-spark/",
+      "publishedAt": "2026-10-27",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "Generating tokens faster starts with identifying what limits inference performance. In the batch-size-1 evaluation of Ling-3.0-flash from Inclusion AI on NVIDIA...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "82ca109e520592e2",
+      "title": "Transformers · Release: v5.21.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.21",
+      "publishedAt": "2026-10-26",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Transformers",
+      "sourceId": "transformers-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Release v5.21.0 ## New Model additions ### MiniCPM-OCR MiniCPM-OCR is a document-understanding model from OpenBMB's MiniCPM-V family. It keeps the MiniCPM-V 4.6 architecture, which pairs a SigLIP vision encoder and a window-attention merger with a Qwen3.5 language model. It is specialized for reading text-dense images such as scanned pages, screenshots, receipts and tables. **Links:** [Documentation](https://huggingface.co/docs/transformers/mai",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "edeae07ffd206303",
+      "title": "How NVIDIA Minerva Turns Telemetry Chaos Into Peak GPU Yield",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-minerva-turns-telemetry-chaos-into-peak-gpu-yield/",
+      "publishedAt": "2026-10-26",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "AI Factories are some of the most technologically complex operational environments ever created. Hundreds of thousands of GPUs, NVIDIA Spectrum-X Ethernet...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "c3d6fb64eb5418e8",
+      "title": "How NVIDIA Mission Control 2.5 Brings Autonomous Recovery to Kubernetes",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-mission-control-2-5-brings-autonomous-recovery-to-kubernetes/",
+      "publishedAt": "2026-10-26",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "分布式训练",
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "Training large-scale AI models on thousands of GPUs is a high-stakes operation where monitoring and automation must be built-in to optimize cluster resiliency...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "4dcd06f240ef44ca",
+      "title": "Scaling NVIDIA TensorRT Performance Optimization Beyond a Single Build Route with the Global Performance Tuner, Part 1",
+      "url": "https://developer.nvidia.com/blog/scaling-nvidia-tensorrt-performance-optimization-beyond-a-single-build-route-with-the-global-performance-tuner-part-1/",
+      "publishedAt": "2026-10-23",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Deploying a trained neural network involves more than translating each operator into a GPU kernel. It is a compilation problem with many legitimate answers. For...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "d52968d2b0a9b010",
+      "title": "How to Read Data into GPU Memory in Python with NVIDIA GPUDirect Storage",
+      "url": "https://developer.nvidia.com/blog/how-to-read-data-into-gpu-memory-in-python-with-nvidia-gpudirect-storage/",
+      "publishedAt": "2026-10-22",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "GPU applications are processing ever-growing datasets with increasingly powerful accelerators. According to the 2025 Stanford AI Index, compute for notable AI...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a9592e53f2c7c709",
+      "title": "Running Frontier-Class AI Models Across 8 NVIDIA DGX Spark Nodes",
+      "url": "https://developer.nvidia.com/blog/running-frontier-class-ai-models-across-8-nvidia-dgx-spark-nodes/",
+      "publishedAt": "2026-10-22",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "分布式训练"
+      ],
+      "summary": "AI developers aren’t just running a single model anymore—they’re orchestrating multiple models in parallel, chaining inference calls, and experimenting...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "40a01666d562060b",
+      "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
+      "url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
+      "publishedAt": "2026-10-21",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "9dbc7ca917a7820d",
+      "title": "Design Proteins with RFD4-Proteina Using Reward-Guided Inference-Time Search",
+      "url": "https://developer.nvidia.com/blog/design-proteins-with-rfd4-proteina-using-reward-guided-inference-time-search/",
+      "publishedAt": "2026-10-21",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "Protein design is a search problem. Choose amino acids for an eight-residue protein sequence and more than 25 billion combinations are possible. Choose amino...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "8ac8568d654cd434",
+      "title": "Achieve Productive AI Capacity Faster and More Predictably with NVIDIA DSX POD",
+      "url": "https://developer.nvidia.com/blog/achieve-productive-ai-capacity-faster-and-more-predictably-with-nvidia-dsx-pod/",
+      "publishedAt": "2026-10-21",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "AI factories turn energy into intelligence. But before an AI workload can produce its first token, operators must bring an interconnected system of compute,...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "7613bbebfcfc0377",
+      "title": "Transformers · Patch release v5.20.2",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.20.2",
+      "publishedAt": "2026-10-19",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Transformers",
+      "sourceId": "transformers-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Patch release: v5.20.2 This patch notably solves an issue where some inputs could loose their original type inside `prepare_inputs_for_generation` in `generate`, leading to problems with multimodal models. It also fixes some other issues listed on the below commits. It contains the following commits: - Fix inputs dict casting in generate (#49731) by @Cyrilvallez - Fix zero expert gradients in bfloat16 with expert parallelism and ep_size < fsdp_",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "6d0f4e95afe7efb2",
+      "title": "SGLang · v0.5.22",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.22",
+      "publishedAt": "2026-10-19",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "SGLang",
+      "sourceId": "sglang-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Highlights *950 PRs from 245 contributors.* ## New models | Model | Type | Cookbook | |---|---|---| | Clef / Clef Flash | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/Cloudflare/clef) | | PPLX-Decider v1 / v1.1 | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/Perplexity/PPLX-Decider-v1.1-27B) | | EmbeddingGemma 2 | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/Google/EmbeddingGemma2) |",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "83a753b4160cba93",
+      "title": "vLLM · v0.32.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+      "publishedAt": "2026-10-18",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM",
+      "sourceId": "vllm-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs on `Cloudflare/clef-omni` (#61064), `LiquidAI/d1-3B` (#60676) and DiffusionGemma (#60466). The new `hf` tool and reasoning parser (`--tool-",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "ad81c0b4930729b9",
+      "title": "Transformers · Release v5.20.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.20.1",
+      "publishedAt": "2026-10-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Transformers",
+      "sourceId": "transformers-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Release v5.20.1 Special surprise including the new model Beam from Reflection AI :partying_face: Beam is a token-efficient, frontier-scale model focused on coding and agentic use cases. It is built for teams that want to run a powerful model on their own hardware, infrastructure, or cloud, and customize it to their specific needs. **Links:** [Documentation](https://huggingface.co/docs/transformers/main/en/model_doc/beam) * Fix small bug in auto",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "75bb450ac9abb666",
+      "title": "Transformers · Release v5.20.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.20.0",
+      "publishedAt": "2026-10-15",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Transformers",
+      "sourceId": "transformers-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Release v5.20.0 ## New Model additions ### Muse Spark Open Muse Spark Open is a multimodal mixture-of-experts model from Meta that takes text, images, audio, and video as input and generates text. It has 816B total parameters (42B active per token) and a context window of up to 1,048,576 tokens shared across modalities. It is trained for agentic coding tasks such as multi-file editing, debugging, and tool use. Checkpoints are available in BF16 ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "93a3c6a05f584f10",
+      "title": "Scale Agentic Coding Workflows with Meta’s Muse Spark Open on NVIDIA GB300 NVL72",
+      "url": "https://developer.nvidia.com/blog/scale-agentic-coding-workflows-with-metas-muse-spark-open-on-nvidia-gb300-nvl72/",
+      "publishedAt": "2026-10-15",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "分布式训练"
+      ],
+      "summary": "Meta launches Muse Spark Open, a coding-optimized 816B mixture-of-experts (MoE) model with 42B active parameters and a 1M token context window. Trained on...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "9105929b3b08daed",
+      "title": "How to Rewrite Apache Spark UDFs for GPU Acceleration with AI Agents",
+      "url": "https://developer.nvidia.com/blog/rewrite-apache-spark-udfs-gpu-acceleration-ai-agents/",
+      "publishedAt": "2026-10-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "Enterprise applications have become increasingly demanding. Agentic AI has compounded the need for vast amounts of enterprise data with frequent, complex...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "2b3b48d8e55439fa",
+      "title": "Validate AI Factory Changes with Digital Twins and AI Agents",
+      "url": "https://developer.nvidia.com/blog/validate-ai-factory-changes-with-digital-twins-and-ai-agents/",
+      "publishedAt": "2026-10-07",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "AI factories are some of the most complex operations in the world, combining GPUs, CPUs, switches, DPUs, and SuperNICs alongside schedulers, orchestration...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "826571bed109f2a5",
+      "title": "How DOCA GPUNetIO Unifies GPU-Initiated Networking Across the NVIDIA Software Stack",
+      "url": "https://developer.nvidia.com/blog/doca-gpunetio-gda-ki-unified-gpu-networking/",
+      "publishedAt": "2026-10-06",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "GPU applications increasingly need networking and data movement to behave like first-class GPU-controlled operations rather than host-driven services. When the...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "704b90a84e93c542",
+      "title": "AICR v1.0: Open, stable, and verifiable GPU cluster configuration",
+      "url": "https://developer.nvidia.com/blog/aicr-v1-0-open-stable-and-verifiable-gpu-cluster-configuration/",
+      "publishedAt": "2026-10-06",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "编译器与算子",
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "GPU-accelerated Kubernetes clusters depend on compatible versions across dozens of components, each on its own release cycle: host kernels, GPU drivers,...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "5620120659a81e50",
+      "title": "Control How Your GPU Shares Work with Green Contexts",
+      "url": "https://developer.nvidia.com/blog/control-how-your-gpu-shares-work-with-green-contexts/",
+      "publishedAt": "2026-10-06",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "GPU applications increasingly consist of multiple independent components running at the same time within a single process: a latency-sensitive operator...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "9668af85ed2e1acf",
+      "title": "vLLM · v0.31.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
+      "publishedAt": "2026-10-05",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM",
+      "sourceId": "vllm-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the gate GEMM with expert selection (#56266); decoder boundaries fuse the TP all-reduce, mHC input preparation (#57643) and the MoE finalize (#58586)",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "9b2f8ba750283adb",
+      "title": "SGLang · v0.5.21",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.21",
+      "publishedAt": "2026-10-02",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "SGLang",
+      "sourceId": "sglang-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Highlights *779 PRs from 227 contributors.* ## New models | Model | Type | Cookbook | |---|---|---| | DeepSeek-V4.1 Flash | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/DeepSeek/DeepSeek-V4_1) | | GigaChat 3.5 | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/GigaChat/GigaChat3.5) | | IQuest-Q1 | LLM / VLM | [link](https://docs.sglang.io/cookbook/autoregressive/IQuestLab/IQuest-Q1) | | MiMo-V2.6 / MiMo-V2.",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "c56a6beca21f2d8f",
+      "title": "Build Local AI Apps with C++ and NVIDIA TensorRT RTX Samples",
+      "url": "https://developer.nvidia.com/blog/build-local-ai-apps-with-c-and-nvidia-tensorrt-rtx-samples/",
+      "publishedAt": "2026-10-01",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "Adding AI models to local applications requires a portable model format, a reliable runtime, and acceleration that works across target systems. Do Inference Now...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "d29e2fefa09f26e7",
+      "title": "PyTorch · PyTorch 2.14.1 Release",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.14.1",
+      "publishedAt": "2026-09-30",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "PyTorch",
+      "sourceId": "pytorch-releases",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "This release is meant to fix the following regressions and silent correctness issues: ## Silent correctness fixes - Fix incorrect `torch.linalg.lstsq` solutions on MPS for complex batched underdetermined systems ([#196113](https://github.com/pytorch/pytorch/issues/196113)), fixed by [#196128](https://github.com/pytorch/pytorch/pull/196128) - Fix non-orthogonal `U` and inaccurate small singular values from `torch.linalg.svd` on MPS for rank-defici",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "7f13e679aeee10fa",
+      "title": "Expanding AI Storage Access with NVIDIA cuObject and the NVIDIA SCADA Server SDK",
+      "url": "https://developer.nvidia.com/blog/expanding-ai-storage-access-with-nvidia-cuobject-and-the-nvidia-scada-server-sdk/",
+      "publishedAt": "2026-09-30",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:25+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "集群与网络"
+      ],
+      "summary": "AI infrastructure engineers, storage developers, and cloud service providers need fast and secure access to high-capacity file and object storage to support AI...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "b05df22ee8988874",
+      "title": "How Diffusion Controller unifies and simplifies AI image generation",
+      "url": "https://research.google/blog/how-diffusion-controller-unifies-and-simplifies-ai-image-generation/",
+      "publishedAt": "2026-09-29",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Google Research",
+      "sourceId": "google",
+      "type": "blog",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "Algorithms & Theory",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "3762ff1d2e307774",
+      "title": "vLLM · v0.30.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.30.0",
+      "publishedAt": "2026-09-22",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM",
+      "sourceId": "vllm-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# v0.30.0 ## Highlights This release features 762 commits from 315 contributors (104 new)! * **New models**: DeepSeek-V4.1-Flash (#56214, #56228, #56208) with the whole KV stored in MXFP8 through the FlashMLA V4.1 record on SM100 (#56893), DeepGEMM Mega-mHC (#56962), and async Engram prefetch with Engram DP sharding (#56512); DeepSeek-V4-Flash-Vision-Exp (#54566), also on ROCm (#55107) and with LoRA (#55897); GLM-5.3-Flash (#53906) with EPLB (#55",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "0f607943d6da27d6",
+      "title": "SGLang · v0.5.20",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.20",
+      "publishedAt": "2026-09-18",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "SGLang",
+      "sourceId": "sglang-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Highlights *713 PRs from 237 contributors.* **New models in this release** (see the [cookbook](https://docs.sglang.io/cookbook) for all supported models): | Model | Type | PRs | Cookbook | |---|---|---|---| | GLM-5.3-Flash | Autoregressive | [#36507](https://github.com/sgl-project/sglang/pull/36507), [#38621](https://github.com/sgl-project/sglang/pull/38621) | [link](https://docs.sglang.io/cookbook/autoregressive/GLM/GLM-5.3-Flash) | | Hy4-Prev",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "acfc7f548a899d3e",
+      "title": "Bypassing inference bottlenecks: Accelerating complex AI search with Retrieve-for-Train",
+      "url": "https://research.google/blog/bypassing-inference-bottlenecks-accelerating-complex-ai-search-with-retrieve-for-train/",
+      "publishedAt": "2026-09-15",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Google Research",
+      "sourceId": "google",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "分布式训练"
+      ],
+      "summary": "Algorithms & Theory",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "448701fe99745f64",
+      "title": "vLLM · v0.29.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.29.0",
+      "publishedAt": "2026-09-09",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM",
+      "sourceId": "vllm-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# v0.29.0 ## Highlights This release features 594 commits from 277 contributors (91 new)! * **Model Runner V2 is now the default for all models** (#53183), completing the rollout that began with pooling models (#48290). MRV2 also gained CUDA graph memory profiling for KV cache auto-sizing (#53306), batch-sharded sampling that cuts per-step logits memory by 1/TP (#50465), prompt embeds (#42963), `extract_hidden_states` speculation (#49811), padded",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "b100d97d3f0c6129",
+      "title": "SGLang · v0.5.19",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.19",
+      "publishedAt": "2026-09-05",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "SGLang",
+      "sourceId": "sglang-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Highlights *786 PRs from 214 contributors.* **New models in this release** (see the [cookbook](https://docs.sglang.io/cookbook) for all supported models): | Model | Type | PRs | Cookbook | |---|---|---|---| | Qwen3.8 (2.4T-A95B) | Autoregressive | [#35758](https://github.com/sgl-project/sglang/pull/35758) ⭐ | [link](https://docs.sglang.io/cookbook/autoregressive/Qwen/Qwen3.8) | | Qwen3.8-27B | Autoregressive | [#34859](https://github.com/sgl-pr",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "5f01f9b067b5d990",
+      "title": "PyTorch · PyTorch 2.14.0 Release",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.14.0",
+      "publishedAt": "2026-09-02",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "PyTorch",
+      "sourceId": "pytorch-releases",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "# PyTorch 2.14.0 Release Notes - [Highlights](#highlights) - [Backwards Incompatible Changes](#backwards-incompatible-changes) - [Deprecations](#deprecations) - [New Features](#new-features) - [Improvements](#improvements) - [Bug fixes](#bug-fixes) - [Performance](#performance) - [Documentation](#documentation) - [Security](#security) - [Developers](#developers) # Highlights NVGEMM brings CuTeDSL-generated CUTLASS kernels to Inductor, with epilog",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "91dad0068ec24e5b",
+      "title": "Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI",
+      "url": "https://huggingface.co/blog/webgpu-kernels",
+      "publishedAt": "2026-09-01",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "33afb10f67ca0450",
+      "title": "Triton · Triton 3.8.0 Release Notes",
+      "url": "https://github.com/triton-lang/triton/releases/tag/v3.8.0",
+      "publishedAt": "2026-08-28",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Triton",
+      "sourceId": "triton-releases",
+      "type": "release",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "# Triton 3.8.0 Release Notes ## Table of Contents - [Dialect & Frontend](#dialect--frontend-38) - [Backend & Compiler](#backend--compiler-38) - [AMD/HIP Backend](#amdhip-backend-38) - [NVIDIA Backend](#nvidia-backend-38) - [Gluon & Layout Improvements](#gluon--layout-improvements-38) - [Kernels & Benchmarks](#kernels--benchmarks-38) - [Proton Profiling](#proton-profiling-38) - [Testing & CI](#testing--ci-38) - [Build & Infrastructure](#build--inf",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "99ece13e787f3487",
+      "title": "vLLM · v0.28.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.28.0",
+      "publishedAt": "2026-08-26",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM",
+      "sourceId": "vllm-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# v0.28.0 ## Highlights This release features 584 commits from 270 contributors (76 new)! * **Kimi-K3 performance push**: a major optimization effort for Kimi-K3 across the stack — Decode Context Parallel (DCP) support (#50484), fused FlashKDA decode and prefill kernels (#50654, #51311, #52458), SiTU activation support for MegaMoE (#50510), GEMM-RS for sequence parallelism (#52079), combined all-gathers with 1.5~3x kernel-level speedup (#51070), ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "17177c100c915029",
+      "title": "Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers",
+      "url": "https://huggingface.co/blog/train-multi-vector-encoder",
+      "publishedAt": "2026-08-26",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "8e7bdd03010036f8",
+      "title": "SGLang · v0.5.18",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.18",
+      "publishedAt": "2026-08-22",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "SGLang",
+      "sourceId": "sglang-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Highlights *710 PRs from 212 contributors.* **New models in this release** (see the [cookbook](https://docs.sglang.io/cookbook) for all supported models): | Model | Type | PRs | Cookbook | |---|---|---|---| | Muse Glimmer | Autoregressive (Multimodal) | [#34262](https://github.com/sgl-project/sglang/pull/34262) | [link](https://docs.sglang.io/cookbook/autoregressive/Meta/MuseGlimmer) | | Intern-S2-Mobius | Autoregressive | [#33691](https://gith",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "966123ef613d7e9a",
+      "title": "How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code",
+      "url": "https://huggingface.co/blog/pwc-search",
+      "publishedAt": "2026-08-21",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "eab5285cfdebeb65",
+      "title": "Up to 3.2x Faster Inference with LFM2.5-DSpark",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm25-dspark",
+      "publishedAt": "2026-08-20",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "79fa413a464f8b75",
+      "title": "vLLM · v0.27.1",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.27.1",
+      "publishedAt": "2026-08-11",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM",
+      "sourceId": "vllm-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "This is a patch release on top of v0.27.0. - Support quantized DSpark Markov heads (#50424)",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "dbf531300b29212a",
+      "title": "vLLM · v0.27.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.27.0",
+      "publishedAt": "2026-08-10",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM",
+      "sourceId": "vllm-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# vLLM v0.27.0 Release Notes ## Highlights This release features 561 commits from 242 contributors (64 new)! * **Kimi K3 support** with a full stack landing in one release: core model files and kernels (#50089, #50000), Python (#50093) and Rust (#50104) frontends, AttnRes kernels (#50090), DeepGEMM support (#50458), compressed-tensors quantized checkpoints (#50500), DSpark AR fusion (#50242), and an option to shard the shared expert instead of re",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "b2dc5166b6e43a0c",
+      "title": "SGLang · v0.5.17",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.17",
+      "publishedAt": "2026-08-08",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "SGLang",
+      "sourceId": "sglang-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Highlights *582 PRs from 194 contributors.* **Kimi K3 day-0 support**: A 2.8T-parameter multimodal LatentMoE (896 experts, top-16, routed in a 3584-dim latent space) with a 1M-token context, 69 KDA linear-attention layers interleaved with 24 MLA layers, and a MoonViT3d vision tower, shipping as a native MXFP4 checkpoint. SGLang serves it from day 0 with DCP, DSpark speculative decoding, chunked-prefill PP with TP decode, KDA-aware prefix cachin",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "23ccd9ff0c11ef81",
+      "title": "Baseten on Hugging Face Inference Providers 🔥",
+      "url": "https://huggingface.co/blog/baseten",
+      "publishedAt": "2026-08-06",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "859cdcef3df01ae8",
+      "title": "GPU Management: Why Idle GPUs Are the New Grounded Aircraft",
+      "url": "https://huggingface.co/blog/Dharma-AI/gpu-management",
+      "publishedAt": "2026-07-30",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "b811cc97eff4aae9",
+      "title": "vLLM · v0.26.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.26.0",
+      "publishedAt": "2026-07-27",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM",
+      "sourceId": "vllm-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# vLLM v0.26.0 Release Notes ## Highlights This release features 411 commits from 212 contributors (61 new)! * **New Inkling model family** with a full support stack: base modeling (#48799), piecewise CUDA graph support (#48822), Hopper FA4 relative attention (#48858), MTP=1 speculative decoding (#48869), LoRA (#48884), and standard ModelOpt NVFP4 quantization (#48990). * **DeepSeek-V4 performance push** across vendors: a specialized routing kern",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "bf2a6d1b9b567f4c",
+      "title": "SGLang · v0.5.16",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.16",
+      "publishedAt": "2026-07-25",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "SGLang",
+      "sourceId": "sglang-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Highlights *574 PRs from 169 contributors.* **DSpark: confidence-driven speculative decoding**: A new speculative algorithm. It drafts semi-autoregressively in blocks, then sizes each verify window from the draft's own confidence instead of a fixed draft length. Reaches **383.7 tok/s at accept length ~5** on DeepSeek-V4-Pro, TP8 on B300 (bs=1). Enable with `--speculative-algorithm DSPARK` and `SGLANG_RAGGED_VERIFY_MODE=compact`; tune the block ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "96f5dc656a14a806",
+      "title": "Bringing Nunchaku 4-bit Diffusion Inference to Diffusers",
+      "url": "https://huggingface.co/blog/nunchaku-diffusers",
+      "publishedAt": "2026-07-23",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "编译器与算子"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "9b15fa345e7ac466",
+      "title": "vLLM · v0.25.1",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.25.1",
+      "publishedAt": "2026-07-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM",
+      "sourceId": "vllm-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# vLLM v0.25.1 ## Highlights This release features 2 commits from 2 contributors (1 new)! v0.25.1 is a patch release containing two targeted bug fixes on top of v0.25.0. ### Bug Fixes * **Avoid blocking model launching when no system FFmpeg is available for TorchCodec** (#47888). Previously `import torchcodec` raised a `RuntimeError` at import time when system FFmpeg was missing, which blocked startup (e.g. `vllm serve Qwen/Qwen3-VL-2B-Instruct`)",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "e846ecb8be949803",
+      "title": "SGLang · v0.5.15.post1",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.15.post1",
+      "publishedAt": "2026-07-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "SGLang",
+      "sourceId": "sglang-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "v0.5.15.post1 includes a few patches, mostly for GLM 5.2 - #30454 #30627: Fix DSA model launching on non Cuda/HIP devices - #30858: Fix flashinfer dependency on Cuda 12 images - #31001: Fix NaN outputs caused by flashinfer trtllm FP4 MoE kernels on long input - #30839: Fix GLM 5.2 IndexShare on PD disaggregation setting - #30992: Fix GLM 5.2 IndexShare on Context Parallel setting",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "76c7b104c7dfd8b4",
+      "title": "vLLM · v0.25.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.25.0",
+      "publishedAt": "2026-07-11",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM",
+      "sourceId": "vllm-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# vLLM v0.25.0 Release Notes ## Highlights This release features 558 commits from 232 contributors (64 new)! * **Model Runner V2 is now the default for all dense models** (#44443). Building on quantized-model support from the previous release, MRv2 is now the standard execution path, with new support for EVS (#46535), realtime embeddings (#46762), prefix caching for Mamba hybrid models (#42406), multimodal-prefix bidirectional attention (#46942),",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "5a9041d41ad0b951",
+      "title": "SGLang · v0.5.15",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.15",
+      "publishedAt": "2026-07-10",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "SGLang",
+      "sourceId": "sglang-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Highlights **GLM-5.2 NVFP4, tuned for production**: We took time this cycle to tune GLM-5.2 NVFP4 on Blackwell for optimized production serving. It now runs at **500+ tok/s/user on 8x B300, 450 on 4x GB300** (bs=1). Run GLM-5.2 with our [cookbook](https://docs.sglang.io/cookbook/autoregressive/GLM/GLM-5.2). * **Spec V2 by default**: zero-overhead scheduling via CUDA-graphable DSA draft-extend, dropped D2H/H2D syncs, fused metadata ops. +11% end",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "9dd06ff2acc7e68a",
+      "title": "Profiling in PyTorch (Part 3): Attention is all you profile",
+      "url": "https://huggingface.co/blog/torch-attention-profile",
+      "publishedAt": "2026-07-10",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "f4800ca44ab39bed",
+      "title": "PyTorch · PyTorch 2.13.0 Release",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.13.0",
+      "publishedAt": "2026-07-08",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "PyTorch",
+      "sourceId": "pytorch-releases",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "# PyTorch 2.13.0 Release Notes - [Highlights](#highlights) - [Backwards Incompatible Changes](#backwards-incompatible-changes) - [Deprecations](#deprecations) - [New Features](#new-features) - [Improvements](#improvements) - [Bug fixes](#bug-fixes) - [Performance](#performance) - [Documentation](#documentation) - [Developers](#developers) # Highlights FlexAttention lands on Apple Silicon (MPS), with up to ~12x speedup over SDPA on sparse patterns",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "3ce97f6a8c6c0f29",
+      "title": "Native-speed vLLM transformers modeling backend",
+      "url": "https://huggingface.co/blog/native-speed-vllm-transformers-backend",
+      "publishedAt": "2026-07-08",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "8125b5dd69d0a597",
+      "title": "Run AI workloads on any cloud, store on Hugging Face: zero-egress storage with SkyPilot",
+      "url": "https://huggingface.co/blog/skypilot-hf-storage",
+      "publishedAt": "2026-07-07",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "6cc910fb018354bf",
+      "title": "vLLM · v0.24.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.24.0",
+      "publishedAt": "2026-06-29",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM",
+      "sourceId": "vllm-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# vLLM v0.24.0 Release Notes ## Highlights This release features 571 commits from 256 contributors (77 new)! * **MiniMax-M3**: Added support for the new **MiniMax-M3** model (#45381), with a fast follow-on of BF16/FP8 indexer via MSA (#45892), MXFP4 support (#45896), FP8 sparse GQA (#45744), and extensive AMD/ROCm tuning — mxfp8 MoE/linear on gfx950 (#45725), fp8_per_channel for bf16 weights on MI300X (#45854), FP8 KV-cache fix (#45720), and pack",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "9cc3b14e3b9c7b80",
+      "title": "DiScoFormer: One transformer for density and score, across distributions",
+      "url": "https://huggingface.co/blog/allenai/discoformer",
+      "publishedAt": "2026-06-29",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "集群与网络"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "538cecdad8452cb7",
+      "title": "SGLang · v0.5.14",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.14",
+      "publishedAt": "2026-06-26",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "SGLang",
+      "sourceId": "sglang-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Highlights New Model Support: [GLM-5.2](https://docs.sglang.io/cookbook/autoregressive/GLM/GLM-5.2), [LiquidAI LFM2.5](https://docs.sglang.io/cookbook/autoregressive/LiquidAI/LFM2.5), [Kimi-K2.7-Code](https://docs.sglang.io/cookbook/autoregressive/Moonshotai/Kimi-K2.7-Code), [Poolside Laguna-M.1](https://docs.sglang.io/cookbook/autoregressive/Poolside/Laguna-M.1), [DiffusionGemma](https://docs.sglang.io/cookbook/autoregressive/Google/DiffusionG",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "5d2de9152522b89c",
+      "title": "Run a vLLM Server on HF Jobs in One Command",
+      "url": "https://huggingface.co/blog/vllm-jobs",
+      "publishedAt": "2026-06-26",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "2e297cf400e7d42e",
+      "title": "Experimenting with the proposed Cross-Origin Storage API in Transformers.js",
+      "url": "https://huggingface.co/blog/cross-origin-storage",
+      "publishedAt": "2026-06-23",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "集群与网络"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "c458d2df7638777e",
+      "title": "PyTorch · PyTorch 2.12.1 Release, bug fix release",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.12.1",
+      "publishedAt": "2026-06-18",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "PyTorch",
+      "sourceId": "pytorch-releases",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "This release is meant to fix the following regressions and silent correctness issues: ## Regression fixes - Fix nondeterministic outputs in test_batch_invariance with FLASH_ATTN on NVIDIA B200 GPUs ([#181248](https://github.com/pytorch/pytorch/issues/181248)), fixed by updating Triton to 3.7.1 ([#186814](https://github.com/pytorch/pytorch/pull/186814)) - Fix illegal memory access in the Triton convolution2d_bwd_weight kernel on B100/B200 (sm100) ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "06b306b6b94963aa",
+      "title": "Triton · Triton 3.7.1 Release Notes",
+      "url": "https://github.com/triton-lang/triton/releases/tag/v3.7.1",
+      "publishedAt": "2026-06-18",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Triton",
+      "sourceId": "triton-releases",
+      "type": "release",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "Triton 3.7.1 is a patch release on top of 3.7.0. It fixes the following 2 regressions and contains no new features or API changes. ## Regression fixes - Add async read dependencies to FenceAsync — a missing fence between a shared-memory store (st.shared) and an async copy_local_to_global could let the async copy read shared memory before the store completed, producing incorrect results. FenceAsync now inserts the required fence. (triton-lang/trit",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "435cc52d2f08f897",
+      "title": "vLLM · v0.23.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.23.0",
+      "publishedAt": "2026-06-15",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM",
+      "sourceId": "vllm-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# vLLM v0.23.0 Release Notes Please note that Minimax M3 is not yet supported in this version. Please follow [vLLM recipe](https://recipes.vllm.ai/MiniMaxAI/MiniMax-M3) for usage guides for M3. ## Highlights This release features 408 commits from 200 contributors (63 new)! * **DeepSeek-V4 matures across backends**: Following its introduction in v0.22.0, DeepSeek-V4 received another large hardening and optimization pass. Its sparse MLA metadata is",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "436efe9c6e31d810",
+      "title": "SGLang · v0.5.13",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.13",
+      "publishedAt": "2026-06-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "SGLang",
+      "sourceId": "sglang-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "## Highlights **New Model Support**: - **Autoregressive**: [Nemotron 3 Ultra](https://docs.sglang.io/cookbook/autoregressive/NVIDIA/Nemotron3-Ultra) (Day-0, [blog](https://www.lmsys.org/blog/2026-06-04-nvidia-run-nemotron-3-ultra/)), [Step-3.7-Flash](https://docs.sglang.io/cookbook/autoregressive/StepFun/Step-3.7-Flash), Command A+ - **Diffusion**: [Cosmos3](https://docs.sglang.io/cookbook/diffusion/Cosmos/Cosmos3), [LingBot-World](https://docs.s",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "c7754ef195e8c739",
+      "title": "vLLM · v0.22.1",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.22.1",
+      "publishedAt": "2026-06-05",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "vLLM",
+      "sourceId": "vllm-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "## Highlights This release features 8 commits from 6 contributors (1 new)! v0.22.1 is a patch release on top of v0.22.0 with targeted bug fixes plus a couple of additions: new model support for JetBrains' Mellum v2, zentorch-accelerated quantized linear inference on AMD Zen CPUs, and fixes for multi-node Ray data-parallel serving, DeepSeek-V4 initialization, and a few model-loading regressions. ### Model Support * New model: JetBrains' **Mellum v",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "7d8279dd39c64329",
+      "title": "SGLang · v0.5.12.post1",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.12.post1",
+      "publishedAt": "2026-05-26",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "SGLang",
+      "sourceId": "sglang-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "v0.5.12.post1 is a stability patch on top of v0.5.12. It cherry-picks 12 fixes — primarily for DeepSeek V4 — onto the release branch. # Bug Fixes ## DeepSeek V4 * DSV4-Pro emits garbled text during single-token decode on B200/B300 (fix `deep_gemm` UE8M0 scale-packing path by ceiling activation scales before packing): #25733 * DSV4 + EAGLE/MTP in disaggregation decode crashes around 2000 requests with a SWA allocator assertion (recycled KV pages k",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "69c5523286bde33a",
+      "title": "SGLang · v0.5.12",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.12",
+      "publishedAt": "2026-05-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:27+00:00",
+      "source": "SGLang",
+      "sourceId": "sglang-releases",
+      "type": "release",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "# Highlights - **DeepSeek V4 support**: Full inference path for DeepSeek-V4 (#23882), including: Day-0 Features: #23882 - Parallelism: Tensor Parallelism/Expert Parallelism/Context Parallelism/Data Parallel Attention - Hardware: Nvidia B300/B200/H200/H100/GB200/GB300, AMD MI35X - Prefill-Decode Disaggregation - HiSparse for offloading inactive KV cache to CPU memory - Reasoning parser and Tool Call Parser - DeepGemm and FlashMLA kernels for DeepS",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "133765ab873b8e38",
+      "title": "PyTorch · PyTorch 2.12.0 Release",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.12.0",
+      "publishedAt": "2026-05-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "PyTorch",
+      "sourceId": "pytorch-releases",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "# PyTorch 2.12.0 Release Notes - [Highlights](#highlights) - [Backwards Incompatible Changes](#backwards-incompatible-changes) - [Deprecations](#deprecations) - [New Features](#new-features) - [Improvements](#improvements) - [Bug fixes](#bug-fixes) - [Performance](#performance) - [Documentation](#documentation) - [Developers](#developers) - [Security](#security) # Highlights Batched linalg.eigh on CUDA is up to 100x faster due to updated cuSolver",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "7c1a813822f725a1",
+      "title": "Building Blocks for Foundation Model Training and Inference on AWS",
+      "url": "https://huggingface.co/blog/amazon/foundation-model-building-blocks",
+      "publishedAt": "2026-05-11",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "b3434e1d6a8addcb",
+      "title": "Triton · Triton 3.7.0 Release Notes",
+      "url": "https://github.com/triton-lang/triton/releases/tag/v3.7.0",
+      "publishedAt": "2026-05-07",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Triton",
+      "sourceId": "triton-releases",
+      "type": "release",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "## Table of Contents - [Dialect & Frontend](#dialect--frontend) - [Backend & Compiler](#backend--compiler) - [AMD/HIP Backend](#amdhip-backend) - [NVIDIA Backend](#nvidia-backend) - [Gluon & Layout Improvements](#gluon--layout-improvements) - [Kernels & Benchmarks](#kernels--benchmarks) - [Proton Profiling](#proton-profiling) - [Testing & CI](#testing--ci) - [Build & Infrastructure](#build--infrastructure) - [Documentation](#documentation) - [Bre",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "463b01d5793bbfd3",
+      "title": "vLLM V0 to V1: Correctness Before Corrections in RL",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/correctness-before-corrections",
+      "publishedAt": "2026-05-06",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "82356b62524ebed4",
+      "title": "DeepInfra on Hugging Face Inference Providers 🔥",
+      "url": "https://huggingface.co/blog/inference-providers-deepinfra",
+      "publishedAt": "2026-04-29",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "fc2ae7c68319ae88",
+      "title": "Training and Finetuning Multimodal Embedding & Reranker Models with Sentence Transformers",
+      "url": "https://huggingface.co/blog/train-multimodal-sentence-transformers",
+      "publishedAt": "2026-04-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "66637736903e97cd",
+      "title": "Training mRNA Language Models Across 25 Species for $165",
+      "url": "https://huggingface.co/blog/OpenMed/training-mrna-models-25-species",
+      "publishedAt": "2026-03-31",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "d7a8505d0da6f499",
+      "title": "PyTorch · PyTorch 2.11.0 Release",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.11.0",
+      "publishedAt": "2026-03-23",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "PyTorch",
+      "sourceId": "pytorch-releases",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "# PyTorch 2.11.0 Release Notes - [Highlights](#highlights) - [Backwards Incompatible Changes](#backwards-incompatible-changes) - [Deprecations](#deprecations) - [New Features](#new-features) - [Improvements](#improvements) - [Bug fixes](#bug-fixes) - [Performance](#performance) - [Documentation](#documentation) - [Developers](#developers) - [Security](#security) # Highlights Added Support for Differentiable Collectives for Distributed Training Fl",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "8855719404fbbab8",
+      "title": "Mixture of Experts (MoEs) in Transformers",
+      "url": "https://huggingface.co/blog/moe-transformers",
+      "publishedAt": "2026-02-26",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "bc6466fca4768872",
+      "title": "Train AI models with Unsloth and Hugging Face Jobs for FREE",
+      "url": "https://huggingface.co/blog/unsloth-jobs",
+      "publishedAt": "2026-02-20",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "8a978fbdf4439512",
+      "title": "How AI trained on birds is surfacing underwater mysteries",
+      "url": "https://research.google/blog/how-ai-trained-on-birds-is-surfacing-underwater-mysteries/",
+      "publishedAt": "2026-02-09",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Google Research",
+      "sourceId": "google",
+      "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "Climate & Sustainability",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "ea7407d3b2b86298",
+      "title": "​Sequential Attention: Making AI models leaner and faster without sacrificing accuracy",
+      "url": "https://research.google/blog/sequential-attention-making-ai-models-leaner-and-faster-without-sacrificing-accuracy/",
+      "publishedAt": "2026-02-04",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Google Research",
+      "sourceId": "google",
+      "type": "blog",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "Algorithms & Theory",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "5493a6d4da47aa63",
+      "title": "PyTorch · PyTorch 2.10.0 Release",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.10.0",
+      "publishedAt": "2026-01-21",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "PyTorch",
+      "sourceId": "pytorch-releases",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "# PyTorch 2.10.0 Release Notes - [Highlights](#highlights) - [Backwards Incompatible Changes](#backwards-incompatible-changes) - [Deprecations](#deprecations) - [New Features](#new-features) - [Improvements](#improvements) - [Bug fixes](#bug-fixes) - [Performance](#performance) - [Documentation](#documentation) - [Developers](#developers) - [Security](#security) # Highlights Python 3.14 support for torch.compile() . Python 3.14t (freethreaded bui",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "2a35328be5864310",
+      "title": "Triton · Triton 3.6.0 release",
+      "url": "https://github.com/triton-lang/triton/releases/tag/v3.6.0",
+      "publishedAt": "2026-01-21",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Triton",
+      "sourceId": "triton-releases",
+      "type": "release",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "# Triton 3.6 Release Notes ## Table of Contents - [Dialect & Frontend](#dialect--frontend) - [Backend & Compiler](#backend--compiler) - [AMD/HIP Backend](#amdhip-backend) - [NVIDIA Backend](#nvidia-backend) - [Gluon & Layout Improvements](#gluon--layout-improvements) - [Kernels & Benchmarks](#kernels--benchmarks) - [Proton Profiling](#proton-profiling) - [Testing & CI](#testing--ci) - [Build & Infrastructure](#build--infrastructure) - [Documentat",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "b8796716d11a4bc2",
+      "title": "OVHcloud on Hugging Face Inference Providers 🔥",
+      "url": "https://huggingface.co/blog/OVHcloud/inference-providers-ovhcloud",
+      "publishedAt": "2025-11-24",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "7e8627320366d6a8",
+      "title": "PyTorch · PyTorch 2.9.1 Release, bug fix release",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.9.1",
+      "publishedAt": "2025-11-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "PyTorch",
+      "sourceId": "pytorch-releases",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "This release is meant to fix the following issues (regressions / silent correctness): ### Tracked Regressions Significant Memory Regression in F.conv3d with bfloat16 Inputs in PyTorch 2.9.0 ([#166643](https://github.com/pytorch/pytorch/issues/166643)) This release provides work around this issue. If you are impacted please install nvidia-cudnn package version 9.15+ from pypi. ([#166480](https://github.com/pytorch/pytorch/pull/166480)) ([#167111](",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a24c896bc83d4937",
+      "title": "Triton · Triton 3.5.1 release, bug fix release",
+      "url": "https://github.com/triton-lang/triton/releases/tag/v3.5.1",
+      "publishedAt": "2025-11-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Triton",
+      "sourceId": "triton-releases",
+      "type": "release",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "This release is meant to fix the following issue: Fix sm103 (GB300) support broken by Triton 3.5.0 release (https://github.com/triton-lang/triton/pull/8045)",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "c125e004a80be3c8",
+      "title": "Triton · Triton 3.5.0 release",
+      "url": "https://github.com/triton-lang/triton/releases/tag/v3.5.0",
+      "publishedAt": "2025-10-21",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Triton",
+      "sourceId": "triton-releases",
+      "type": "release",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "# Triton Release Notes ## Table of Contents - [Dialect & Frontend](#dialect--frontend) - [Backend & Compiler](#backend--compiler) - [AMD/HIP Backend](#amdhip-backend) - [NVIDIA Backend](#nvidia-backend) - [Gluon & Layout Improvements](#gluon--layout-improvements) - [Kernels & Benchmarks](#kernels--benchmarks) - [Testing & CI](#testing--ci) - [Build & Infrastructure](#build--infrastructure) - [Documentation](#documentation) - [Breaking Changes](#b",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "208870ebc6e5b00f",
+      "title": "PyTorch · 2.9 Release Notes",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.9.0",
+      "publishedAt": "2025-10-15",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "PyTorch",
+      "sourceId": "pytorch-releases",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "# PyTorch 2.9.0 Release Notes - [Highlights](#highlights) - [Backwards Incompatible Changes](#backwards-incompatible-changes) - [Deprecations](#deprecations) - [New Features](#new-features) - [Improvements](#improvements) - [Bug fixes](#bug-fixes) - [Performance](#performance) - [Documentation](#documentation) - [Developers](#developers) - [Security](#security) # Highlights Unstable (API-Unstable) Updates to the stable libtorch ABI for third-part",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "314f9b3c409189cd",
+      "title": "Scaleway on Hugging Face Inference Providers 🔥",
+      "url": "https://huggingface.co/blog/inference-providers-scaleway",
+      "publishedAt": "2025-09-19",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "fa199bed245e4ad2",
+      "title": "Public AI on Hugging Face Inference Providers 🔥",
+      "url": "https://huggingface.co/blog/inference-providers-publicai",
+      "publishedAt": "2025-09-17",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "1504a87339bfda5b",
+      "title": "From Zero to GPU: A Guide to Building and Scaling Production-Ready CUDA Kernels",
+      "url": "https://huggingface.co/blog/kernel-builder",
+      "publishedAt": "2025-08-18",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "4c581a1a3a36e808",
+      "title": "Accelerate ND-Parallel: A guide to Efficient Multi-GPU Training",
+      "url": "https://huggingface.co/blog/accelerate-nd-parallel",
+      "publishedAt": "2025-08-08",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "0021105b686cc3cf",
+      "title": "PyTorch · PyTorch 2.8.0 Release",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.8.0",
+      "publishedAt": "2025-08-06",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "PyTorch",
+      "sourceId": "pytorch-releases",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "# PyTorch 2.8.0 Release Notes - [Highlights](#highlights) - [Backwards Incompatible Changes](#backwards-incompatible-changes) - [Deprecations](#deprecations) - [New Features](#new-features) - [Improvements](#improvements) - [Bug fixes](#bug-fixes) - [Performance](#performance) - [Documentation](#documentation) - [Developers](#developers) # Highlights Unstable torch::stable::Tensor High-performance quantized LLM inference on Intel CPUs with native",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "3ea4fd995bbc38c3",
+      "title": "Triton · Triton 3.4.0 Release",
+      "url": "https://github.com/triton-lang/triton/releases/tag/v3.4.0",
+      "publishedAt": "2025-07-30",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "Triton",
+      "sourceId": "triton-releases",
+      "type": "release",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "## Highlights ### Gluon Framework Comprehensive Enhancement The Gluon framework has received major enhancements across all areas including new APIs, tensor memory management, layout operations, and synchronization primitives. Key additions include `static_assert` functionality, TensorDescriptor kernel arguments, async TMA operations, tensor memory implementation, thread synchronization barriers, and comprehensive tensor operations like split/join",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "2582595d10e57ccb",
+      "title": "Fast LoRA inference for Flux with Diffusers and PEFT",
+      "url": "https://huggingface.co/blog/lora-fast",
+      "publishedAt": "2025-07-23",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "80bccfbea26d2b70",
+      "title": "Asynchronous Robot Inference: Decoupling Action Prediction and Execution",
+      "url": "https://huggingface.co/blog/async-robot-inference",
+      "publishedAt": "2025-07-10",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "f5632f6f91e28fe6",
+      "title": "Announcing NeurIPS 2025 E2LM Competition: Early Training Evaluation of Language Models",
+      "url": "https://huggingface.co/blog/tiiuae/e2lm-competition",
+      "publishedAt": "2025-07-04",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "d14bcf9659099c32",
+      "title": "Training and Finetuning Sparse Embedding Models with Sentence Transformers",
+      "url": "https://huggingface.co/blog/train-sparse-encoder",
+      "publishedAt": "2025-07-01",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "a33f20cc107915a7",
+      "title": "Transformers backend integration in SGLang",
+      "url": "https://huggingface.co/blog/transformers-backend-sglang",
+      "publishedAt": "2025-06-23",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "a5810aea884739a3",
+      "title": "Groq on Hugging Face Inference Providers 🔥",
+      "url": "https://huggingface.co/blog/inference-providers-groq",
+      "publishedAt": "2025-06-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "466f584dd1e6cd63",
+      "title": "Featherless AI on Hugging Face Inference Providers 🔥",
+      "url": "https://huggingface.co/blog/inference-providers-featherless",
+      "publishedAt": "2025-06-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "4826a6f541685280",
+      "title": "PyTorch · PyTorch 2.7.1 Release, bug fix release",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.7.1",
+      "publishedAt": "2025-06-04",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "PyTorch",
+      "sourceId": "pytorch-releases",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "This release is meant to fix the following issues (regressions / silent correctness): ### Torch.compile Fix Excessive cudagraph re-recording for HF LLM models ([#152287](https://github.com/pytorch/pytorch/pull/152287)) Fix torch.compile on some HuggingFace models ([#151154](https://github.com/pytorch/pytorch/pull/151154)) Fix crash due to Exception raised inside torch.autocast ([#152503](https://github.com/pytorch/pytorch/pull/152503)) Improve Er",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "caa6c3414702eb3f",
+      "title": "No GPU left behind: Unlocking Efficiency with Co-located vLLM in TRL",
+      "url": "https://huggingface.co/blog/vllm-colocate",
+      "publishedAt": "2025-06-03",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "硬件架构"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "104674defba3e436",
+      "title": "nanoVLM: The simplest repository to train your VLM in pure PyTorch",
+      "url": "https://huggingface.co/blog/nanovlm",
+      "publishedAt": "2025-05-21",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "7dbd38337ddfc08f",
+      "title": "Blazingly fast whisper transcriptions with Inference Endpoints",
+      "url": "https://huggingface.co/blog/fast-whisper-endpoints",
+      "publishedAt": "2025-05-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "f25dd4d75a72d0f9",
+      "title": "PyTorch · PyTorch 2.7.0 Release",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.7.0",
+      "publishedAt": "2025-04-23",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "PyTorch",
+      "sourceId": "pytorch-releases",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "# PyTorch 2.7.0 Release Notes - [Highlights](#highlights) - [Tracked Regressions](#tracked-regressions) - [Backwards Incompatible Changes](#backwards-incompatible-changes) - [Deprecations](#deprecations) - [New Features](#new-features) - [Improvements](#improvements) - [Bug fixes](#bug-fixes) - [Performance](#performance) - [Documentation](#documentation) - [Developers](#developers) # Highlights Beta Prototype Torch.Compile support for Torch Func",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "ee99f3ccd0f8a4f2",
+      "title": "Prefill and Decode for Concurrent Requests - Optimizing LLM Performance",
+      "url": "https://huggingface.co/blog/tngtech/llm-performance-prefill-decode-concurrent-requests",
+      "publishedAt": "2025-04-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "8096e855fee84c7d",
+      "title": "Cohere on Hugging Face Inference Providers 🔥",
+      "url": "https://huggingface.co/blog/inference-providers-cohere",
+      "publishedAt": "2025-04-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "a224b407363ae926",
+      "title": "🚀 Accelerating LLM Inference with TGI on Intel Gaudi",
+      "url": "https://huggingface.co/blog/intel-gaudi-backend-for-tgi",
+      "publishedAt": "2025-03-28",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "9a5d73af0fe988dc",
+      "title": "Training and Finetuning Reranker Models with Sentence Transformers",
+      "url": "https://huggingface.co/blog/train-reranker",
+      "publishedAt": "2025-03-26",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "d96022fe21d47f95",
+      "title": "The New and Fresh analytics in Inference Endpoints",
+      "url": "https://huggingface.co/blog/endpoint-analytics",
+      "publishedAt": "2025-03-21",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "23a1ffa214aeb862",
+      "title": "LLM Inference on Edge: A Fun and Easy Guide to run LLMs via React Native on your Phone!",
+      "url": "https://huggingface.co/blog/llm-inference-on-edge",
+      "publishedAt": "2025-03-07",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "31169dcba19b3d85",
+      "title": "Remote VAEs for decoding with Inference Endpoints 🤗",
+      "url": "https://huggingface.co/blog/remote_vae",
+      "publishedAt": "2025-02-24",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "b29d8281c4b97162",
+      "title": "Introducing Three New Serverless Inference Providers: Hyperbolic, Nebius AI Studio, and Novita 🔥",
+      "url": "https://huggingface.co/blog/inference-providers-nebius-novita-hyperbolic",
+      "publishedAt": "2025-02-18",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "6da30892ce2fba76",
+      "title": "PyTorch · PyTorch 2.6.0 Release",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.6.0",
+      "publishedAt": "2025-01-29",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:28+00:00",
+      "source": "PyTorch",
+      "sourceId": "pytorch-releases",
+      "type": "release",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "* Highlights * Tracked Regressions * Backwards Incompatible Change * Deprecations * New Features * Improvements * Bug fixes * Performance * Documentation * Developers ## **Highlights** We are excited to announce the release of PyTorch® 2.6 ([release notes](https://github.com/pytorch/pytorch/releases/tag/v2.6.0))! This release features multiple improvements for PT2: `torch.compile` can now be used with Python 3.13; new performance-related knob `to",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "68998b2a4e0d4f96",
+      "title": "Welcome to Inference Providers on the Hub 🔥",
+      "url": "https://huggingface.co/blog/inference-providers",
+      "publishedAt": "2025-01-28",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "94d088d8c45d885e",
+      "title": "Introducing multi-backends (TRT-LLM, vLLM) support for Text Generation Inference",
+      "url": "https://huggingface.co/blog/tgi-multi-backend",
+      "publishedAt": "2025-01-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "7a3b188d9fae3672",
+      "title": "Train 400x faster Static Embedding Models with Sentence Transformers",
+      "url": "https://huggingface.co/blog/static-embeddings",
+      "publishedAt": "2025-01-15",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-08T07:41:26+00:00",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
     }
   ]
 }
