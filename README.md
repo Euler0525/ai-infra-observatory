@@ -14,7 +14,7 @@
 
 GitHub Pages 原始入口：<https://euler0525.github.io/ai-infra-observatory/>。如果账号配置了用户级自定义域名，GitHub 会使用继承的域名；以仓库 **Settings → Pages** 显示的地址为准。
 
-Pages 的构建来源设为 **GitHub Actions**。工作流 `.github/workflows/daily.yml` 会在 `main` 分支代码更新、每日定时和手动触发时运行。数据由同一工作流提交并部署，不依赖机器人提交再次触发工作流。
+Pages 的构建来源设为 **GitHub Actions**。工作流 `.github/workflows/daily.yml` 会在 `master` 分支代码更新、每日定时和手动触发时运行。数据由同一工作流提交并部署，不依赖机器人提交再次触发工作流。
 
 ## 开启邮件订阅
 
@@ -41,7 +41,7 @@ Pages 的构建来源设为 **GitHub Actions**。工作流 `.github/workflows/da
 
 ## 内容策略与采集限制
 
-`data/sources.json` 定义所有自动源。会议优先读取 DBLP，遇到访问限制时回退 Crossref 并核对会议容器名称。论文索引可能滞后、缺少全文或精确日期；仅能确认年份的条目明确标注年份。MLSys、NeurIPS、ICML、ICLR 等来源并不保证每天有新论文。失败状态会显示在“会议与来源”，已有内容始终保留。
+`data/sources.json` 定义所有自动源。会议优先读取官方论文集或 DBLP，遇到访问限制时回退 Crossref 并核对会议容器名称。论文索引可能滞后、缺少全文或精确日期；仅能确认年份的条目明确标注年份。MLSys、NeurIPS、ICML、ICLR 等来源并不保证每天有新论文。失败状态会显示在“会议与来源”，已有内容始终保留。
 
 arXiv、RSS/Atom 与官方博客按主题关键词筛选。首批精选为经原始来源核对的中文编辑摘要；后续自动采集使用来源标题和摘要摘录，保留其原文语言，不虚构翻译、评价、性能数字或会议录用状态。脚本没有付费 LLM 依赖。检索过滤是规则系统，可能有遗漏，读者应以原始论文为准。
 

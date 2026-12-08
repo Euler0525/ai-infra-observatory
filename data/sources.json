@@ -14,7 +14,9 @@
       "Machine Learning and Systems",
       "MLSys"
     ],
-    "infraOnly": true
+    "infraOnly": true,
+    "proceedingsTemplate": "https://proceedings.mlsys.org/paper_files/paper/{year}",
+    "paperPattern": "/hash/.*Abstract"
   },
   {
     "id": "nips",
@@ -31,7 +33,9 @@
       "Neural Information Processing",
       "NeurIPS"
     ],
-    "infraOnly": false
+    "infraOnly": false,
+    "proceedingsTemplate": "https://proceedings.neurips.cc/paper_files/paper/{year}",
+    "paperPattern": "/hash/.*Abstract"
   },
   {
     "id": "icml",
@@ -54,7 +58,7 @@
     "id": "iclr",
     "name": "ICLR",
     "url": "https://iclr.cc/",
-    "indexUrl": "https://openreview.net/group?id=ICLR.cc/2026/Conference",
+    "indexUrl": "https://iclr.cc/virtual/2026/papers.html",
     "kind": "dblp",
     "key": "iclr",
     "type": "paper",
@@ -65,7 +69,9 @@
       "Learning Representations",
       "ICLR"
     ],
-    "infraOnly": false
+    "infraOnly": false,
+    "proceedingsTemplate": "https://iclr.cc/virtual/{year}/papers.html",
+    "paperPattern": "/virtual/\\d{4}/poster/"
   },
   {
     "id": "sosp",
@@ -99,7 +105,9 @@
       "Operating Systems Design and Implementation",
       "OSDI"
     ],
-    "infraOnly": false
+    "infraOnly": false,
+    "proceedingsTemplate": "https://www.usenix.org/conference/osdi{yy}/technical-sessions",
+    "paperPattern": "/presentation/"
   },
   {
     "id": "nsdi",
@@ -116,7 +124,9 @@
       "Networked Systems Design and Implementation",
       "NSDI"
     ],
-    "infraOnly": false
+    "infraOnly": false,
+    "proceedingsTemplate": "https://www.usenix.org/conference/nsdi{yy}/technical-sessions",
+    "paperPattern": "/presentation/"
   },
   {
     "id": "eurosys",
@@ -225,7 +235,7 @@
     "name": "arXiv",
     "url": "https://arxiv.org/",
     "kind": "feed",
-    "feed": "https://rss.arxiv.org/rss/cs.DC+cs.LG+cs.AR+cs.PF",
+    "feed": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.DC+OR+cat%3Acs.LG+OR+cat%3Acs.AR+OR+cat%3Acs.PF%29+AND+%28all%3Ainference+OR+all%3AGPU+OR+all%3Adistributed+OR+all%3Acompiler+OR+all%3Aquantization+OR+all%3Aparallel+OR+all%3Alatency%29&max_results=200&sortBy=submittedDate&sortOrder=descending",
     "type": "preprint",
     "group": "预印本",
     "description": "cs.DC / cs.LG / cs.AR / cs.PF，按 AI Infra 相关主题筛选"

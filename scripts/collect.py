@@ -25,6 +25,7 @@ TOPICS = {
     "硬件架构": r"gpu|tpu|accelerator|hardware|fpga|asic|microarch|rubin|blackwell|memory.bandwidth",
 }
 AI_TERMS = re.compile(r"\b(?:ai|ml|llm|gpu|tpu|dnn|moe)\b|neural|learning|transformer|inferen|language.model|deepseek|pytorch|vllm|sglang|tensor", re.I)
+INFRA_TERMS = re.compile(r"\b(?:gpu|cpu|tpu|fpga|asic|cuda|rdma|nccl|hbm)\b|serving|parallel|distribut|compil|kernel|quantiz|cache|throughput|latency|accelerat|offload|speculat|pruning|sparsity|memory.efficient|memory.bandwidth|communication|data.center|hardware|low.precision|(?:efficient|fast|scalab|compress).{0,60}(?:train|infer|model|attention)|(?:train|infer|model|attention).{0,60}(?:efficien|speed|scalab|compress)", re.I)
 USER_AGENT = "AIInfraObservatory/1.0 (+https://github.com/Euler0525/ai-infra-observatory)"
 
 
@@ -59,7 +60,9 @@ def fetch(url, token=False):
 
 def clean(text):
     text = re.sub(r"<script\b[^>]*>.*?</script>|<style\b[^>]*>.*?</style>", "", str(text), flags=re.S | re.I)
-    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", text))).strip()
+    text = html.unescape(re.sub(r"<[^>]+>", " ", text))
+    text = re.sub(r"\[([^\]]+)\]\(https?://[^)]+\)", r"\1", text)
+    return re.sub(r"\s+", " ", re.sub(r"[*#`]", "", text)).strip()
 
 
 def canonical(url):
@@ -94,7 +97,8 @@ def classify(text):
 def make_article(source, title, url, published, summary="", topics=None):
     title, summary = clean(title), clean(summary)
     tags = topics or classify(title + " " + summary)
-    if not tags or (not source.get("infraOnly") and not AI_TERMS.search(title + " " + summary)):
+    text = title + " " + summary
+    if not tags or (not source.get("infraOnly") and (not AI_TERMS.search(text) or not INFRA_TERMS.search(text))):
         return None
     date = date_string(published)
     if not date or date[:10] > datetime.now(timezone.utc).date().isoformat():
@@ -145,7 +149,8 @@ def release_articles(source):
 class PageMetadata(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.meta, self.links = {}, []
+        self.meta, self.links, self.anchors = {}, [], []
+        self.current_link, self.link_text = None, []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -153,6 +158,16 @@ class PageMetadata(HTMLParser):
             self.meta[attrs.get("property", attrs.get("name", ""))] = attrs.get("content", "")
         if tag == "a" and attrs.get("href"):
             self.links.append(attrs["href"])
+            self.current_link, self.link_text = attrs['href'], []
+
+    def handle_data(self, data):
+        if self.current_link is not None:
+            self.link_text.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == 'a' and self.current_link is not None:
+            self.anchors.append((self.current_link, clean(' '.join(self.link_text))))
+            self.current_link = None
 
 
 def blog_articles(source):
@@ -177,7 +192,7 @@ def blog_articles(source):
 def crossref_articles(source):
     query = urllib.parse.urlencode({"query.container-title": source["crossref"], "rows": 100,
                                    "filter": f"from-pub-date:{datetime.now(timezone.utc).year - 1}-01-01,type:proceedings-article",
-                                   "sort": "published", "order": "desc"})
+                                   })
     records = json.loads(fetch("https://api.crossref.org/works?" + query))["message"]["items"]
     out = []
     for record in records:
@@ -196,6 +211,21 @@ def crossref_articles(source):
 
 def dblp_articles(source):
     year = datetime.now(timezone.utc).year
+    if source.get('proceedingsTemplate'):
+        try:
+            url = source['proceedingsTemplate'].format(year=year, yy=str(year)[-2:])
+            page = PageMetadata()
+            page.feed(fetch(url))
+            out = []
+            for href, title in page.anchors:
+                if re.search(source['paperPattern'], href) and len(title) > 15:
+                    article = make_article(source, title, urllib.parse.urljoin(url, href), str(year))
+                    if article:
+                        out.append(article)
+            if out:
+                return out, 'Official proceedings'
+        except (ValueError, urllib.error.URLError, TimeoutError):
+            pass
     q = urllib.parse.urlencode({"q": f"stream:streams/conf/{source['key']}: year:{year}:", "h": 1000, "format": "json"})
     try:
         response = json.loads(fetch("https://dblp.org/search/publ/api?" + q))
@@ -212,7 +242,9 @@ def dblp_articles(source):
             if a:
                 a["indexUrl"] = info["url"]
                 out.append(a)
-        return out, "DBLP"
+        if out:
+            return out, "DBLP"
+        return crossref_articles(source), "Crossref fallback"
     except (ValueError, KeyError, urllib.error.URLError, TimeoutError):
         return crossref_articles(source), "Crossref fallback"
 
@@ -254,7 +286,7 @@ def main():
             health.append(status)
             print(f"{status['id']}: {status['status']} ({status['count']})", flush=True)
     success = sum(s["status"] == "ok" for s in health)
-    result = {"updatedAt": utc_now(), "lastSuccessfulAt": utc_now() if success else old.get("lastSuccessfulAt"),
+    result = {"updatedAt": utc_now() if success else old.get("updatedAt"), "attemptedAt": utc_now(), "lastSuccessfulAt": utc_now() if success else old.get("lastSuccessfulAt"),
               "health": health, "articles": merge_articles(old["articles"], incoming)}
     write_json(DATA / "feed.json", result)
     print(f"Collected {len(incoming)} entries; {success}/{len(sources)} sources available; {len(result['articles'])} total.")

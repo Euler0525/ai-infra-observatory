@@ -2,7 +2,7 @@ name: Daily observatory
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths-ignore: ['README.md', 'docs/**']
   schedule:
     - cron: '0 1 * * *' # 09:00 Asia/Shanghai; GitHub may delay scheduled runs.
@@ -28,6 +28,7 @@ jobs:
     timeout-minutes: 20
     outputs:
       mail_ready: ${{ steps.mail-config.outputs.ready }}
+      collected: ${{ steps.collect.outcome }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -98,13 +99,13 @@ jobs:
         uses: actions/deploy-pages@v4
   newsletter:
     needs: [update, deploy]
-    if: needs.update.outputs.mail_ready == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.send_email))
+    if: needs.update.outputs.mail_ready == 'true' && needs.update.outputs.collected == 'success' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.send_email))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: master
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
