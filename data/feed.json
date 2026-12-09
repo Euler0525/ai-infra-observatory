@@ -1,189 +1,189 @@
 {
-  "updatedAt": "2026-12-09T02:44:13+00:00",
-  "attemptedAt": "2026-12-09T02:44:13+00:00",
-  "lastSuccessfulAt": "2026-12-09T02:44:13+00:00",
+  "updatedAt": "2026-12-09T02:45:56+00:00",
+  "attemptedAt": "2026-12-09T02:45:56+00:00",
+  "lastSuccessfulAt": "2026-12-09T02:45:56+00:00",
   "health": [
     {
       "id": "mlsys",
       "status": "ok",
       "count": 101,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-09T02:44:01+00:00"
+      "checkedAt": "2026-12-09T02:45:50+00:00"
     },
     {
       "id": "nips",
       "status": "ok",
-      "count": 4,
+      "count": 6,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-09T02:44:04+00:00"
+      "checkedAt": "2026-12-09T02:45:52+00:00"
     },
     {
       "id": "icml",
       "status": "ok",
-      "count": 2,
+      "count": 4,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-09T02:44:03+00:00"
+      "checkedAt": "2026-12-09T02:45:50+00:00"
     },
     {
       "id": "iclr",
       "status": "ok",
       "count": 206,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-09T02:44:01+00:00"
+      "checkedAt": "2026-12-09T02:45:50+00:00"
     },
     {
       "id": "sosp",
       "status": "ok",
       "count": 19,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-09T02:44:04+00:00"
+      "checkedAt": "2026-12-09T02:45:53+00:00"
     },
     {
       "id": "osdi",
       "status": "ok",
       "count": 25,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-09T02:44:01+00:00"
+      "checkedAt": "2026-12-09T02:45:50+00:00"
     },
     {
       "id": "nsdi",
       "status": "ok",
       "count": 18,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-09T02:44:02+00:00"
+      "checkedAt": "2026-12-09T02:45:50+00:00"
     },
     {
       "id": "eurosys",
       "status": "ok",
       "count": 17,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-09T02:44:07+00:00"
+      "checkedAt": "2026-12-09T02:45:52+00:00"
     },
     {
       "id": "usenix",
-      "status": "error",
-      "count": 0,
-      "error": "HTTPError",
-      "checkedAt": "2026-12-09T02:44:08+00:00"
+      "status": "ok",
+      "count": 5,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-09T02:45:52+00:00"
     },
     {
       "id": "asplos",
       "status": "ok",
       "count": 14,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-09T02:44:05+00:00"
+      "checkedAt": "2026-12-09T02:45:55+00:00"
     },
     {
       "id": "isca",
-      "status": "error",
-      "count": 0,
-      "error": "HTTPError",
-      "checkedAt": "2026-12-09T02:44:06+00:00"
+      "status": "ok",
+      "count": 4,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-09T02:45:53+00:00"
     },
     {
       "id": "micro",
       "status": "ok",
       "count": 22,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-09T02:44:07+00:00"
+      "checkedAt": "2026-12-09T02:45:56+00:00"
     },
     {
       "id": "hpca",
       "status": "ok",
-      "count": 18,
+      "count": 17,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-09T02:44:11+00:00"
+      "checkedAt": "2026-12-09T02:45:54+00:00"
     },
     {
       "id": "arxiv",
       "status": "ok",
       "count": 135,
       "method": "feed",
-      "checkedAt": "2026-12-09T02:44:13+00:00"
+      "checkedAt": "2026-12-09T02:45:53+00:00"
     },
     {
       "id": "nvidia",
       "status": "ok",
       "count": 39,
       "method": "feed",
-      "checkedAt": "2026-12-09T02:44:08+00:00"
+      "checkedAt": "2026-12-09T02:45:53+00:00"
     },
     {
       "id": "meta",
       "status": "ok",
       "count": 3,
       "method": "feed",
-      "checkedAt": "2026-12-09T02:44:08+00:00"
+      "checkedAt": "2026-12-09T02:45:53+00:00"
     },
     {
       "id": "google",
       "status": "ok",
       "count": 1,
       "method": "feed",
-      "checkedAt": "2026-12-09T02:44:08+00:00"
+      "checkedAt": "2026-12-09T02:45:54+00:00"
     },
     {
       "id": "pytorch",
       "status": "ok",
       "count": 5,
       "method": "feed",
-      "checkedAt": "2026-12-09T02:44:09+00:00"
+      "checkedAt": "2026-12-09T02:45:54+00:00"
     },
     {
       "id": "huggingface",
       "status": "ok",
       "count": 11,
       "method": "feed",
-      "checkedAt": "2026-12-09T02:44:08+00:00"
+      "checkedAt": "2026-12-09T02:45:54+00:00"
     },
     {
       "id": "vllm-blog",
       "status": "ok",
       "count": 8,
       "method": "blog",
-      "checkedAt": "2026-12-09T02:44:10+00:00"
+      "checkedAt": "2026-12-09T02:45:56+00:00"
     },
     {
       "id": "sglang-blog",
       "status": "error",
       "count": 0,
       "error": "ValueError",
-      "checkedAt": "2026-12-09T02:44:09+00:00"
+      "checkedAt": "2026-12-09T02:45:55+00:00"
     },
     {
       "id": "vllm-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-09T02:44:09+00:00"
+      "checkedAt": "2026-12-09T02:45:55+00:00"
     },
     {
       "id": "sglang-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-09T02:44:10+00:00"
+      "checkedAt": "2026-12-09T02:45:55+00:00"
     },
     {
       "id": "pytorch-releases",
       "status": "ok",
       "count": 14,
       "method": "release",
-      "checkedAt": "2026-12-09T02:44:10+00:00"
+      "checkedAt": "2026-12-09T02:45:56+00:00"
     },
     {
       "id": "triton-releases",
       "status": "ok",
       "count": 8,
       "method": "release",
-      "checkedAt": "2026-12-09T02:44:10+00:00"
+      "checkedAt": "2026-12-09T02:45:56+00:00"
     },
     {
       "id": "transformers-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-09T02:44:11+00:00"
+      "checkedAt": "2026-12-09T02:45:56+00:00"
     }
   ],
   "articles": [
@@ -4948,6 +4948,57 @@
         "分布式训练"
       ],
       "summary": "Meta launches Muse Spark Open, a coding-optimized 816B mixture-of-experts (MoE) model with 42B active parameters and a 1M token context window. Trained on...",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "752d9a2e94d462ab",
+      "title": "Ai Enabled Digital Twins Enabling Integrated Production Optimization and Autonomous Operations",
+      "url": "https://doi.org/10.2118/234113-ms",
+      "publishedAt": "2026-10-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-09T02:45:52+00:00",
+      "source": "ATC",
+      "sourceId": "usenix",
+      "type": "paper",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Abstract ADNOC has deployed an AI enabled Production System Optimization (AiPSO) solution to digitally transform production operations and maximize asset performance across thousands of wells, multiple production networks, and reservoirs. AiPSO addresses legacy surveillance approaches, delayed diagnostics, and continuously evolving operating practices by delivering real-time, integrated production intelligence from reservoir to export. The soluti",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "9943284d6fb9272b",
+      "title": "Physics-Informed Digital Framework for Emissions Characterization and Use-Case Applications",
+      "url": "https://doi.org/10.2118/234192-ms",
+      "publishedAt": "2026-10-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-09T02:45:52+00:00",
+      "source": "ATC",
+      "sourceId": "usenix",
+      "type": "paper",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Abstract Emissions quantification and production surveillance are commonly implemented as separate measurement workflows, relying on dedicated gas sensors, intrusive instrumentation, or periodic surveys that are difficult to scale across heterogeneous facilities and changing operating conditions. This paper presents a physics-informed emissions-quantification framework that couples upstream fuel metering with remote atmospheric inversion to recon",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "36ccbe8e4a69f9b7",
+      "title": "Geothermal Electricity Production Capacity from Eagle Ford Formation: Framework and Comprehensive Assessment",
+      "url": "https://doi.org/10.2118/233795-ms",
+      "publishedAt": "2026-10-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-09T02:45:52+00:00",
+      "source": "ATC",
+      "sourceId": "usenix",
+      "type": "paper",
+      "topics": [
+        "集群与网络"
+      ],
+      "summary": "Abstract Existing hydrocarbon wells are good candidates for geothermal energy. For instance, Enhanced Geothermal Systems (EGS) have shown promising potential for electricity generation from the Eagle Ford Formation. Despite this potential, the producible electricity may not be economically feasible. Therefore, we introduce a novel framework for scalable multi-local EGS systems (ML-EGS). The ML-EGS framework defines a criterion to evaluate existin",
       "summaryOrigin": "source_excerpt"
     },
     {
@@ -13947,6 +13998,23 @@
       "summaryOrigin": "source_excerpt"
     },
     {
+      "id": "3a676b795e1bb0ec",
+      "title": "Horizontal Well Performance Predictions for Carbon Storage Using Deep Neural Networks",
+      "url": "https://doi.org/10.2118/228042-ms",
+      "publishedAt": "2025-10-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-09T02:45:52+00:00",
+      "source": "ATC",
+      "sourceId": "usenix",
+      "type": "paper",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Abstract This work aims to develop a deep learning-based proxy model for near real-time prediction of horizontal well performance using available vertical well data for field-scale carbon capture and storage (CCS) projects. Traditional full-physics reservoir simulations for Area of Review (AoR) and well injectivity assessments are computationally expensive for field-scale high resolution models, particularly for scenario-based injectivity assessm",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
       "id": "1b84abbf3554f798",
       "title": "Real-Time, Data-Driven Cuttings Concentration Estimation Across a Wide Range of Drilling Conditions",
       "url": "https://doi.org/10.2118/228095-ms",
@@ -14084,6 +14152,22 @@
       ],
       "summary": "Abstract The effectiveness of steam assisted gravity drainage (SAGD) development is highly dependent on the stable development of the steam chamber and effective control for subcool to prevent steam breakthrough. To address these challenges, this study proposes a hybrid optimization and control framework for dynamically optimizing key injection–production parameters. A heterogeneous SAGD numerical model was established to capture the coupled ther",
       "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "b458f1057db5240a",
+      "title": "Characterizing Mobile SoC for Accelerating Heterogeneous LLM Inference",
+      "url": "https://doi.org/10.1145/3731569.3764808",
+      "publishedAt": "2025-10-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-09T02:45:53+00:00",
+      "source": "SOSP",
+      "sourceId": "sosp",
+      "type": "paper",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
     },
     {
       "id": "65724b9d55679007",
