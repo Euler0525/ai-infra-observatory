@@ -3,6 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+from datetime import datetime
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -15,6 +16,43 @@ def load(name):
 
 
 collector, newsletter = load('collect'), load('newsletter')
+daily_check = load('check_daily_update')
+
+
+class ScheduleTests(unittest.TestCase):
+    now = datetime.fromisoformat('2026-12-09T09:17:00+08:00')
+    fresh = {'lastSuccessfulAt':'2026-12-09T01:03:00Z'}
+    succeeded = {'event':'schedule','head_branch':'master','conclusion':'success','updated_at':'2026-12-09T01:05:00Z'}
+
+    def test_missing_schedule_is_recovered(self):
+        self.assertTrue(daily_check.needs_update('schedule', self.fresh, [], self.now))
+
+    def test_successful_scheduled_deployment_skips_backup(self):
+        self.assertFalse(daily_check.needs_update('schedule', self.fresh, [self.succeeded], self.now))
+
+    def test_failed_deployment_is_retried(self):
+        failed = {**self.succeeded, 'conclusion':'failure'}
+        self.assertTrue(daily_check.needs_update('schedule', self.fresh, [failed], self.now))
+
+    def test_stale_data_is_retried_even_if_workflow_succeeded(self):
+        stale = {'lastSuccessfulAt':'2026-12-08T09:03:00Z'}
+        self.assertTrue(daily_check.needs_update('schedule', stale, [self.succeeded], self.now))
+
+    def test_update_before_nine_does_not_replace_daily_edition(self):
+        early = {'lastSuccessfulAt':'2026-12-09T00:59:00Z'}
+        self.assertTrue(daily_check.needs_update('schedule', early, [self.succeeded], self.now))
+
+    def test_manual_and_push_runs_always_work(self):
+        for event in ['workflow_dispatch','push']:
+            self.assertTrue(daily_check.needs_update(event, self.fresh, [self.succeeded], self.now))
+
+    def test_success_before_latest_data_cannot_hide_failed_deploy(self):
+        later_data = {'lastSuccessfulAt':'2026-12-09T01:10:00Z'}
+        self.assertTrue(daily_check.needs_update('schedule', later_data, [self.succeeded], self.now))
+
+    def test_manual_run_does_not_suppress_scheduled_email(self):
+        manual = {**self.succeeded, 'event':'workflow_dispatch'}
+        self.assertTrue(daily_check.needs_update('schedule', self.fresh, [manual], self.now))
 
 
 class CollectionTests(unittest.TestCase):

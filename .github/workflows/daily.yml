@@ -6,6 +6,7 @@ on:
     paths-ignore: ['README.md', 'docs/**']
   schedule:
     - cron: '0 1 * * *' # 09:00 Asia/Shanghai; GitHub may delay scheduled runs.
+    - cron: '17,47 1 * * *' # 09:17 / 09:47 catch-up checks, away from the hourly peak.
   workflow_dispatch:
     inputs:
       send_email:
@@ -14,6 +15,7 @@ on:
         default: false
 
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
@@ -23,7 +25,26 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  schedule-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run_update: ${{ steps.check.outputs.run_update }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check whether today's scheduled edition already succeeded
+        id: check
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/check_daily_update.py
   update:
+    needs: schedule-check
+    if: needs.schedule-check.outputs.run_update == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     outputs:
@@ -31,6 +52,8 @@ jobs:
       collected: ${{ steps.collect.outcome }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: master
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
