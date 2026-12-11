@@ -1,189 +1,189 @@
 {
-  "updatedAt": "2026-12-11T16:16:42+00:00",
-  "attemptedAt": "2026-12-11T16:16:42+00:00",
-  "lastSuccessfulAt": "2026-12-11T16:16:42+00:00",
+  "updatedAt": "2026-12-11T16:31:07+00:00",
+  "attemptedAt": "2026-12-11T16:31:07+00:00",
+  "lastSuccessfulAt": "2026-12-11T16:31:07+00:00",
   "health": [
     {
       "id": "mlsys",
       "status": "ok",
       "count": 101,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-11T16:16:28+00:00"
+      "checkedAt": "2026-12-11T16:30:54+00:00"
     },
     {
       "id": "nips",
       "status": "ok",
-      "count": 4,
+      "count": 6,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-11T16:16:32+00:00"
+      "checkedAt": "2026-12-11T16:30:58+00:00"
     },
     {
       "id": "icml",
       "status": "ok",
       "count": 4,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-11T16:16:30+00:00"
+      "checkedAt": "2026-12-11T16:30:56+00:00"
     },
     {
       "id": "iclr",
       "status": "ok",
       "count": 206,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-11T16:16:29+00:00"
+      "checkedAt": "2026-12-11T16:30:55+00:00"
     },
     {
       "id": "sosp",
       "status": "ok",
       "count": 18,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-11T16:16:31+00:00"
+      "checkedAt": "2026-12-11T16:30:59+00:00"
     },
     {
       "id": "osdi",
       "status": "ok",
       "count": 25,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-11T16:16:33+00:00"
+      "checkedAt": "2026-12-11T16:30:59+00:00"
     },
     {
       "id": "nsdi",
       "status": "ok",
       "count": 18,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-11T16:16:35+00:00"
+      "checkedAt": "2026-12-11T16:31:01+00:00"
     },
     {
       "id": "eurosys",
       "status": "ok",
-      "count": 21,
+      "count": 26,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-11T16:16:36+00:00"
+      "checkedAt": "2026-12-11T16:31:00+00:00"
     },
     {
       "id": "usenix",
-      "status": "ok",
-      "count": 5,
-      "method": "Crossref fallback",
-      "checkedAt": "2026-12-11T16:16:35+00:00"
-    },
-    {
-      "id": "asplos",
       "status": "error",
       "count": 0,
       "error": "HTTPError",
-      "checkedAt": "2026-12-11T16:16:36+00:00"
+      "checkedAt": "2026-12-11T16:31:02+00:00"
+    },
+    {
+      "id": "asplos",
+      "status": "ok",
+      "count": 12,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-11T16:31:01+00:00"
     },
     {
       "id": "isca",
       "status": "ok",
       "count": 5,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-11T16:16:40+00:00"
+      "checkedAt": "2026-12-11T16:31:04+00:00"
     },
     {
       "id": "micro",
       "status": "ok",
       "count": 23,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-11T16:16:38+00:00"
+      "checkedAt": "2026-12-11T16:31:06+00:00"
     },
     {
       "id": "hpca",
-      "status": "ok",
-      "count": 18,
-      "method": "Crossref fallback",
-      "checkedAt": "2026-12-11T16:16:39+00:00"
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-11T16:31:04+00:00"
     },
     {
       "id": "arxiv",
       "status": "ok",
       "count": 141,
       "method": "feed",
-      "checkedAt": "2026-12-11T16:16:42+00:00"
+      "checkedAt": "2026-12-11T16:31:06+00:00"
     },
     {
       "id": "nvidia",
       "status": "ok",
       "count": 38,
       "method": "feed",
-      "checkedAt": "2026-12-11T16:16:38+00:00"
+      "checkedAt": "2026-12-11T16:31:04+00:00"
     },
     {
       "id": "meta",
       "status": "ok",
       "count": 3,
       "method": "feed",
-      "checkedAt": "2026-12-11T16:16:38+00:00"
+      "checkedAt": "2026-12-11T16:31:04+00:00"
     },
     {
       "id": "google",
       "status": "ok",
       "count": 1,
       "method": "feed",
-      "checkedAt": "2026-12-11T16:16:39+00:00"
+      "checkedAt": "2026-12-11T16:31:04+00:00"
     },
     {
       "id": "pytorch",
       "status": "ok",
       "count": 6,
       "method": "feed",
-      "checkedAt": "2026-12-11T16:16:40+00:00"
+      "checkedAt": "2026-12-11T16:31:06+00:00"
     },
     {
       "id": "huggingface",
       "status": "ok",
       "count": 12,
       "method": "feed",
-      "checkedAt": "2026-12-11T16:16:39+00:00"
+      "checkedAt": "2026-12-11T16:31:05+00:00"
     },
     {
       "id": "vllm-blog",
       "status": "ok",
       "count": 8,
       "method": "blog",
-      "checkedAt": "2026-12-11T16:16:41+00:00"
+      "checkedAt": "2026-12-11T16:31:06+00:00"
     },
     {
       "id": "sglang-blog",
       "status": "error",
       "count": 0,
       "error": "ValueError",
-      "checkedAt": "2026-12-11T16:16:40+00:00"
+      "checkedAt": "2026-12-11T16:31:06+00:00"
     },
     {
       "id": "vllm-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-11T16:16:41+00:00"
+      "checkedAt": "2026-12-11T16:31:06+00:00"
     },
     {
       "id": "sglang-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-11T16:16:41+00:00"
+      "checkedAt": "2026-12-11T16:31:06+00:00"
     },
     {
       "id": "pytorch-releases",
       "status": "ok",
       "count": 14,
       "method": "release",
-      "checkedAt": "2026-12-11T16:16:42+00:00"
+      "checkedAt": "2026-12-11T16:31:06+00:00"
     },
     {
       "id": "triton-releases",
       "status": "ok",
       "count": 8,
       "method": "release",
-      "checkedAt": "2026-12-11T16:16:42+00:00"
+      "checkedAt": "2026-12-11T16:31:07+00:00"
     },
     {
       "id": "transformers-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-11T16:16:42+00:00"
+      "checkedAt": "2026-12-11T16:31:07+00:00"
     }
   ],
   "articles": [
@@ -10737,6 +10737,40 @@
       "summaryOrigin": "metadata"
     },
     {
+      "id": "756a79f281f9e6b4",
+      "title": "TokenFlow: Responsive LLM Text Streaming Serving under Request Burst via Preemptive Scheduling",
+      "url": "https://doi.org/10.1145/3767295.3769328",
+      "publishedAt": "2026-04-26",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-11T16:31:00+00:00",
+      "source": "EuroSys",
+      "sourceId": "eurosys",
+      "type": "paper",
+      "topics": [
+        "推理与服务",
+        "集群与网络"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "a0188ced89a6a12d",
+      "title": "Bridging the GPU Utilization Gap: Predictive Multi-Dimensional Resource Scheduling for AI Workloads",
+      "url": "https://doi.org/10.1145/3767295.3803579",
+      "publishedAt": "2026-04-26",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-11T16:31:00+00:00",
+      "source": "EuroSys",
+      "sourceId": "eurosys",
+      "type": "paper",
+      "topics": [
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
       "id": "f80d20cf72cd30cf",
       "title": "SAS: Sparse Attention Synthesizer for Efficient Language Model Inference",
       "url": "https://doi.org/10.1145/3767295.3769364",
@@ -11264,6 +11298,40 @@
       ],
       "summary": "PyTorch 2.11.0 Release Notes - [Highlights](highlights) - [Backwards Incompatible Changes](backwards-incompatible-changes) - [Deprecations](deprecations) - [New Features](new-features) - [Improvements](improvements) - [Bug fixes](bug-fixes) - [Performance](performance) - [Documentation](documentation) - [Developers](developers) - [Security](security) Highlights Added Support for Differentiable Collectives for Distributed Training FlexAttention no",
       "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "0bdc62392b841349",
+      "title": "LAER-MoE: Load-Adaptive Expert Re-layout for Efficient Mixture-of-Experts Training",
+      "url": "https://doi.org/10.1145/3779212.3790180",
+      "publishedAt": "2026-03-22",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-11T16:31:01+00:00",
+      "source": "ASPLOS",
+      "sourceId": "asplos",
+      "type": "paper",
+      "topics": [
+        "推理与服务",
+        "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "0db9ba75815a66af",
+      "title": "Shift Parallelism: Low-Latency, High-Throughput LLM Inference for Dynamic Workloads",
+      "url": "https://doi.org/10.1145/3779212.3790219",
+      "publishedAt": "2026-03-22",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-11T16:31:01+00:00",
+      "source": "ASPLOS",
+      "sourceId": "asplos",
+      "type": "paper",
+      "topics": [
+        "推理与服务",
+        "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
     },
     {
       "id": "a071ba862f0e798e",
@@ -19315,6 +19383,22 @@
       "source": "Hugging Face",
       "sourceId": "huggingface",
       "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "ea9730377a06ca57",
+      "title": "Stateful Large Language Model Serving with Pensieve",
+      "url": "https://doi.org/10.1145/3689031.3696086",
+      "publishedAt": "2025-03-30",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-11T16:31:00+00:00",
+      "source": "EuroSys",
+      "sourceId": "eurosys",
+      "type": "paper",
       "topics": [
         "推理与服务"
       ],
