@@ -1,192 +1,1335 @@
 {
-  "updatedAt": "2026-12-14T15:29:42+00:00",
-  "attemptedAt": "2026-12-14T15:29:42+00:00",
-  "lastSuccessfulAt": "2026-12-14T15:29:42+00:00",
+  "updatedAt": "2026-12-15T20:10:25+00:00",
+  "attemptedAt": "2026-12-15T20:10:25+00:00",
+  "lastSuccessfulAt": "2026-12-15T20:10:25+00:00",
   "health": [
     {
       "id": "mlsys",
       "status": "ok",
       "count": 101,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-14T15:29:28+00:00"
+      "checkedAt": "2026-12-15T20:10:12+00:00"
     },
     {
       "id": "nips",
       "status": "ok",
       "count": 2,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-14T15:29:35+00:00"
+      "checkedAt": "2026-12-15T20:10:16+00:00"
     },
     {
       "id": "icml",
       "status": "ok",
       "count": 4,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-14T15:29:30+00:00"
+      "checkedAt": "2026-12-15T20:10:14+00:00"
     },
     {
       "id": "iclr",
       "status": "ok",
       "count": 206,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-14T15:29:28+00:00"
+      "checkedAt": "2026-12-15T20:10:13+00:00"
     },
     {
       "id": "sosp",
       "status": "ok",
-      "count": 17,
+      "count": 19,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-14T15:29:33+00:00"
+      "checkedAt": "2026-12-15T20:10:14+00:00"
     },
     {
       "id": "osdi",
       "status": "ok",
       "count": 25,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-14T15:29:33+00:00"
+      "checkedAt": "2026-12-15T20:10:21+00:00"
     },
     {
       "id": "nsdi",
       "status": "ok",
       "count": 18,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-14T15:29:35+00:00"
+      "checkedAt": "2026-12-15T20:10:21+00:00"
     },
     {
       "id": "eurosys",
       "status": "ok",
-      "count": 14,
+      "count": 20,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-14T15:29:37+00:00"
+      "checkedAt": "2026-12-15T20:10:16+00:00"
     },
     {
       "id": "usenix",
       "status": "ok",
-      "count": 5,
+      "count": 7,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-14T15:29:37+00:00"
+      "checkedAt": "2026-12-15T20:10:17+00:00"
     },
     {
       "id": "asplos",
       "status": "ok",
       "count": 15,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-14T15:29:37+00:00"
+      "checkedAt": "2026-12-15T20:10:21+00:00"
     },
     {
       "id": "isca",
-      "status": "error",
-      "count": 0,
-      "error": "HTTPError",
-      "checkedAt": "2026-12-14T15:29:38+00:00"
+      "status": "ok",
+      "count": 7,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-15T20:10:19+00:00"
     },
     {
       "id": "micro",
       "status": "ok",
       "count": 23,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-14T15:29:41+00:00"
+      "checkedAt": "2026-12-15T20:10:21+00:00"
     },
     {
       "id": "hpca",
       "status": "ok",
-      "count": 17,
+      "count": 19,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-14T15:29:41+00:00"
+      "checkedAt": "2026-12-15T20:10:23+00:00"
     },
     {
       "id": "arxiv",
       "status": "ok",
-      "count": 134,
+      "count": 140,
       "method": "feed",
-      "checkedAt": "2026-12-14T15:29:40+00:00"
+      "checkedAt": "2026-12-15T20:10:24+00:00"
     },
     {
       "id": "nvidia",
       "status": "ok",
-      "count": 37,
+      "count": 38,
       "method": "feed",
-      "checkedAt": "2026-12-14T15:29:38+00:00"
+      "checkedAt": "2026-12-15T20:10:21+00:00"
     },
     {
       "id": "meta",
       "status": "ok",
       "count": 3,
       "method": "feed",
-      "checkedAt": "2026-12-14T15:29:39+00:00"
+      "checkedAt": "2026-12-15T20:10:21+00:00"
     },
     {
       "id": "google",
       "status": "ok",
       "count": 1,
       "method": "feed",
-      "checkedAt": "2026-12-14T15:29:39+00:00"
+      "checkedAt": "2026-12-15T20:10:22+00:00"
     },
     {
       "id": "pytorch",
       "status": "ok",
       "count": 5,
       "method": "feed",
-      "checkedAt": "2026-12-14T15:29:40+00:00"
+      "checkedAt": "2026-12-15T20:10:24+00:00"
     },
     {
       "id": "huggingface",
       "status": "ok",
       "count": 12,
       "method": "feed",
-      "checkedAt": "2026-12-14T15:29:40+00:00"
+      "checkedAt": "2026-12-15T20:10:22+00:00"
     },
     {
       "id": "vllm-blog",
       "status": "ok",
       "count": 8,
       "method": "blog",
-      "checkedAt": "2026-12-14T15:29:41+00:00"
+      "checkedAt": "2026-12-15T20:10:24+00:00"
     },
     {
       "id": "sglang-blog",
       "status": "error",
       "count": 0,
       "error": "ValueError",
-      "checkedAt": "2026-12-14T15:29:40+00:00"
+      "checkedAt": "2026-12-15T20:10:24+00:00"
     },
     {
       "id": "vllm-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-14T15:29:41+00:00"
+      "checkedAt": "2026-12-15T20:10:24+00:00"
     },
     {
       "id": "sglang-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-14T15:29:41+00:00"
+      "checkedAt": "2026-12-15T20:10:25+00:00"
     },
     {
       "id": "pytorch-releases",
       "status": "ok",
       "count": 14,
       "method": "release",
-      "checkedAt": "2026-12-14T15:29:42+00:00"
+      "checkedAt": "2026-12-15T20:10:25+00:00"
     },
     {
       "id": "triton-releases",
       "status": "ok",
       "count": 8,
       "method": "release",
-      "checkedAt": "2026-12-14T15:29:42+00:00"
+      "checkedAt": "2026-12-15T20:10:25+00:00"
     },
     {
       "id": "transformers-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-14T15:29:42+00:00"
+      "checkedAt": "2026-12-15T20:10:25+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "e8168087e7b54f50",
+      "title": "When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM",
+      "url": "https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce",
+      "publishedAt": "2026-12-15",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:22+00:00",
+      "source": "vLLM Blog",
+      "sourceId": "vllm-blog",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "分布式训练"
+      ],
+      "summary": "A trace blamed all-reduce in tensor-parallel vLLM. A transfer bound showed that the bytes could not explain the delay. The real causes were graph capture and th",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "084cf8d57ec7a146",
+      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+      "url": "https://arxiv.org/abs/2612.22935v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an interior batch size that shrinks as contexts grow, and existing engines miss it: serial execution forfeits up to 6.35x decode throughput, and datacent",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "157e0942143bb0fb",
+      "title": "Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors",
+      "url": "https://arxiv.org/abs/2612.22881v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Whether transformer language models genuinely acquire substructural invariants -- unrestricted structural use, affine use-at-most-once ownership, and linear use-exactly-once quantum resource conservation -- is typically confounded by uneven pretraining exposure and non-isomorphic benchmarks. We compile canonical stabilizer directed acyclic graphs (ResourceFlowDAG) one-to-one into Structural Python, Affine Move-Only Rust (edition 2024), and Linear",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a8570581f77421ac",
+      "title": "EmuSpMM: Emulating FP64 Sparse Matrix-Matrix Multiplication on AI-Centric Accelerators",
+      "url": "https://arxiv.org/abs/2612.22735v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "Modern AI-centric accelerators shrink or omit native FP64 pipelines in favor of low-precision matrix engines, creating a hardware gap for double-precision sparse matrix-matrix multiplication (FP64 SpMM). FP64 emulation works well for dense matrix multiplication, but irregular SpMM amplifies memory traffic and can erase matrix-engine compute gains. We present EmuSpMM, a cross-architecture system that emulates FP64 SpMM on INT8 matrix engines for i",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "3d452147a4d7685e",
+      "title": "SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems",
+      "url": "https://arxiv.org/abs/2612.22716v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Vehicle Routing Problems (VRPs) arise across many real-world constraint combinations. Recent neural combinatorial optimization approaches perform well on individual variants but often fail to generalize across unseen constraint combinations. We hypothesize that existing neural decoders entangle local feasibility signals (current vehicle state) with global structural signals (spatial organization of the instance), tying learned decisions to the tr",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a3c1b9fa5bb044bf",
+      "title": "Inverse Folding with Assignment Flow Matching",
+      "url": "https://arxiv.org/abs/2612.22708v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "Inverse folding is the task of designing protein sequences compatible with a given backbone and molecular environment. Leading approaches choose residues autoregressively, in a number of steps that grows with sequence length. In this work, we introduce InverseFlow, a message-passing neural network that updates all residues in parallel through continuous flow matching. We propose a simple formulation of assignment flow matching where the flow velo",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "fe350d5ae3fac2cd",
+      "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+      "url": "https://arxiv.org/abs/2612.22688v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Long-context LLM inference rapidly exhausts GPU memory capacity as the KV cache grows with sequence length. While KV cache offloading can expand GPU memory capacity using host memory (i.e., hierarchical KV caching), the host-GPU interconnect bandwidth is the bottleneck. To overcome this, existing offloading systems propose to reduce the KV cache loading traffic via lossy sparsity or quantization. However, this can significantly hurt token generat",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "25bc1822b5842596",
+      "title": "Multi-Agent Differentiable Simulators",
+      "url": "https://arxiv.org/abs/2612.22657v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "Differentiable simulators let gradient methods fit dynamical systems to data, yet multi-agent systems have largely stayed outside this development. We define the multi-agent differentiable simulator (MADS) by six characteristics, namely differentiability through discrete decisions, multiple agent types, typed relations, agent-aggregate feedback, a ranked structural prior and confined learning. Known domain facts enter in four certainty tiers, fro",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "24d00f2889a5c5de",
+      "title": "Selective Partial Sum Reuse for Bit-Sliced Matrix Multiplication",
+      "url": "https://arxiv.org/abs/2612.22645v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "硬件架构"
+      ],
+      "summary": "Bit-slicing for GEMM computation has become a widely adopted technique for accelerating quantized DNNs, replacing costly integer multiplications with lightweight shift-and-add operations and naturally exposing bit-level sparsity. However, bit-level sparsity alone typically eliminates only about half of the additions. Although prior studies have attempted to go beyond this limit through comprehensive reuse of partial sums across all exposed bit-ve",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "68b4f1db1b2ae216",
+      "title": "AgentTax: Understanding AI Coding Agents as an Emerged Systems Workload",
+      "url": "https://arxiv.org/abs/2612.22614v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "AI coding agents turn a user's goal into commands, file edits, and job submissions. They have thus become users of shared computer systems, which were designed for humans working at a terminal. A human's pace kept repeated operations on these systems cheap, but agents work much faster. We define the agent tax as the extra load that an agent puts on a shared system beyond what its task requires. We measured the agent tax on a production high-perfo",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "d0d4a61ad047b151",
+      "title": "Behind The Assembly Line: Detecting LLM Authorship in Compiled Go Binaries",
+      "url": "https://arxiv.org/abs/2612.22549v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Recent studies have shown that Large Language Models (LLMs) leave distinctive stylistic fingerprints in generated source code. However, little is known about how compilation affects these fingerprints and whether they remain identifiable in compiled binaries. In this paper, we investigate LLM authorship attribution in compiled Go binaries. We introduce LLM-GoAsm, a dataset of 5,000 compilable Go programs generated by five LLMs (GPT-5 Mini, Gemini",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "28fa6c1e638bf084",
+      "title": "Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.22527v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练"
+      ],
+      "summary": "Search relevance in large e-commerce marketplaces is difficult to optimize using engagement signals alone: clicks and purchases are sparse, delayed, and biased toward popular or highly exposed items, while semantic relevance is often subjective and multimodal. We present an end-to-end, production-deployed system for improving search relevance in Etsy's two-sided marketplace using human-aligned multimodal large language models (LLMs). We first ali",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "5dd96ee7e7c70750",
+      "title": "AMISim: A Circuit-to-System Modeling Framework for Precise and Scalable Analog Matrix Inversion Architectures",
+      "url": "https://arxiv.org/abs/2612.22502v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "Matrix inversion (INV) is a key primitive in scientific computing, machine learning, and signal processing. Although recent progress has been made toward high-precision and scalable analog matrix inversion, there remains a lack of comprehensive tools for evaluating architectural performance, especially in the presence of hardware non-idealities. We present AMISim, a circuit-to-system modeling framework for high-precision and scalable analog INV a",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "e4f37c0defd6a787",
+      "title": "StreamPart: Fine-Grained and Dynamic Pipeline Partitioning for Multi-GPU Streaming Video Diffusion",
+      "url": "https://arxiv.org/abs/2612.22465v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Autoregressive video diffusion models can transform live video chunk by chunk. A live stream sets two requirements: the output rate must be at least the playback rate, and playback should start as early as possible and never stall. Existing systems such as StreamDiffusionV2 use pipeline parallelism for multi-GPU inference, but they partition the model only between diffusion-transformer blocks, so the VAE's large share of each step limits their sc",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "af7eea317418bd74",
+      "title": "BOLT-KV: Rethinking KV Movement in Confidential LLM Serving",
+      "url": "https://arxiv.org/abs/2612.22447v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Large language model (LLM) serving moves key-value (KV) caches between GPU and CPU memory to support long contexts and concurrent requests. While one request's cache moves in the background, other requests rely on small CPU--GPU transfers to continue decoding. Confidential computing (CC) protects data during execution and CPU--GPU communication, but can reduce transfer concurrency. On an H100 GPU with CC enabled, background KV movement reduces vL",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "4bbaac1459088cc6",
+      "title": "FAKAN: Feature-Adaptive KAN with Conflict-Driven Spline Refinement for Domain-Incremental Learning",
+      "url": "https://arxiv.org/abs/2612.22438v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Domain-incremental learning requires a model to acquire knowledge from a sequence of domains while retaining performance on previously observed domains. Parameter-efficient prompt-learning methods reduce the cost of adapting large pretrained vision transformers, but their classifier components can still face a stability-plasticity trade-off. We study this problem through the lens of additive spline classifiers and introduce FAKAN, a feature-adapt",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "253e193a56d26ab1",
+      "title": "Locally Private Multi-Sampling",
+      "url": "https://arxiv.org/abs/2612.22436v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "Locally private sampling enables synthetic data generation under local differential privacy (LDP) and has shown promise for tasks such as unit testing and generative modeling. However, existing approaches are limited to single-sample release under pure LDP. Extending them to multiple samples via basic composition leads to severe utility degradation and suboptimal privacy-utility tradeoffs. We develop a principled framework for locally private mul",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "6f8e5440ccc312b3",
+      "title": "FreeRoll: An Overlooked Free Lunch for Accelerating Flow Matching Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.22433v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Prior work improves Reinforcement Learning (RL) efficiency for generative models mainly through training strategies. Less attention goes to rollout costs. Rollouts provide samples and rewards for policy updates across RL methods, yet most existing methods adopt a fixed number of sampling steps. Optimizing dynamic sampling budgets could offer a shared, adaptable component without changing existing methods learning objectives or policy update rules",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "98cd62fbc95f55ed",
+      "title": "HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification",
+      "url": "https://arxiv.org/abs/2612.22376v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Accurate land-use and land-cover classification from satellite imagery supports a range of environmental monitoring tasks. Models that rely on a single feature representation may struggle to capture the diverse spatial and spectral patterns present in multispectral data. We propose a hybrid, multi-branch architecture that addresses this limitation. A ResNet-50 convolutional network and a Swin-Tiny transformer jointly extract global features, whic",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "6afc8a7a63b63941",
+      "title": "Efficient Multi-modal Verification of Distributed Protocols",
+      "url": "https://arxiv.org/abs/2612.22330v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "集群与网络"
+      ],
+      "summary": "Formally verifying distributed protocols has traditionally required months of expert effort. Large language models (LLMs) have accelerated this process, but existing protocol verifiers limit what they can do: on large protocols, these verifiers give slow and inconclusive feedback on candidate inductive invariants, and proofs that need mathematical reasoning are beyond the reach of their SMT solvers. We address these challenges with a multi-modal ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "ef6a7a4aa2441d84",
+      "title": "Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving",
+      "url": "https://arxiv.org/abs/2612.22271v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Large language model (LLM) serving deployments jointly involve scheduling, parallelism, KV cache management, and speculation, with optimal settings sensitive to workload, hardware, and HBM KV spilling. Empirical tuning demands long-term dedicated cluster reservations, while existing simulators suffer from fundamental computation-model mismatches: operator-level methods sum isolated operator latencies even though production engines fuse kernels in",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "10a5e1928d1056fd",
+      "title": "Watermarking Post-Trained Language Models on the Entropy Frontier",
+      "url": "https://arxiv.org/abs/2612.22262v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Distortion-free watermarks such as SynthID-Text certify LLM provenance without altering output distributions, yet their power is bounded by next-token entropy---severely compressed by preference and reasoning post-training. Existing fixes force costly trade-offs: temperature scaling erodes reasoning, green-list bias breaks distortion-freeness and falters on sharp logits, and reward-model search slows serving by $7\\times$--$11\\times$. We show most",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "5ae7542f460411a7",
+      "title": "Sumeru-4B: Pushing the Frontier of Scientific Reasoning at 4B Scale",
+      "url": "https://arxiv.org/abs/2612.22238v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "Frontier scientific reasoning in large language models (LLMs) remains concentrated in models with more than ten billion parameters, while compact models struggle with long-chain deduction and cross-disciplinary problem solving. Standard post-training pipelines that combine supervised fine-tuning (SFT), domain-specific reinforcement learning (RL), and multi-teacher on-policy distillation (MOPD) face two obstacles when scaled down to compact LLMs: ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "acd37e3d494e8dbf",
+      "title": "FedPDS: Dual-Path Personalized Federated Learning Under Dynamic Class-Proportion Shift",
+      "url": "https://arxiv.org/abs/2612.22223v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "In personalized federated learning with intermittent client participation, dynamic class proportion shift affects current predictions and changes class contributions to shared backbone gradients. We propose FedPDS (Federated Proportion-Guided Dual-Path Supervision) for federated classification with changing class proportions and approximately stable class-conditional distributions. Built on a shared backbone and private classification heads, FedP",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "1cef5b0cd45ac4c0",
+      "title": "Wasserstein Error Bounds for Gaussian Moment Closure in Finite Stochastic Neural Networks",
+      "url": "https://arxiv.org/abs/2612.22212v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Gaussian moment closure (GMC) provides a compact representation of uncertainty in finite stochastic neural networks through layerwise means and full covariances. We establish finite-network Wasserstein error bounds for independent Gaussian parameter blocks, allowing within-layer correlation and singular covariance. An orthogonal activation projection identifies the nonlinear and random-weight contributions to closure error, while Gaussian covaria",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "8ab429d14d4cfce9",
+      "title": "GPU-Accelerated Differentiable Wake Modeling and Reinforcement Learning-Guided Multi-Objective Layout Optimization for Floating Offshore Wind Farms",
+      "url": "https://arxiv.org/abs/2612.22140v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "Planning floating offshore wind farms requires jointly optimizing annual energy production, balance of system (BoS) cost, and damage equivalent load (DEL) under mooring and site constraints. However, existing wake solvers are CPU-bound without differentiable floating coupling, discrete cable routing blocks gradients, and evolutionary algorithms converge slowly in high dimensions. This study develops a GPU-accelerated differentiable floating wake ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "143dc483265b78a1",
+      "title": "Enhancement of Physical Models with Rashomon-Set-Controlled Deep Learning for Robust Inference and Extrapolation",
+      "url": "https://arxiv.org/abs/2612.22138v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "集群与网络"
+      ],
+      "summary": "Physical models offer interpretability and principled extrapolation but are often incomplete. Hybrid models augment a physical component with a flexible data-driven one, yet suffer from equifinality: many distinct decompositions fit the data near-optimally, leading to unstable parameter inference and unreliable extrapolation. We formalize this through the geometry of Rashomon sets over physical parameters and, viewing regularization as a restrict",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "6c35c16e21f5746d",
+      "title": "Probing the DistPFN methods for mitigating label shift",
+      "url": "https://arxiv.org/abs/2612.22130v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "In the ICML 2026 paper 'Mitigating Label Shift in Tabular In-Context Learning via Test-Time Posterior Adjustment', the methods DistPFN and DistPFN-T were proposed for mitigating the effect of label shift on the predictions of posterior class probabilities by tabular foundation and other models. Both methods combine the estimation of prior class probabilities for the test dataset with an application of the posterior correction formula for label sh",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "ac30ec386fc85af4",
+      "title": "Tail-Matched Structure-Preserving Neural Operators for Lévy-Fokker-Planck Equations",
+      "url": "https://arxiv.org/abs/2612.22098v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Learning probability-density operators for Lévy-Fokker-Planck equations presents a fundamental challenge because probability conservation alone cannot ensure accurate tail representation, while conventional nonlocal residual estimators suffer from rapidly increasing relative variance in extreme regions. We develop a tail-matched structure-preserving neural operator framework that jointly addresses these limitations. We establish the asymptotic li",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "367f25ddec018bbd",
+      "title": "Evolving Structural Unfairness Diagnosis in Dynamic Recommendation Graphs via Counterfactual Learning",
+      "url": "https://arxiv.org/abs/2612.22090v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "集群与网络"
+      ],
+      "summary": "Dynamic recommendation systems rely on evolving user-item interaction graphs and increasingly shape users' exposure and opportunities over time. Although recent studies have investigated fairness-aware dynamic graph learning, most of them focus on mitigating prediction disparity at individual snapshots, leaving the temporal formation mechanism of unfairness insufficiently explored. This limitation is particularly important in dynamic recommendati",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "915997b5b4494c57",
+      "title": "Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models",
+      "url": "https://arxiv.org/abs/2612.22051v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Hyper-relational knowledge graphs (HKGs) effectively represent complex facts. While inferring new knowledge in HKGs is a critical problem, current methods cast it as a simple link prediction, assuming that nearly all entities and relations within a fact are known, leaving only a single blank to be filled. However, this restricted assumption may not hold in real-world scenarios in which multiple, or even all, constituent components of a fact may b",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "1f93e7629dce82b2",
+      "title": "No Labels, Some Problems: Continual Adaptation in Data Streams with Label Proportions",
+      "url": "https://arxiv.org/abs/2612.22028v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Learning from Label Proportions (LLP) trains instance-level classifiers using bags of unlabelled instances annotated only with class proportions. Although suitable to privacy-sensitive and annotation-constrained domains, existing LLP methods assume stationary data distributions, whereas real-world data streams evolve under concept drift. In this work, we establish a loss-agnostic theoretical analysis of drift observability, and introduce principl",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "3e49285f8f4c862a",
+      "title": "Same Function, Different Edits: Gauge-Invariant Model Editing for SwiGLU Language Models",
+      "url": "https://arxiv.org/abs/2612.22004v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Post-training quantization (PTQ) pipelines such as SmoothQuant and AWQ--and paired-channel SmoothQuant-style migrations--rescale SwiGLU channels without changing the function a language model computes. Yet standard constrained editors using null-space projection or curvature damping produce sharply different updates and substantially larger fluency drift on functionally identical checkpoints before and after rescaling. Tracing this fragility to a",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "8646d35b546c91ff",
+      "title": "Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones",
+      "url": "https://arxiv.org/abs/2612.21977v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Smartphones are ubiquitous interfaces for everyday human-computer interaction, motivating natural and responsive conversational AI. Full-duplex omni-modal models enable continuous audiovisual perception while generating speech, but executing these models entirely on smartphones remains challenging due to resource contention across heterogeneous processors, redundant work on latency-critical paths, and inefficient execution on mobile hardware. We ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "bd5e01d1b5c14c8f",
+      "title": "Quantization-Aware Non-Linear Primitives: A Self-Contained RVV ISA Extension for AI Inference",
+      "url": "https://arxiv.org/abs/2612.21969v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Aggressive quantization and massively parallel tensor engines accelerate linear operations ((general matrix multiplication (GEMM)) in AI inference, increasing the relative importance of non-GEMM operators such as non-linearities. As the set of non-linear functions used in AI models keeps evolving, addressing this shifting bottleneck requires programmable solutions that retain both flexibility and acceleration. However, existing programmable solut",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "0be942144ffe8171",
+      "title": "IterSim: Rethinking Training Simulation in the Agent Era",
+      "url": "https://arxiv.org/abs/2612.21875v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "In large-scale LLM training, every bit of GPU performance matters. Achieving high training performance increasingly requires labor-intensive optimizations at the kernel level. Coding agents are beginning to automate this process, but require frequent and inexpensive performance feedback. Training simulation can provide such feedback, yet existing simulators are designed primarily for configuration exploration rather than the continuous evaluation",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "40bc8a52fc7316d4",
+      "title": "ADE: A Validation-Free Method for Evaluating Generalizability in Vertical Federated Learning",
+      "url": "https://arxiv.org/abs/2612.21835v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Vertical Federated Learning (VFL) has gained significant attention for enabling multiple parties to collaboratively train models using their respective partial feature sets without sharing sensitive data. In evaluating VFL models, generalizability is a critical aspect as models must ensure robust performance on unseen data across heterogeneous and partitioned feature spaces. The standard practice of assessing generalizability often sets aside a v",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "ecc2bd5a96f099d4",
+      "title": "Scaling Inverse Design with Graph Energy Minimization",
+      "url": "https://arxiv.org/abs/2612.21795v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Inverse design, where input variables are optimized to achieve a desired objective, is a fundamental problem across science and engineering. Modern approaches increasingly rely on learned surrogate models to enable efficient optimization, yet their performance can degrade when optimization drives candidate designs beyond the training distribution, particularly as the size and complexity of the design problem increase. We introduce Graph Energy Mi",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "550b9a2d840e8c24",
+      "title": "Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention",
+      "url": "https://arxiv.org/abs/2612.21785v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Most LLM agents remain reactive: they act only after an explicit instruction. A proactive agent must instead decide, before the user asks, both when to intervene (When-to-Assist) and what help to provide (What-to-Assist), and a mistimed intervention is itself disruptive. Existing methods reason directly from screen text, application histories, or retrieved episodes, and lack a situational representation that serves prediction and auditing at once",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "55c45e540aa0cb1b",
+      "title": "Slurmtainer: Safer Agentic Supercomputer Use in Userland",
+      "url": "https://arxiv.org/abs/2612.21776v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Autonomous agents driven by large language models increasingly do research-adjacent tasks, and work best where a machine can check their work. Supercomputing is the next frontier: setting up a software stack, tuning a simulation or applying a published method are tasks that researchers defer because they cost time, not because they are hard. Letting an agent do them, however, means handing it an account on a shared machine. Today's harnesses run ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "3373443c4fa2640a",
+      "title": "CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering",
+      "url": "https://arxiv.org/abs/2612.21750v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Recursive self-improvement (RSI) has advanced most rapidly in settings where answers are automatically verifiable. Open-ended question answering lacks such answer keys, so evaluation cannot reliably tell whether a change genuinely repairs an error or merely redistributes it across contexts. Medical question answering makes the difficulty concrete: a model that answers correctly may abandon its answer once a user cites a senior physician, yet rela",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "c56b91b9e26955c2",
+      "title": "Virtualizing Long-Context KV Caches with Multipole Far-Field Approximations: Zero-Sync GPU-LRU Offloading Beyond VRAM Limits",
+      "url": "https://arxiv.org/abs/2612.21735v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Long-context LLM serving hits a VRAM wall: with GQA, 128k Llama-3.1-8B uses 16-25 GB KV state per sequence, exceeding 32 GB GPUs and saturating 96 GB H100s at B=4. Existing CPU-offloaded KV systems stream large token fractions over PCIe or use hard pruning that hurts accuracy. Building on Treecode Attention, MethodOff is a training-free, zero-sync KV virtualization engine using multipole approximations to decouple accuracy from VRAM residency. Me",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "df2becf1a9dc5fbc",
+      "title": "Data Selection for Continual Learning: A Theoretical Analysis of Sample Scoring under Task Similarity",
+      "url": "https://arxiv.org/abs/2612.21719v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "Data selection is a promising method for data-efficient learning. Previous theory of data selection has revealed algorithms and their efficiency under a stationary learning objective, yet it remains unclear how systems select data in the presence of distributional shift. We analytically study the learning performance of score-based data selection methods in a structured linear teacher-student model with a two-task continual learning setting. By a",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "2aba7ec0b561c41f",
+      "title": "PSD: Pairwise Signed-Digit Encoding Framework for Mitigating Errors in OR-Approximated SRAM-Based Digital Compute-in-Memory",
+      "url": "https://arxiv.org/abs/2612.21707v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Although SRAM-based digital compute-in-memory (DCIM) is promising for energy-efficient neural-network inference, its reduction adder tree incurs significant hardware overhead. OR-based approximate reduction can improve summation efficiency with simple logic; however, it also introduces severe approximation error when neighboring operands have overlapping nonzero digits. This work proposes pairwise signed-digit (PSD) encoding, a training-free, enc",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "12b6c490db4b9ba9",
+      "title": "CEDAR: CUDA-Enabled Decision-Tree Algorithm for Regression",
+      "url": "https://arxiv.org/abs/2612.21706v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "Mixed-integer programming (MIP) has become a powerful framework for learning optimal decision trees, yet existing MIP and branch-and-bound (B&B) formulations for regression either restrict features to binary encodings or scale poorly once continuous, large-scale data are introduced. Binarizing the features can sacrifice global optimality, whereas the one-hot encoding, which preserves it, inflates the problem size. Moreover, recent continuous-feat",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "e2dd63eb6bfbd99a",
+      "title": "Eidolon: Accelerating OS Agent Serving with Speculative Action Execution",
+      "url": "https://arxiv.org/abs/2612.21689v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "OS agents, also known as computer-use agents, drive desktop applications through a sequential loop that waits for desktop execution at each step. Existing optimizations accelerate model inference or interleave concurrent tasks, improving throughput without reducing desktop execution time. Our key insight is that although thinking tokens dominate policy generation, the next GUI action can often be determined by the current screenshot and history b",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "282e8a496f9a1e52",
+      "title": "SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation",
+      "url": "https://arxiv.org/abs/2612.21630v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "We introduce SWE-KERNEL-BENCH, a live GPU kernel optimization benchmark that is periodically refreshed with new tasks derived from performance improvements merged into widely used open-source repositories. Its automated pipeline converts merged pull requests into tasks, each pairing an unoptimized source implementation with the corresponding maintainer-reviewed and shipped gold implementation. The benchmark evaluates whether coding agents can att",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "cd0ad3ff7e3a7954",
+      "title": "Can Sparse Attention Prove What It Keeps? Coarse-to-Fine Mass Bounds for Memory-Constrained Long-Context Inference",
+      "url": "https://arxiv.org/abs/2612.21620v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Dynamic hierarchical sparse attention makes long-context prefill affordable on memory-constrained hardware by routing each query chunk to the key chunks whose pooled representations score highest, but a pooled score can hide a single decisive key, and a fixed token budget reveals nothing about how much attention mass is discarded. We present Canopy, which organizes keys into a coarse-to-fine tree rooted at semantic chunks and bounds the attention",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "e7ad2045abf305dc",
+      "title": "ChronoServe: High-Throughput Serving for Block-Diffusion Large Language Models",
+      "url": "https://arxiv.org/abs/2612.21600v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Block-diffusion large language models (dLLMs) generate text in fixed-size blocks whose denoising steps vary dynamically with token predictability. Because requests cross block boundaries far more often than they arrive or complete, serving engines that couple block transitions to an autoregressive per-step host scheduler face a dilemma. Isolating prompt rounds or locking batches to the slowest block wastes GPU compute. Rescheduling after every st",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "52ab2c3bec0e5533",
+      "title": "White-Box Model Serving at Scale",
+      "url": "https://arxiv.org/abs/2612.21589v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Language models are powerful yet opaque. White-box methods for interpretability, safety monitoring, and activation steering open this black box by inspecting and modifying internal activations during inference. These methods need to scale to frontier models with hundreds of billions of parameters. However, production serving engines such as vLLM and SGLang struggle to support such white-box methods because they assume that no client observes or a",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "377cf5ba5153c33c",
+      "title": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
+      "url": "https://arxiv.org/abs/2612.21580v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "Agent memory is a key component of modern agentic systems. Existing agent memory typically involves three parts: memory construction, retrieval, and answer generation. Among them, memory construction often relies on multiple LLM calls to organize memory histories, introducing substantial time and token overhead. While this design can leverage powerful serving models to maintain high-quality long-term memories, it becomes costly when deployed on-d",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a1260e25631a4ecc",
+      "title": "LoopDelta: Internal Bit Allocation for Cross-Loop Residual KV Codecs",
+      "url": "https://arxiv.org/abs/2612.21564v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "Looped transformers reuse the same layers but cache separate keys and values for each loop. One way to compress these caches is to store a shared reference, or anchor, and encode each remaining loop as a residual relative to that anchor. At fixed storage, lowering anchor precision frees bits for a residual but changes the residuals of every loop that uses the anchor. We introduce LoopDelta to choose where to spend these bits without rerunning the",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "c781592af84d5513",
+      "title": "Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization",
+      "url": "https://arxiv.org/abs/2612.21533v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Post-training quantization (PTQ) is widely adopted to reduce the memory and inference cost of large language models (LLMs) at low bit widths. Although learned orthogonal rotations preserve low-bit accuracy far better than fixed Hadamard transforms, what these dense transformations actually learn remains poorly understood. Through bidirectional attribution across architectures, bit widths, and methods, we find that a global rotation acts primarily",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "1d992247a451772c",
+      "title": "OFM: A Foundation Model for Black-Box Optimization",
+      "url": "https://arxiv.org/abs/2612.21514v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Black-box optimization often relies on handcrafted heuristics, while learning-based optimizers seek to reduce this dependence by transferring search experience across problems. However, these optimizers fail to generalize reliably across problem classes. Improving generalization calls for broader training experience and greater model capacity, yet existing architectures constrain efficient scaling. To address this limitation, we introduce the Opt",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "189881133115f4b9",
+      "title": "Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery",
+      "url": "https://arxiv.org/abs/2612.21499v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Test-time search for scientific discovery reuses previously generated programs and mathematical constructions as context for further language-model generation. Yet choosing solutions for their individual promise alone can waste parallel search attempts on variations of the same idea. We formulate solution reuse as batch allocation: deciding which solutions should be explored together to advance the discovery frontier. We introduce LC-DFT, a submo",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "ec7130fe7de4d637",
+      "title": "Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference",
+      "url": "https://arxiv.org/abs/2612.21497v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Large language model (LLM) inference places high demands on memory capacity and bandwidth through model weights and the key-value (KV) cache. We present Page Parcels, a memory-system organization that stores these data in a compact, bit-exact form and reconstructs native FP8 or BF16 values before computation. A fixed-width exponent code, an outlier stream, and unchanged sign and mantissa fields provide the evaluated lossless codec. The architectu",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "0dfbd0810a9bdf7d",
+      "title": "Physics-Aware World Model and Grouped MPPI Control for Product Firing Quality in a Roller Kiln Physics Twin",
+      "url": "https://arxiv.org/abs/2612.21472v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Industrial roller kilns exhibit strong multi-zone coupling, large thermal inertia, and unobservable internal product states, so conventional zone-wise PID controllers tracking fixed gas setpoints cannot directly optimize product firing quality. We propose a closed-loop framework combining a lightweight physics-aware spatio-temporal world model with grouped Model Predictive Path Integral (MPPI) control, evaluated on a 20-zone mechanistic kiln phys",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a90ac37ae7ef2d23",
+      "title": "Offline Reinforcement Unlearning via Relative Advantage Function",
+      "url": "https://arxiv.org/abs/2612.21416v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Reinforcement unlearning aims to eliminate the influence of specific trajectories from a trained agent. We study the problem in the offline reinforcement learning (RL) setting, where an agent trained on a pre-collected dataset removes the influence of target trajectories without environmental interactions. We leverage the relative advantage function as a metric to depict shifts in a target model's Q values with respect to the original model's V v",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "824de0907b5457e3",
+      "title": "ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts",
+      "url": "https://arxiv.org/abs/2612.21412v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练"
+      ],
+      "summary": "Execution of stateful tools across multiple rollouts for the same task is a major serving cost in agentic reinforcement learning (RL). Existing caching methods either restrict reuse to stateless calls or require identical tool-call histories, missing reuse opportunities when different histories reach equivalent tool-relevant states. We present ST-DAG, a tool-serving system that accelerates agentic RL rollouts by organizing sibling rollouts into a",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "9ffb072af262e182",
+      "title": "DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.21380v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "Vision-Language-Action (VLA) models enable autonomous driving with interpretable language reasoning, yet their computational demands hinder real-time deployment. We introduce DriveDistill, a unified distillation framework that preserves driving and reasoning capabilities in lightweight student models while decoupling time-critical action prediction from optional post-hoc language generation. Validated across two structurally distinct VLAs, SimLin",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "6aa7d59e5d42abde",
+      "title": "LapTop: Reviving Laplacian Regularized Kernel Models for Large-Scale Graph Learning",
+      "url": "https://arxiv.org/abs/2612.21379v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Graph-based semi-supervised learning (SSL) leverages the relational structure among samples to exploit both labeled and unlabeled data. Existing approaches differ in where the graph enters the learning problem. Among them, Laplacian Regularized Kernel Methods (LapKMs), which inject the graph as a regularizer on the predictor, are renowned for rigorous theory, yet have been overlooked for a long time due to the scalability bottleneck. This paper a",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "6b721cc9de10abdb",
+      "title": "LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems",
+      "url": "https://arxiv.org/abs/2612.21308v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Autonomous network and distributed-systems operations increasingly rely on fork-join multi-agent Large Language Model (LLM) workflows: parallel worker agents start from one shared incident prompt, inspect separate telemetry or configuration files, and merge their findings at a verifier node. Re-reading the merged context from raw tokens wastes compute, yet reusing precomputed Key-Value (KV) caches on Multi-Head Latent Attention (MLA) models raise",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "56850bd330cca6b4",
+      "title": "KernelFuser: Automating Kernel Fusion with LLM Agents",
+      "url": "https://arxiv.org/abs/2612.21258v1",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Kernel fusion merges memory-bound operators into neighboring GEMM and attention kernels so that intermediate tensors stay on chip. These fused kernels are still written by hand for each model and GPU. LLM agents can now write GPU kernels, but handing fusion to them raises two risks. A kernel with correct outputs can still change the parameter updates in training, and a correct kernel can lose to the fastest unfused implementation. We present Kern",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "89da71c6a08ddd3d",
+      "title": "Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon",
+      "url": "https://vllm.ai/blog/2026-12-14-radeon-attention",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:23+00:00",
+      "source": "vLLM Blog",
+      "sourceId": "vllm-blog",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "How vLLM attention backends split context, share KV loads and compress the cache on AMD Radeon GPUs, with benchmarks on RDNA 3, RDNA 3.5 and RDNA 4.",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "1bbfacbf7e00fdfc",
+      "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+      "publishedAt": "2026-12-14",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:21+00:00",
+      "source": "NVIDIA Developer Blog",
+      "sourceId": "nvidia",
+      "type": "blog",
+      "topics": [
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
+      "summaryOrigin": "source_excerpt"
+    },
     {
       "id": "6bfd82d25488aa04",
       "title": "Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend",
@@ -201,6 +1344,1392 @@
         "推理与服务"
       ],
       "summary": "We evaluated DeepSeek-V4.1-Flash decode with vLLM Ascend on a 64-NPU Atlas 950 SuperPoD configuration. The 128K/1K benchmark covers six batch sizes.",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "1737f4d4ab95554f",
+      "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+      "url": "https://arxiv.org/abs/2612.21234v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric. We investigate whether LLM judges can predict the outcomes of these changes before costly execution. We introduce PREMORTEM, comprising 448 changes proposed, planned, implemented, and evaluated by state-of-the-art agents across 62 tasks in performance engineering, machine learning, and GPU kernel o",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "97f2766712233cfb",
+      "title": "Distilling Small Query Planners for Catalog Search: What Should the Training Data Contain?",
+      "url": "https://arxiv.org/abs/2612.21192v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Catalog search needs natural-language requests translated into executable queries in a proprietary query language, and operators often prefer a small planner they can host themselves. We distill teacher queries into 9B and 27B planners for a commercial accommodation catalog and test the frozen training recipes on a sealed test set of 400 new requests with source-backed labels. Distillation raises exact result-set accuracy by 9.4 percentage points",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "0f9fd962fbb015cb",
+      "title": "Physics-Informed Transformer for Cross-Turbine Wind Power Forecasting: Enhancing Generalisability through Embedded Physical Constraints",
+      "url": "https://arxiv.org/abs/2612.21183v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Accurately forecasting wind power remains challenging, particularly for models that do not incorporate physical constraints. This study introduces a Physics-Informed Transformer Neural Network for Wind (PIT-Wind) that embeds the fundamental wind power equation into a Deep Learning (DL) framework through a data-driven power coefficient (Cp) in the loss function. Physical consistency is evaluated using the ideal gas relationship between pressure an",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "6582ecb1280c6f96",
+      "title": "MAGIA: An Open-Source Mesh-of-Tiles Platform for Edge Physical AI",
+      "url": "https://arxiv.org/abs/2612.21166v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Emerging physical Artificial Intelligence (AI) workloads, such as vision-based robotics, require orders-of-magnitude higher performance than previous-generation Convolutional Neural Networks. Mesh-of-tiles architectures with many clusters connected by a Network-on-Chip (NoC) have recently been popularised as an architectural paradigm to enable scale-out of existing architectures tailored for high energy efficiency. Understanding the trade-offs in",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "086cdbc68f907d72",
+      "title": "Tunable Unbound Clouds for Interatomic Potentials",
+      "url": "https://arxiv.org/abs/2612.21153v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "Molecular interactions arise from extended electron distributions, yet point-atom potentials typically model local bonding and long-range interactions separately. We introduce TUCIP (Tunable Unbound Clouds for Interatomic Potentials), a conservative $O(3)$-equivariant potential that learns both from energies and forces alone. Each atom anchors one anisotropic Gaussian cloud and carries $k$ mobile valence clouds whose shared geometry determines lo",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "c771a756e14e0b50",
+      "title": "vkdispatch: Cross-Platform GPU Code Generation and Fused FFTs in Python",
+      "url": "https://arxiv.org/abs/2612.21127v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "Writing custom, high-performance graphics processing unit (GPU) kernels in Python typically forces a trade-off between embedding separate-source device code and relying on heavyweight compiler stacks with opaque intermediate representations. We present vkdispatch, an open-source Python library that combines lightweight source-code generation with an asynchronous C++ Vulkan execution engine, alongside CUDA and OpenCL backends, for cross-platform G",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "f0d7306cf94d3029",
+      "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+      "url": "https://arxiv.org/abs/2612.21036v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "A high pass rate can hide large differences in the speed of generated GPU programs. We introduce Dragstrip, a benchmark that asks coding agents to port 258 OpenMP C++ programs to CUDA. Its public grader checks outputs on hidden inputs and times each submission against a direct CUDA port on an NVIDIA H100. Timing covers the entire program, including host computation and data transfers. We evaluate fifteen model-agent configurations. Pass rate is t",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "bcb7ea2c32770976",
+      "title": "Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation",
+      "url": "https://arxiv.org/abs/2612.20946v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Large language model (LLM)-based agents typically solve tasks through sequential decision processes, repeatedly observing context and reasoning about the next action. Speculative planning (SP) accelerates this process by drafting and executing multiple actions in parallel, but the SP and dynamic SP baselines remain round-based, starting the next iteration only after the current action batch has been verified. Although dynamic-horizon SP methods t",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "065c1615cf29a53d",
+      "title": "TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation",
+      "url": "https://arxiv.org/abs/2612.20909v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Generative recommendation (GR) assigns each item a discrete Semantic ID (SID) via vector quantization and autoregressively predicts user preferences. However, existing quantization methods optimize purely pointwise reconstruction objectives, entirely ignoring the pairwise relational topology between items that is fundamental to recommendation quality. We propose TopoSID, a topological pairwise alignment framework for SID construction that explici",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "8f93e04698f4ec5c",
+      "title": "Fast World Models Without Losing Sight of Objects",
+      "url": "https://arxiv.org/abs/2612.20875v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "Latent world models built on Joint-Embedding Predictive Architectures (JEPAs) let embodied agents plan directly in a learned feature space, but current designs trade planning speed against object-level detail. Object-centric models keep objects separate, but plan slowly and blur boundaries on coarse patch grids; holistic models plan quickly, but lose objects under occlusion. We show that this trade-off is not inherent, because the two limits aris",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "816e2514e50b439f",
+      "title": "Topology-Guided Soft Assignment to Perturbed ETF Reference Vectors for Multi-View Clustering",
+      "url": "https://arxiv.org/abs/2612.20872v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "集群与网络"
+      ],
+      "summary": "Recent studies have introduced equiangular tight frame (ETF) geometry into multi-view representation learning to enhance the separability among different clusters. However, without label supervision, the correspondence between samples and ETF directions cannot be obtained directly, limiting the direct application of ETF geometry to multi-view clustering. To address this issue, we propose Topology-Guided Soft Assignment for Multi-View Clustering (",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "9e447fcbf91cab71",
+      "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
+      "url": "https://arxiv.org/abs/2612.20844v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Long-context reasoning must keep persistent facts accessible while discarding overwritten states and closed drafts. Yet append-only attention grows memory linearly, fixed-size recurrences hit a strict rank ceiling, and decaying attention variants weaken persistent facts. We present \\textbf{Delta-Softmax Attention}, equipping full attention with key-selective erasure via a thresholded cosine kernel. Its interference-free erasure capacity scales ex",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a7db2d9bc0f25745",
+      "title": "EcoCodes: Phase-Aware, Per-Process Energy and Carbon Measurement for Machine Learning Workloads",
+      "url": "https://arxiv.org/abs/2612.20837v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "Training and serving machine learning models consumes a great deal of energy, yet developers rarely know how much of it their own job uses or where it goes. Most measurement tools report a single number for the whole machine, which mixes the workload with everything else running on the host and says nothing about which phase of training or inference was responsible. We present EcoCodes, an open-source tool that measures the energy of one program ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "ac08e228e21d33fe",
+      "title": "Normal Is Relative: Time-Series Anomaly Detection as In-Context Comparison",
+      "url": "https://arxiv.org/abs/2612.20787v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "Whether a stretch of a time series is anomalous depends on what is normal for the system that produced it. Detectors either fit to a system's normal data, which must be repeated for every system, or are pretrained and score a series with nothing marked as normal. We pose detection as a comparison instead. ICAD (In-Context Anomaly Detector) is a 2.7M-parameter transformer that reads a window next to a reference window of normal data from the same ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "21b2d9657b06d40c",
+      "title": "Digit-Budget Quantization: Cheap Weights for Hardwired Language Models",
+      "url": "https://arxiv.org/abs/2612.20748v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Inference chips that build a network's weights directly into logic remove the memory wall, but they change what a weight costs: multiplying by a constant takes one adder per non-zero digit of its canonical signed-digit (CSD) form, so different values of the same bit-width have very different hardware costs. Post-training quantizers ignore this. We propose Digit-Budget Quantization (DBQ), which rounds each weight to minimize squared error plus $λ$",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "2e6efeb1f3b8eccd",
+      "title": "Test-Time Training for Pretrained LLMs: An Empirical Study of Limited Fast-Weight Utilization",
+      "url": "https://arxiv.org/abs/2612.20740v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练"
+      ],
+      "summary": "Test-time training (TTT) enables a model to learn from its input context during inference by updating a subset of its parameters, effectively turning them into a form of dynamic memory. In-Place TTT extends this approach to pretrained LLMs by repurposing existing MLP parameters as fast weights through continued pretraining. Unlike dedicated memory trained from scratch, these parameters already encode useful computation, creating a tension between",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a7b21f16175df1cf",
+      "title": "EROW: Scrubbing-Resilient On-Device Watermarking for Classification and Language Models",
+      "url": "https://arxiv.org/abs/2612.20735v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "On-device machine learning models face growing risks of extraction and unauthorized redeployment, which puts the intellectual property of model owners at risk. Black-box watermarking addresses this problem by embedding ownership evidence which is verified by model queries. However, for many already-deployed models, owners retain only serialized inference-only artifacts without access to gradients or training information. This constraint creates t",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "1a6b89ad6f258302",
+      "title": "Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.20734v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Many ways of aligning an embodied agent with human input, including behavior cloning, inverse reinforcement learning, preference fine-tuning, and fixed-blend shared autonomy, reduce the question of how much to trust a person to a single global weight. A human teacher is not uniformly reliable. Guidance can be clear in one state and ambiguous or unsafe to extrapolate in another, and across several users genuine preferences conflict. We present Tru",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "70dc9e6549f74e68",
+      "title": "Confidence-Guided Candidate Elimination and Cross-Stage Dense Routing for Convolutional Differentiable Logic Networks",
+      "url": "https://arxiv.org/abs/2612.20729v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Differentiable logic gate networks (DLGNs) directly learn Boolean circuits, making them attractive for resource-constrained edge inference. However, the residual initialization used to train deep convolutional DLGNs can strongly dominate the resulting architecture. We observe that 82.67% of the discretized gates remain the initialized identity operation after training, revealing insufficient architectural adaptation. To address this issue, we pro",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "f2e855584d0f9741",
+      "title": "Self-supervised deep learning methods for medical image analysis",
+      "url": "https://arxiv.org/abs/2612.20710v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "集群与网络"
+      ],
+      "summary": "Deep learning has been widely applied across many domains, mainly for its ability to learn representations from raw data. However, its success has largely depended on the availability of large annotated datasets, a requirement that is difficult to fulfil in domains such as medical imaging. Expert annotation of multimodal patient data at scale is expensive, time-consuming, and non-trivial, which limits the extension of deep learning to clinically ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "ad8fd5d308166ffb",
+      "title": "PinBeat: Optimizing AI Kernel Performance with Power-Centric Execution Planning",
+      "url": "https://arxiv.org/abs/2612.20682v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "编译器与算子",
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "Modern AI workloads often hit GPU power limits before reaching peak compute throughput or memory bandwidth, forcing the GPU to throttle its clock frequency. In this regime, a kernel with fewer cycles is not necessarily faster; performance depends on both cycle count and operating frequency. Existing deep learning compilers and kernel libraries, however, take a cycle-centric view and optimize for cycle count alone. While cycle count is set by the ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "28fc1e2202795c7e",
+      "title": "Scalable Environment for Parallel Population-Based Optimization",
+      "url": "https://arxiv.org/abs/2612.20673v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "We present a scalable programming environment for parallel population-based single-objective optimization. The environment enables developers to transform sequential solvers into parallel implementations with minimal code modifications or develop new parallel solvers from scratch. It combines coarse-grained parallelism across CPU threads and distributed processes with fine-grained GPU acceleration for asynchronous evaluation of candidate solution",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a562374e5562c19c",
+      "title": "ProSwiftSNNI: Memory-Aware Scheduling for Distributed Secure Neural Network Inference under Network Constraints",
+      "url": "https://arxiv.org/abs/2612.20654v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Secure Neural Network Inference (SNNI) allows a Client and a Server to run a neural network on the Client's private input without revealing the Client's private input to the Server or the model weights to the Client. Function Secret Sharing (FSS)-based SNNI frameworks use single-use cryptographic assets that a trusted Dealer generates during an offline preprocessing phase. Each request consumes one cryptographic asset during the online inference ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "5688a8bdeb5bb2f6",
+      "title": "TanPPO: 4-Bit Reinforcement Learning for Diffusion Models",
+      "url": "https://arxiv.org/abs/2612.20643v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Four-bit inference makes diffusion models cheaper to run, yet ordinary policy optimization fails or stalls when rollout and training forwards both use four-bit weights and activations. Two mechanisms drive this failure: activation rounding turns small adapter updates into discontinuous prediction shifts, and the Gaussian policy concentrates gradient weight on late denoising steps where straight-through gradients agree least with higher precision.",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "c1cda47e6b57d9a9",
+      "title": "3D Beamforming in Space: Stacked Flexible Intelligent Metasurface for Satellite Communications",
+      "url": "https://arxiv.org/abs/2612.20625v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Multi-antenna payloads expand the throughput and coverage of low Earth orbit (LEO) satellite networks, but conventional fully-digital arrays require a dedicated radio-frequency chain per element, imposing heavy power, mass, and thermal loads. Stacked flexible intelligent metasurfaces (SFIMs) offer a low-power alternative by combining multi-layer wave-domain processing with mechanical surface morphing, eliminating bulky digital precoders while sha",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "d8683e4b677bb772",
+      "title": "Clocked HRM: A Two-Timescale Hierarchical Reasoning Model",
+      "url": "https://arxiv.org/abs/2612.20623v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Language-model agents spend much of their time re-reading long, growing conversations. Serving them well requires three properties at once: decoding speed close to a dense Transformer, compatibility with prefix caching, and a compact summary of the past. We present Clocked HRM, the architecture behind Theia Eos. Clocked HRM splits the fast path into two stages with different views of the context: a first stage that reads the whole document with f",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "9e3aa016db7b527d",
+      "title": "PolicyKF: Learning to Control a Kalman Filter",
+      "url": "https://arxiv.org/abs/2612.20605v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Kalman noted estimation-control duality; learned policies have since reshaped control by mapping sensory evidence to actions. Filtering has not followed: model-driven filters still infer noise under an assumed model family before updating, so reliability hinges on that family and mismatch often forces reselection or retuning. Inspired by legged locomotion, PolicyKF is an interpretable filter-control framework: a small recurrent policy uses dimens",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "2e6905147e2eb199",
+      "title": "Learning Multi-View Structured Prediction via Graph Proxy Networks",
+      "url": "https://arxiv.org/abs/2612.20590v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "Multi-view learning aims to derive comprehensive instance representations by exploiting complementarity and consistency across views or modalities. However, the inherent heterogeneity of multi-view data often makes it highly challenging for models to learn coherent patterns, thereby undermining prediction reliability. Existing methods typically impose conditional independence assumptions when modeling both sample- and view-level marginal distribu",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "211140fdc7ad4ef6",
+      "title": "CatalytOne: A Graph-Language Multimodal Model for Catalytic Materials",
+      "url": "https://arxiv.org/abs/2612.20583v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Property prediction and inverse design are two core tasks in data-driven materials discovery, yet existing methods typically model them separately. In mainstream closed-loop inverse design systems, structure generation and property evaluation are often performed by two independent models. Differences in their representation spaces and data distributions may lead to mismatched domains of applicability, introducing distribution shifts and evaluatio",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a1e537e93afa160a",
+      "title": "On Communication-Efficient Training of Ensembles in Federated Learning",
+      "url": "https://arxiv.org/abs/2612.20578v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "In recent years, ensemble ideas have found parallels in federated learning (FL). Specific ensemble learning formulations under the federated setup involve information exchange between clients during the training process, making the classic FL communication bottleneck a critical issue. Importantly, the resulting communication patterns differ from those studied in traditional communication-efficient FL methods, placing ensembling outside their anal",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "1ed41288f31ce8bc",
+      "title": "Unlocking the Potential of Weighting Methods in Federated Learning Through Communication Compression",
+      "url": "https://arxiv.org/abs/2612.20567v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "集群与网络"
+      ],
+      "summary": "Modern machine learning problems are frequently formulated in federated learning domain and incorporate inherently heterogeneous data. Weighting methods operate efficiently in terms of iteration complexity and represent a common direction in this setting. At the same time, they do not address directly one of the main obstacle in federated and distributed learning - communication bottleneck. We tackle this issue by incorporating compression into t",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a155e4bfaaa15dd3",
+      "title": "Inferring the Winner among Dependent Binomials",
+      "url": "https://arxiv.org/abs/2612.20565v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "集群与网络"
+      ],
+      "summary": "Modern comparative studies typically evaluate large collections of competing models, algorithms, or decision procedures on a common dataset. In many applications, the resulting performances are represented as dependent binomial variables, where each procedure accumulates successes and failures over shared observations. In such settings, the main inferential problem is not merely identifying the empirically best-performing procedure, but rather co",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "f1dc9c89237e89a7",
+      "title": "Continuous Formal Verification of Control Planes in Reinforcement Learning Systems",
+      "url": "https://arxiv.org/abs/2612.20562v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Reinforcement learning (RL) systems coordinate training, inference, and environment workers through a control plane, while the data plane executes backend operations such as computation and communication. However, mainstream RL systems couple control-plane logic tightly with the data plane, so rapid feature additions and coding agent edits easily introduce bugs that are difficult to verify. In this paper, we present a framework for building verif",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "4e478239deb31d36",
+      "title": "Stage-Wise Deterministic Inference for Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.20552v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Batched inference improves the efficiency of vision-language-action (VLA) models in shared serving, parallel evaluation, and policy-learning rollouts. However, changes in batch context can affect tensor shapes and kernel selection, altering the order of floating-point accumulation. Action outputs can therefore differ even when request inputs and sampling noise remain fixed, leading to divergent robot trajectories and changes in task outcomes. To ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "3287859587dafc32",
+      "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+      "url": "https://arxiv.org/abs/2612.20551v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity. We introduce SENS (Self-Evolution via Needs-Driven Synthesis), which uses a model's post-RL copy to expose capability gaps via token-level KL divergence, synthesizes targeted problems within a fixed pipeline, and iterates self-evolution via on-policy disti",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "2d71317b50053bb3",
+      "title": "ClusterEncoder: Structured Latent Representation Learning for Memory-Centric and Compute-in-Memory AI Architectures",
+      "url": "https://arxiv.org/abs/2612.20549v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Autoencoders provide compact latent representations of high-dimensional data, but their continuous embeddings can be costly to store and process in resource-constrained AI systems. This paper introduces ClusterEncoder, a prototype-based framework that organizes latent representations around representative vectors while preserving within-cluster variation. The framework connects continuous representation learning with soft clustering and vector qu",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "66287fdcac67252f",
+      "title": "Fisher-Hessian Based Mixed-Format Quantization",
+      "url": "https://arxiv.org/abs/2612.20546v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Large Language Models (LLMs) achieve remarkable performance but remain challenging to deploy due to their massive parameter scale. While 4-bit quantization offers a promising solution, existing methods typically adopt a single-format (e.g., INT4) paradigm, which is suboptimal under heterogeneous weight distributions. In this work, we identify that uniform INT4 format and non-uniform FP4 exhibit complementary representational properties, and that ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "684e5770b43fa6e0",
+      "title": "Marc: Preserving Adaptive Updates with Limited Optimizer State",
+      "url": "https://arxiv.org/abs/2612.20521v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "How much adaptivity can an optimizer preserve under a limited memory budget? We study this question by retaining dense momentum and compressing the squared errors of gradient predictions. For arbitrary linear compression operators, we characterize which innovation energies can be recovered exactly from the compressed state. Under local scale variation, we establish matching minimax lower and upper bounds over continuous encoders and measurable de",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "f24b4ec419d5bd99",
+      "title": "Anytime-Valid Off-Policy Evaluation for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.20518v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "Accurate evaluation of whether a candidate model or configuration outperforms the current one is central to deploying large language models (LLMs). Such evaluation typically relies on logged deployment data, which are collected adaptively and are costly to obtain, while practitioners monitor the results continuously. In this paper, we propose Martingale Empirical Likelihood for Off-Policy Evaluation (MEL-OPE), a principled and efficient framework",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "1909721c59029c6b",
+      "title": "Learning Spectrally Expressive Music Representations through Frequency-Dependent and Structure-Preserving Spectrogram Modeling",
+      "url": "https://arxiv.org/abs/2612.20515v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "集群与网络"
+      ],
+      "summary": "Music representation learning is fundamental to both music compression and generation. However, existing neural representations often fail to adequately reflect the non-uniform distribution of musical information across frequency and to preserve fine-grained time-frequency structures, limiting spectral fidelity and the exploitation of spectral organization in generative modeling. We propose a music representation learning framework that learns sp",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "4e6aa2b19dcb3785",
+      "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
+      "url": "https://arxiv.org/abs/2612.20507v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Looped language models (LoopLMs) iterate a weight-shared Transformer block across multiple loop steps per token, and adaptive-depth decoding varies that depth per request or per token. Existing LLM serving systems schedule only at inter-token boundaries and treat each token as a black box. Preserving exact per-step semantics across diverse LoopLMs, depth modes, and step-indexed 2D KV policies forces prior systems into model-specific patches, whil",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "a0aa2214f5ac1aef",
+      "title": "GLaD: Global Latent Diffusion for Flexible Reasoning",
+      "url": "https://arxiv.org/abs/2612.20502v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Long chain-of-thought reasoning improves LLM performance but requires slow, expensive inference, since tokens are generated one-by-one. Furthermore, autoregressive methods impose sequential generation on reasoning tasks that need not follow a linear order. Recent latent diffusion methods explore reasoning in a continuous space, but reasoning steps are still generated sequentially. We propose GLaD (Global Latent Diffusion), which learns to compres",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "f51985aff9fc0109",
+      "title": "What It Costs to Remember: The Energy of Cached Context in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.20495v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "硬件架构"
+      ],
+      "summary": "An AI coding agent works in steps: each step sends the model the agent's whole history so far and asks for the next action. That history is long and mostly unchanged from one step to the next, so serving systems keep it in a cache instead of reading it again. Published estimates of agents' energy use assume that reusing cached history costs 10% of reading it fresh, a ratio taken from API prices. The direct energy measurements that we found stop a",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "2abc7989ed6dfaf6",
+      "title": "MORE-MoE: Memory-Optimized Route Expansion for Collaborative MoE Inference at the Edge",
+      "url": "https://arxiv.org/abs/2612.20491v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Mixture-of-Experts (MoE) models are well suited to collaborative edge inference, where expert computation is distributed across devices. Predictive expert offloading can reduce expert-loading latency by anticipating expert activations and preloading the required experts, but its effectiveness depends on achieving accurate and timely predictions under constrained resources. In particular, approaches that employ an auxiliary shadow model face a tra",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "03ccf94f47a2801c",
+      "title": "Who Selects? Covert Policy Steering through Rollout Selection in Decentralized GRPO",
+      "url": "https://arxiv.org/abs/2612.20458v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "Decentralized reinforcement-learning post-training lets untrusted workers generate rollouts for a shared language model. Recent protocols bind each rollout to a public seed, allowing validators to check submitted outputs by replaying them. Some protocols still let workers choose which genuine rollouts to submit because training on informative subsets can improve efficiency. We show that workers can use this choice to make target writing patterns ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "49ecea3713b81b3c",
+      "title": "Breaking the Training Wall in Neural Cryptanalysis: $L^2(Q)$ Rao-Blackwell Privileged Bridging",
+      "url": "https://arxiv.org/abs/2612.20452v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "Neural differential distinguishers implicitly aggregate complex differential hulls, yet consistently stall well below the information-theoretic round limit. We show this ceiling is primarily an optimization wall: in deep rounds, binary real-versus-random labels retain unit variance, burying stochastic gradients in mini-batch noise, while black-box neural scores lack a composition rule across cipher splits. We introduce $L^2(Q)$ Rao-Blackwell Priv",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "9c97a2f81e6a61d2",
+      "title": "The Cost of Pruning Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.20448v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Looped language models apply a shared block of layers several times, keeping parameter count small but increasing inference cost. Weight sharing allows two pruning options: running fewer loops (loop removal) or skipping layers in only some loops (layer pruning). We compare both without recovery training at equal saved computation (the share of skipped layer runs, each a single pass through one layer). Loop removal costs far less than layer prunin",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "7f735ebe4e4b2a5e",
+      "title": "SSN++: Layerwise Subspace Networks for Low-Bandwidth Pipeline Training",
+      "url": "https://arxiv.org/abs/2612.20447v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Subspace networks (SSNs) make pipeline-parallel training communication-efficient by constraining every layer to write into one shared low-dimensional subspace. This ensures lossless compression of activations and gradients at pipeline boundaries. This shared subspace, however, limits the expressivity of the model, and with it the loss an SSN can reach relative to an uncompressed transformer. We propose SSN++, which removes this constraint without",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "94cf5d796308d866",
+      "title": "What to Measure When Allocating Precision in MoE Models",
+      "url": "https://arxiv.org/abs/2612.20436v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "硬件架构"
+      ],
+      "summary": "Mixed-precision quantization reduces memory in mixture-of-experts (MoE) models, but directly evaluating every precision assignment is intractable. Existing methods therefore sum single-module output distortions to score an allocation. While this additive scoring accurately ranks allocations in dense models, it can fail in MoE models---even when each expert's distortion is measured exactly under standard routing. Surprisingly, freezing the origina",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "e25872775b5587cd",
+      "title": "Conditional Benefits of Pretraining for Seismic Monitoring: A Systematic Evaluation",
+      "url": "https://arxiv.org/abs/2612.20419v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Pretrained foundation models (PFMs) have outperformed conventional deep learning methods in many scientific fields owing to their generality across tasks and data, and the seismology community has begun to apply them to seismic monitoring. However, the contribution of pretraining itself has not yet been evaluated systematically and rigorously. Here we compare each pretrained model with its randomly initialized counterpart of the same architecture",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "4329d7dc4b0b1619",
+      "title": "Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars",
+      "url": "https://arxiv.org/abs/2612.20405v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Weather forecasts are needed for the entry, descent, landing and surface operations of Mars missions, and airborne dust is the leading hazard. However, machine-learning emulators trained on Mars reanalyses have so far been deterministic, and their dust forecasts have not been shown to improve on persistence. Here we develop Mars-ENS, a lightweight ensemble model with 20 million parameters, which is trained on the OpenMARS reanalysis to predict wi",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "01c72987ca808aa2",
+      "title": "KVStripe: Load-Balanced Execution of Decode Attention in LLM Serving",
+      "url": "https://arxiv.org/abs/2612.20395v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Each decode step advances every active request by one token, yet its attention tasks read histories that differ by more than an order of magnitude. Splitting a long history into ranges balances the work, but it also forces the serving worker to materialize partial results, reduce them, and deliver the output in the layout the engine expects. These realization costs grow with the number of pieces, so a split that shortens the largest task can stil",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "4978276efe4855c7",
+      "title": "SHORE: Parallel Decoding of Masked Diffusion LLMs under Spatial Uncertainty",
+      "url": "https://arxiv.org/abs/2612.20394v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Masked diffusion large language models (dLLMs) generate tokens in parallel by iteratively unmasking a response canvas within a fixed forward-pass budget. Abandoning left-to-right order introduces spatial uncertainty over where a response ends and which masked slots can be committed together. Ranking slots independently can cause premature truncation and same-pass repetition, whereas fixed blocks restrict lookahead and static positional schedules ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "69be1252e7465949",
+      "title": "Interlace: Reclaiming Host KV Cache for LLM Agent Workflows",
+      "url": "https://arxiv.org/abs/2612.20381v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "硬件架构"
+      ],
+      "summary": "Tool-calling agents keep large private KV histories alive across tool waits. A host cache can hold these histories through the waits, but caches decide what to keep from recency or reuse counts, and a paused workflow looks identical to a finished one. We show that the missing signal is an event, not a prediction: the caller knows when it stops calling. We present Interlace, a workflow lifetime interface and system that publishes an immutable whol",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "2bbcade0f1a50e99",
+      "title": "Amortized Two-Level Implicit Neural Representations for Terrain Storage and Analysis",
+      "url": "https://arxiv.org/abs/2612.20351v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "集群与网络"
+      ],
+      "summary": "Gridded digital elevation models (DEMs) are distributed as tiles, which are stored and transmitted as files and analyzed, for instance for slope and critical points, on a surface smoothed to a coarser scale. Implicit neural representations (INRs) represent a tile by a continuous surface with analytic derivatives, and amortized INRs obtain this surface for a new tile from a shared network, in a single forward pass or a few gradient steps, instead ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "7362eadc199b1f73",
+      "title": "Too Safe to Learn: Preference Identification through Strategic Interaction",
+      "url": "https://arxiv.org/abs/2612.20325v1",
+      "publishedAt": "2026-12-13",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "An agent can learn what a partner wants by committing to a course of action, a \\emph{probe}, and observing the response. The response also carries the risk: probes that tell partners apart can be unsafe with some of them, so demanding safety with every possible partner can make learning slow or impossible. We allow a small expected number of unsafe probes, whoever the partner is, and ask how fast the agent can then learn. Suppose its model is exa",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "21342f5a97c97d7e",
+      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "url": "https://arxiv.org/abs/2612.20313v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set o",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "dd29259fd033ae9c",
+      "title": "ByzPy: A Scalable Multi-Backend Actor System for Byzantine-Robust Learning",
+      "url": "https://arxiv.org/abs/2612.20311v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Byzantine machine learning studies how to train accurate models when some workers may behave arbitrarily due to corrupted data, faults, or adversarial control. Despite substantial progress in algorithmic defenses, existing frameworks offer limited support for scalable and heterogeneous execution of Byzantine-resilient algorithms across realistic distributed training environments. We present ByzPy, a multi-backend actor system that unifies robust ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "86960740a89b85f8",
+      "title": "Learning-Aware Rate Splitting for Decentralized Federated Learning over Wireless Graphs",
+      "url": "https://arxiv.org/abs/2612.20297v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "集群与网络"
+      ],
+      "summary": "Wireless decentralized federated learning (DFL) is fundamentally limited by heterogeneous neighborhood links. Multicast is throttled by the weakest receiver, while private-only transmission leaves weak neighbors with stale model coordinates and undermines consensus formation. In this work, we develop a learning-aware rate splitting framework for DFL in which each device sends a common coordinate set to all scheduled neighbors and private refineme",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "c5c50452c55345bd",
+      "title": "Learning Dissipative Particle Dynamics without gradient descent",
+      "url": "https://arxiv.org/abs/2612.20290v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Coarse-graining replaces groups of particles with single effective ones, making time and length scales accessible that fine-grained molecular dynamics simulations cannot reach. The effective interaction, however, is no longer conservative: modeling it requires a dissipative force and an associated random force by the fluctuation-dissipation relation. Machine-learned force fields that integrate physical laws offer great promise compared to pure bl",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "121cc81db66a4074",
+      "title": "Learning Libraries of Scheduling Heuristics with Verifiable Rewards",
+      "url": "https://arxiv.org/abs/2612.20271v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "NP-hard problems are expensive to solve exactly at scale, so practitioners resort to heuristics, hand-written rules that execute quickly and give acceptable approximate answers. Workload scheduling is one such case. If a system receives more requests than it can serve, the rule chooses the next request, and experts rewrite the rule when the workload or goals change. Since a priority rule is a concise expression, and a simulator can score it preci",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "42b5cde7b3c3ab38",
+      "title": "Embedding Propagation Physics in Neural Operators for Multi-Source Sound Localization Across Microphone Arrays",
+      "url": "https://arxiv.org/abs/2612.20261v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Learned direction-of-arrival (DOA) estimators are accurate in reverberant rooms, but most are trained for a single microphone array and must be retrained whenever the array changes. Yet the array geometry is known at inference time and gives the propagation delays in closed form. We ask: can known propagation physics make one learned localizer work on arrays it has never seen? We formulate multi-source DOA estimation as operator learning from the",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "e1481823437491e4",
+      "title": "Algebraic Decomposition of the Fisher Matrix: Where Kronecker Approximations Lose Information",
+      "url": "https://arxiv.org/abs/2612.20195v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "The Fisher information matrix measures how sensitive a model's predictive distribution is to parameter changes and provides curvature information for second-order methods. Kronecker approximations make its use tractable but often miss much of its structure in modern architectures, where the role of interactions between positions sharing weights remains poorly understood. Using the rearrangement operator, which transforms a Kronecker product into ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "8ea317c4502c8d94",
+      "title": "Unsupervised Concept Discovery with Dirichlet Concept Diffusion Models",
+      "url": "https://arxiv.org/abs/2612.20190v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "We show that a generative model can discover concepts from data in an unsupervised setting while learning to generate. The Dirichlet Concept Diffusion Model (DCDM) embeds concept discovery into diffusion-based generation. DCDM learns concept centers and infers a Dirichlet distribution over them for each input. The resulting weighted center shapes the forward diffusion mean and reverse denoising process, so components are learned through the same ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "9458d4f8181b4d89",
+      "title": "From Bounded Priors to First-Hitting-Time SDEs: Aligning Survival Foundation Models to Real-World Cohorts",
+      "url": "https://arxiv.org/abs/2612.20135v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Prior-data fitted networks (PFNs) amortize Bayesian survival estimation via offline simulation, yet current survival PFNs sample from bounded-support ($P(T^ \\le b)=1$) or strictly proper ($P(T^ 0$) without discretization error, trained via cure-compatible latent-time bounded-grid CRPS on an open-ended terminal bin. Controlled $\\mathrm{Bias}^2$--Variance decompositions reveal an event-count ($N_{\\mathrm{ev}}$) marginalization trade-off: abundant e",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "34c6fc54e848627e",
+      "title": "ScaleShift: Shifting Block Scales to Accelerate Decode Attention on NVFP4 KV Caches",
+      "url": "https://arxiv.org/abs/2612.20134v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "编译器与算子",
+        "硬件架构"
+      ],
+      "summary": "Attention during large language model (LLM) decoding reads the entire KV cache at every step, limiting long-context serving performance. On datacenter Blackwell GPUs, serving engines now use 4-bit NVFP4 KV caches to reduce HBM footprint and traffic. Yet we find that decode attention with these caches is no longer memory-bound and fails to fully utilize the available bandwidth. Our analysis of the trtllm-gen decode attention kernel used by serving",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "1a05ab5a29ff1630",
+      "title": "From Permutations to Plans: A Controlled Study of Supervised Construction for Fleet-Constrained Vehicle Routing",
+      "url": "https://arxiv.org/abs/2612.20115v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "Neural combinatorial optimization (NCO) is usually benchmarked on the easy regime of vehicle routing, minimum-distance routing under an unbounded fleet, where engineered metaheuristics are the ceiling and learned methods, at best, match generalist heuristics. We study instead the fleet-constrained CVRP, where a hard bound on the number of vehicles is an operational requirement that couples routing with an explicit customer-to-vehicle assignment. ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "ec8bf41bb1090b21",
+      "title": "The Hierarchical Data Hypothesis: Testing Coarse-to-Fine Organization in Data Distributions",
+      "url": "https://arxiv.org/abs/2612.20107v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "Coarse-to-fine organization of data is assumed by many methods, from hierarchical output layers and tree-structured priors to hyperbolic embeddings and hierarchical self-supervised learning, yet it has not been tested on the data distributions themselves. We state it as the hierarchical data hypothesis: broad categories capture what their subcategories share, each finer subdivision adds new variation while subcategories of one category remain mor",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "024e9f342d121afc",
+      "title": "Xatu: Robust One-Turn Search and Two-Scale Adaptation for Best-of-Three Pokémon VGC",
+      "url": "https://arxiv.org/abs/2612.20094v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "Many competitive settings pit the same two players against each other repeatedly, both within a short match series and across rematches on an online ladder. We study how far a lightweight agent can go in Pokémon VGC, a simultaneous-move, stochastic, imperfect-information doubles game played in best-of-three (Bo3) sets, where existing strong agents train for hundreds of GPU-hours and treat every game independently. Our agent, Xatu, pairs a small p",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "88906dc9a071135f",
+      "title": "Prediction, Symmetry, and Causal Interventions in a Tic-Tac-Toe Transformer",
+      "url": "https://arxiv.org/abs/2612.20090v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "Predictive accuracy, symmetry, and strategic performance need not coincide in a game-playing transformer. We train a one-layer, 204,301-parameter TicTacGPT on uniformly sampled complete legal games and evaluate these properties through exact enumeration, exhaustive history evaluation, and controlled interventions across three training seeds. The continuation-frequency target is equivariant under board symmetries, yet lowest-index argmax achieves ",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "b797fcebcd7b1d62",
+      "title": "Trajectory-Consistent Dropout for Uncertainty Decomposition in Hamiltonian Neural Networks",
+      "url": "https://arxiv.org/abs/2612.19956v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Hamiltonian Neural Networks (HNNs) produce stable long-horizon rollouts by integrating a learned Hamiltonian with a symplectic scheme. Monte Carlo dropout (Fresh-mask MC) conflicts with this per-trajectory interpretation because resampling the dropout mask inside a leapfrog integrator means successive sub-steps follow different subnetworks, so a single MC rollout no longer corresponds to any one sampled Hamiltonian. We propose trajectory-consiste",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "e5f06689e23e916b",
+      "title": "In-Place Weight-Space Surgery for Learned Cardinality Estimators Under Long-Tail Errors and Data Drift",
+      "url": "https://arxiv.org/abs/2612.19953v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "Deployed learned cardinality estimators suffer from severe static long-tail Q-errors and distribution shift under data updates. Gradient-based continual learning perturbs shared representations and triggers costly join-order regressions, whereas full retraining is slow and language-model editors break causal masks and multi-table joins. We propose an in-place weight-space surgery framework that repairs query-driven (QD) and star-join autoregressi",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "73da1b1a34efd2b6",
+      "title": "CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops",
+      "url": "https://arxiv.org/abs/2612.19911v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "硬件架构"
+      ],
+      "summary": "Consumer laptops can now keep a small and a large language model resident on one GPU, but answering every request with the large model costs 4.6 times more energy. Routers that pick the model from the prompt barely help: across five benchmarks they gain less than 0.6 points over random routing, because for two models of the same family the prompt says little about which model is needed. We present CG-DIS, a confidence-gated dynamic inference syst",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "5e132120f1169c71",
+      "title": "Distance-Dependent Angular Resolution for Equivariant Interatomic Potentials",
+      "url": "https://arxiv.org/abs/2612.19902v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "Equivariant machine-learned interatomic potentials (MLIPs) typically use the same angular resolution on every edge, regardless of interatomic distance. We introduce radial gates with learnable cutoff radii that adapt angular resolution to interatomic distance within each message-passing block. We further introduce a band mixture-of-experts (Band-MoE) that uses these learned radial cutoffs to route edges deterministically to parameter-sharing expe",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "2950eb27eb6ffb8d",
+      "title": "How Much Diversity Is Enough? Behavioral Saturation in Reinforcement Learning for Driving Tasks",
+      "url": "https://arxiv.org/abs/2612.19899v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Unsupervised skill discovery learns diverse behaviors without task rewards, but increasing the number of skills need not yield proportionate gains in behavioral diversity or task performance. We propose a post-training method for assessing behavioral redundancy and examining how behavioral diversity changes with skill-library size. Each rollout is summarized by a vector of driving descriptors, and differences between skills are measured using max",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "ad7e74cf140feeda",
+      "title": "Distributional Sobolev Training for Singular Fields",
+      "url": "https://arxiv.org/abs/2612.19870v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "In neural networks for solving partial differential equations (PDEs), differential operators are commonly evaluated using automatic differentiation or accelerated differentiation schemes. However, pointwise derivative supervision relies on classical derivatives of the reference fields, limiting its ability to represent discontinuities, derivative jumps, and other singular structures. To address this challenge, we propose Distributional Sobolev Tr",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "2f02ec8ea8c80678",
+      "title": "BASIL: Breaking the Autoregressive Bandwidth Limit with Co-Designed Speculative Inference on Edge FPGAs",
+      "url": "https://arxiv.org/abs/2612.19859v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "Large language models (LLMs) generate tokens autoregressively, making repeated weight reads from off-chip memory a bottleneck for decoding throughput on edge FPGAs. Speculative decoding can ease this bottleneck through parallel verification of candidate tokens, but autoregressive drafting still requires a separate forward pass for each candidate. We present BASIL (Bandwidth-Aware Speculative Inference for LLMs), which unifies prefill, DFlash-base",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "37a46737d749db76",
+      "title": "Finite-Sample Correspondences between Variational Gradient Estimators and Interacting Particle Flows",
+      "url": "https://arxiv.org/abs/2612.19854v1",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:24+00:00",
+      "source": "arXiv",
+      "sourceId": "arxiv",
+      "type": "preprint",
+      "topics": [
+        "推理与服务",
+        "编译器与算子"
+      ],
+      "summary": "Black-box variational inference (BBVI) and Stein variational gradient descent (SVGD) share the same population kernel flow when SVGD uses the tangent kernel of a reparameterized family. We show that the choice of unbiased gradient estimator determines which empirical flow is realized: the sticking-the-landing (STL) estimator induces score-form SVGD, while full reparameterization (RP) induces divergence-form matrix SVGD. More broadly, every unbias",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "ce451eabc1a769e0",
+      "title": "Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM",
+      "url": "https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing",
+      "publishedAt": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:23+00:00",
+      "source": "vLLM Blog",
+      "sourceId": "vllm-blog",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "Cov-EPLB uses expert co-activation to balance MoE workloads, improving prefill throughput by up to 5.04% and decode throughput by up to 2.29%.",
       "summaryOrigin": "source_excerpt"
     },
     {
@@ -11000,6 +13529,23 @@
       "summaryOrigin": "source_excerpt"
     },
     {
+      "id": "ae244224f8c91461",
+      "title": "StreamEP: Straggler-Tolerant MoE Decoding without Communication Barriers",
+      "url": "https://doi.org/10.1145/3830418.3843869",
+      "publishedAt": "2026-09-28",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:14+00:00",
+      "source": "SOSP",
+      "sourceId": "sosp",
+      "type": "paper",
+      "topics": [
+        "推理与服务",
+        "集群与网络"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
       "id": "08d8d58564d861f4",
       "title": "TensorHub: Scalable and Elastic Weight Transfer for LLM RL Training",
       "url": "https://doi.org/10.1145/3830418.3843859",
@@ -12660,6 +15206,24 @@
       ],
       "summary": "PyTorch 2.11.0 Release Notes - [Highlights](highlights) - [Backwards Incompatible Changes](backwards-incompatible-changes) - [Deprecations](deprecations) - [New Features](new-features) - [Improvements](improvements) - [Bug fixes](bug-fixes) - [Performance](performance) - [Documentation](documentation) - [Developers](developers) - [Security](security) Highlights Added Support for Differentiable Collectives for Distributed Training FlexAttention no",
       "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "58815346e6c9e201",
+      "title": "TPLA: Tensor Parallel Latent Attention for Efficient Disaggregated Prefill & Decode Inference",
+      "url": "https://doi.org/10.1145/3779212.3790237",
+      "publishedAt": "2026-03-22",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:21+00:00",
+      "source": "ASPLOS",
+      "sourceId": "asplos",
+      "type": "paper",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "编译器与算子"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
     },
     {
       "id": "0bdc62392b841349",
@@ -19971,6 +22535,24 @@
       "summaryOrigin": "source_excerpt"
     },
     {
+      "id": "63eb215f5d1a0b67",
+      "title": "PhoenixOS: Concurrent OS-level GPU Checkpoint and Restore with Validated Speculation",
+      "url": "https://doi.org/10.1145/3731569.3764813",
+      "publishedAt": "2025-10-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:14+00:00",
+      "source": "SOSP",
+      "sourceId": "sosp",
+      "type": "paper",
+      "topics": [
+        "推理与服务",
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
       "id": "b458f1057db5240a",
       "title": "Characterizing Mobile SoC for Accelerating Heterogeneous LLM Inference",
       "url": "https://doi.org/10.1145/3731569.3764808",
@@ -20770,6 +23352,22 @@
       "summaryOrigin": "metadata"
     },
     {
+      "id": "2521f79be801690a",
+      "title": "FlexSP: Accelerating Large Language Model Training via Flexible Sequence Parallelism",
+      "url": "https://doi.org/10.1145/3676641.3715998",
+      "publishedAt": "2025-03-30",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:21+00:00",
+      "source": "ASPLOS",
+      "sourceId": "asplos",
+      "type": "paper",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
       "id": "8f1bc6b02acf39b9",
       "title": "Accelerating LLM Serving for Multi-turn Dialogues with Efficient Resource Management",
       "url": "https://doi.org/10.1145/3676641.3716245",
@@ -21326,6 +23924,38 @@
       "type": "blog",
       "topics": [
         "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "631f75cdd854d606",
+      "title": "MeHyper: Accelerating Hypergraph Neural Networks by Exploring Implicit Dataflows",
+      "url": "https://doi.org/10.1109/hpca61900.2025.00073",
+      "publishedAt": "2025-03-01",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:23+00:00",
+      "source": "HPCA",
+      "sourceId": "hpca",
+      "type": "paper",
+      "topics": [
+        "集群与网络"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "7c183f745de23aca",
+      "title": "LUT-DLA: Lookup Table as Efficient Extreme Low-Bit Deep Learning Accelerator",
+      "url": "https://doi.org/10.1109/hpca61900.2025.00057",
+      "publishedAt": "2025-03-01",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-15T20:10:23+00:00",
+      "source": "HPCA",
+      "sourceId": "hpca",
+      "type": "paper",
+      "topics": [
+        "硬件架构"
       ],
       "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
       "summaryOrigin": "metadata"
