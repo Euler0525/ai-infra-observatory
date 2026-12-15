@@ -1,189 +1,189 @@
 {
-  "updatedAt": "2026-12-15T20:10:25+00:00",
-  "attemptedAt": "2026-12-15T20:10:25+00:00",
-  "lastSuccessfulAt": "2026-12-15T20:10:25+00:00",
+  "updatedAt": "2026-12-15T20:25:23+00:00",
+  "attemptedAt": "2026-12-15T20:25:23+00:00",
+  "lastSuccessfulAt": "2026-12-15T20:25:23+00:00",
   "health": [
     {
       "id": "mlsys",
       "status": "ok",
       "count": 101,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-15T20:10:12+00:00"
+      "checkedAt": "2026-12-15T20:25:11+00:00"
     },
     {
       "id": "nips",
       "status": "ok",
-      "count": 2,
+      "count": 6,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-15T20:10:16+00:00"
+      "checkedAt": "2026-12-15T20:25:15+00:00"
     },
     {
       "id": "icml",
       "status": "ok",
       "count": 4,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-15T20:10:14+00:00"
+      "checkedAt": "2026-12-15T20:25:12+00:00"
     },
     {
       "id": "iclr",
       "status": "ok",
       "count": 206,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-15T20:10:13+00:00"
+      "checkedAt": "2026-12-15T20:25:12+00:00"
     },
     {
       "id": "sosp",
       "status": "ok",
       "count": 19,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-15T20:10:14+00:00"
+      "checkedAt": "2026-12-15T20:25:13+00:00"
     },
     {
       "id": "osdi",
       "status": "ok",
       "count": 25,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-15T20:10:21+00:00"
+      "checkedAt": "2026-12-15T20:25:16+00:00"
     },
     {
       "id": "nsdi",
       "status": "ok",
       "count": 18,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-15T20:10:21+00:00"
+      "checkedAt": "2026-12-15T20:25:17+00:00"
     },
     {
       "id": "eurosys",
       "status": "ok",
-      "count": 20,
+      "count": 13,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-15T20:10:16+00:00"
+      "checkedAt": "2026-12-15T20:25:17+00:00"
     },
     {
       "id": "usenix",
-      "status": "ok",
-      "count": 7,
-      "method": "Crossref fallback",
-      "checkedAt": "2026-12-15T20:10:17+00:00"
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-15T20:25:18+00:00"
     },
     {
       "id": "asplos",
-      "status": "ok",
-      "count": 15,
-      "method": "Crossref fallback",
-      "checkedAt": "2026-12-15T20:10:21+00:00"
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-15T20:25:19+00:00"
     },
     {
       "id": "isca",
       "status": "ok",
-      "count": 7,
+      "count": 6,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-15T20:10:19+00:00"
+      "checkedAt": "2026-12-15T20:25:19+00:00"
     },
     {
       "id": "micro",
       "status": "ok",
       "count": 23,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-15T20:10:21+00:00"
+      "checkedAt": "2026-12-15T20:25:21+00:00"
     },
     {
       "id": "hpca",
-      "status": "ok",
-      "count": 19,
-      "method": "Crossref fallback",
-      "checkedAt": "2026-12-15T20:10:23+00:00"
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-15T20:25:20+00:00"
     },
     {
       "id": "arxiv",
       "status": "ok",
       "count": 140,
       "method": "feed",
-      "checkedAt": "2026-12-15T20:10:24+00:00"
+      "checkedAt": "2026-12-15T20:25:22+00:00"
     },
     {
       "id": "nvidia",
       "status": "ok",
       "count": 38,
       "method": "feed",
-      "checkedAt": "2026-12-15T20:10:21+00:00"
+      "checkedAt": "2026-12-15T20:25:19+00:00"
     },
     {
       "id": "meta",
       "status": "ok",
       "count": 3,
       "method": "feed",
-      "checkedAt": "2026-12-15T20:10:21+00:00"
+      "checkedAt": "2026-12-15T20:25:19+00:00"
     },
     {
       "id": "google",
       "status": "ok",
       "count": 1,
       "method": "feed",
-      "checkedAt": "2026-12-15T20:10:22+00:00"
+      "checkedAt": "2026-12-15T20:25:20+00:00"
     },
     {
       "id": "pytorch",
       "status": "ok",
       "count": 5,
       "method": "feed",
-      "checkedAt": "2026-12-15T20:10:24+00:00"
+      "checkedAt": "2026-12-15T20:25:21+00:00"
     },
     {
       "id": "huggingface",
       "status": "ok",
       "count": 12,
       "method": "feed",
-      "checkedAt": "2026-12-15T20:10:22+00:00"
+      "checkedAt": "2026-12-15T20:25:21+00:00"
     },
     {
       "id": "vllm-blog",
       "status": "ok",
       "count": 8,
       "method": "blog",
-      "checkedAt": "2026-12-15T20:10:24+00:00"
+      "checkedAt": "2026-12-15T20:25:22+00:00"
     },
     {
       "id": "sglang-blog",
       "status": "error",
       "count": 0,
       "error": "ValueError",
-      "checkedAt": "2026-12-15T20:10:24+00:00"
+      "checkedAt": "2026-12-15T20:25:21+00:00"
     },
     {
       "id": "vllm-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-15T20:10:24+00:00"
+      "checkedAt": "2026-12-15T20:25:22+00:00"
     },
     {
       "id": "sglang-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-15T20:10:25+00:00"
+      "checkedAt": "2026-12-15T20:25:22+00:00"
     },
     {
       "id": "pytorch-releases",
       "status": "ok",
       "count": 14,
       "method": "release",
-      "checkedAt": "2026-12-15T20:10:25+00:00"
+      "checkedAt": "2026-12-15T20:25:23+00:00"
     },
     {
       "id": "triton-releases",
       "status": "ok",
       "count": 8,
       "method": "release",
-      "checkedAt": "2026-12-15T20:10:25+00:00"
+      "checkedAt": "2026-12-15T20:25:23+00:00"
     },
     {
       "id": "transformers-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-15T20:10:25+00:00"
+      "checkedAt": "2026-12-15T20:25:23+00:00"
     }
   ],
   "articles": [
