@@ -1,192 +1,225 @@
 {
-  "updatedAt": "2026-12-16T12:13:34+00:00",
-  "attemptedAt": "2026-12-16T12:13:34+00:00",
-  "lastSuccessfulAt": "2026-12-16T12:13:34+00:00",
+  "updatedAt": "2026-12-17T07:03:04+00:00",
+  "attemptedAt": "2026-12-17T07:03:04+00:00",
+  "lastSuccessfulAt": "2026-12-17T07:03:04+00:00",
   "health": [
     {
       "id": "mlsys",
-      "status": "ok",
-      "count": 101,
-      "method": "Official proceedings",
-      "checkedAt": "2026-12-16T12:13:13+00:00"
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-17T07:02:00+00:00"
     },
     {
       "id": "nips",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-16T12:13:23+00:00"
+      "checkedAt": "2026-12-17T07:02:05+00:00"
     },
     {
       "id": "icml",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-16T12:13:17+00:00"
+      "checkedAt": "2026-12-17T07:02:03+00:00"
     },
     {
       "id": "iclr",
       "status": "ok",
       "count": 206,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-16T12:13:14+00:00"
+      "checkedAt": "2026-12-17T07:01:58+00:00"
     },
     {
       "id": "sosp",
       "status": "ok",
-      "count": 19,
+      "count": 20,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-16T12:13:22+00:00"
+      "checkedAt": "2026-12-17T07:02:06+00:00"
     },
     {
       "id": "osdi",
       "status": "ok",
       "count": 25,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-16T12:13:21+00:00"
+      "checkedAt": "2026-12-17T07:02:10+00:00"
     },
     {
       "id": "nsdi",
       "status": "ok",
       "count": 18,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-16T12:13:21+00:00"
+      "checkedAt": "2026-12-17T07:02:09+00:00"
     },
     {
       "id": "eurosys",
       "status": "ok",
-      "count": 20,
+      "count": 15,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-16T12:13:27+00:00"
+      "checkedAt": "2026-12-17T07:02:11+00:00"
     },
     {
       "id": "usenix",
-      "status": "ok",
-      "count": 7,
-      "method": "Crossref fallback",
-      "checkedAt": "2026-12-16T12:13:28+00:00"
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-17T07:02:09+00:00"
     },
     {
       "id": "asplos",
       "status": "ok",
       "count": 15,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-16T12:13:29+00:00"
+      "checkedAt": "2026-12-17T07:02:13+00:00"
     },
     {
       "id": "isca",
       "status": "error",
       "count": 0,
       "error": "HTTPError",
-      "checkedAt": "2026-12-16T12:13:26+00:00"
+      "checkedAt": "2026-12-17T07:02:12+00:00"
     },
     {
       "id": "micro",
       "status": "ok",
-      "count": 22,
+      "count": 23,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-16T12:13:31+00:00"
+      "checkedAt": "2026-12-17T07:02:14+00:00"
     },
     {
       "id": "hpca",
       "status": "ok",
-      "count": 20,
+      "count": 18,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-16T12:13:34+00:00"
+      "checkedAt": "2026-12-17T07:02:16+00:00"
     },
     {
       "id": "arxiv",
-      "status": "ok",
-      "count": 146,
-      "method": "feed",
-      "checkedAt": "2026-12-16T12:13:33+00:00"
+      "status": "error",
+      "count": 0,
+      "error": "TimeoutError",
+      "checkedAt": "2026-12-17T07:03:04+00:00"
     },
     {
       "id": "nvidia",
       "status": "ok",
       "count": 38,
       "method": "feed",
-      "checkedAt": "2026-12-16T12:13:29+00:00"
+      "checkedAt": "2026-12-17T07:02:14+00:00"
     },
     {
       "id": "meta",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "method": "feed",
-      "checkedAt": "2026-12-16T12:13:29+00:00"
+      "checkedAt": "2026-12-17T07:02:14+00:00"
     },
     {
       "id": "google",
       "status": "ok",
       "count": 1,
       "method": "feed",
-      "checkedAt": "2026-12-16T12:13:30+00:00"
+      "checkedAt": "2026-12-17T07:02:14+00:00"
     },
     {
       "id": "pytorch",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "method": "feed",
-      "checkedAt": "2026-12-16T12:13:31+00:00"
+      "checkedAt": "2026-12-17T07:02:15+00:00"
     },
     {
       "id": "huggingface",
       "status": "ok",
       "count": 12,
       "method": "feed",
-      "checkedAt": "2026-12-16T12:13:31+00:00"
+      "checkedAt": "2026-12-17T07:02:14+00:00"
     },
     {
       "id": "vllm-blog",
       "status": "ok",
       "count": 8,
       "method": "blog",
-      "checkedAt": "2026-12-16T12:13:33+00:00"
+      "checkedAt": "2026-12-17T07:02:15+00:00"
     },
     {
       "id": "sglang-blog",
       "status": "error",
       "count": 0,
       "error": "ValueError",
-      "checkedAt": "2026-12-16T12:13:31+00:00"
+      "checkedAt": "2026-12-17T07:02:15+00:00"
     },
     {
       "id": "vllm-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-16T12:13:32+00:00"
+      "checkedAt": "2026-12-17T07:02:15+00:00"
     },
     {
       "id": "sglang-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-16T12:13:33+00:00"
+      "checkedAt": "2026-12-17T07:02:16+00:00"
     },
     {
       "id": "pytorch-releases",
       "status": "ok",
       "count": 14,
       "method": "release",
-      "checkedAt": "2026-12-16T12:13:34+00:00"
+      "checkedAt": "2026-12-17T07:02:16+00:00"
     },
     {
       "id": "triton-releases",
       "status": "ok",
       "count": 8,
       "method": "release",
-      "checkedAt": "2026-12-16T12:13:33+00:00"
+      "checkedAt": "2026-12-17T07:02:16+00:00"
     },
     {
       "id": "transformers-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-16T12:13:34+00:00"
+      "checkedAt": "2026-12-17T07:02:16+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "0073f7aba92d7e17",
+      "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
+      "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
+      "publishedAt": "2026-12-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-17T07:02:15+00:00",
+      "source": "PyTorch Blog",
+      "sourceId": "pytorch",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "编译器与算子"
+      ],
+      "summary": "If you tune performance in SGLang, TensorRT-LLM, or vLLM, you’ve probably seen a profiler trace full of kernels with no hint of which PyTorch layer each one came from. This... The post Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names appeared first on PyTorch .",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "af3a116107ec2c95",
+      "title": "vLLM-GR in Production: Serving OneTrans at TikTok",
+      "url": "https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving",
+      "publishedAt": "2026-12-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-17T07:02:14+00:00",
+      "source": "vLLM Blog",
+      "sourceId": "vllm-blog",
+      "type": "blog",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "Design choices behind serving OneTrans with vLLM-GR for real-time product retrieval at TikTok.",
+      "summaryOrigin": "source_excerpt"
+    },
     {
       "id": "53b38697f225b580",
       "title": "Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM",
@@ -16125,6 +16158,23 @@
       "summaryOrigin": "metadata"
     },
     {
+      "id": "4f53be06a2d13df2",
+      "title": "GeDES: GPU-Driven Discrete Event Network Simulator",
+      "url": "https://doi.org/10.1145/3767295.3769327",
+      "publishedAt": "2026-04-26",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-17T07:02:11+00:00",
+      "source": "EuroSys",
+      "sourceId": "eurosys",
+      "type": "paper",
+      "topics": [
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
       "id": "756a79f281f9e6b4",
       "title": "TokenFlow: Responsive LLM Text Streaming Serving under Request Burst via Preemptive Scheduling",
       "url": "https://doi.org/10.1145/3767295.3769328",
@@ -24882,6 +24932,38 @@
       "summaryOrigin": "metadata"
     },
     {
+      "id": "baf634bad457b190",
+      "title": "NeuStream: Bridging Deep Learning Serving and Stream Processing",
+      "url": "https://doi.org/10.1145/3689031.3717489",
+      "publishedAt": "2025-03-30",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-17T07:02:11+00:00",
+      "source": "EuroSys",
+      "sourceId": "eurosys",
+      "type": "paper",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "46a9109232da3bd3",
+      "title": "Fast State Restoration in LLM Serving with HCache",
+      "url": "https://doi.org/10.1145/3689031.3696072",
+      "publishedAt": "2025-03-30",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-17T07:02:11+00:00",
+      "source": "EuroSys",
+      "sourceId": "eurosys",
+      "type": "paper",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
       "id": "edf1a5c6501ebb47",
       "title": "PIM Is All You Need: A CXL-Enabled GPU-Free System for Large Language Model Inference",
       "url": "https://doi.org/10.1145/3676641.3716267",
@@ -25847,6 +25929,22 @@
       "type": "blog",
       "topics": [
         "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "3e9f5d7041dd48d9",
+      "title": "Learning to Focus: Causal Attention Distillation via Gradient‐Guided Token Pruning",
+      "url": "https://doi.org/10.52202/085713-0837",
+      "publishedAt": "2025",
+      "datePrecision": "year",
+      "discoveredAt": "2026-12-17T07:02:05+00:00",
+      "source": "NeurIPS",
+      "sourceId": "nips",
+      "type": "paper",
+      "topics": [
+        "编译器与算子"
       ],
       "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
       "summaryOrigin": "metadata"
