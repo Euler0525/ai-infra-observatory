@@ -1,192 +1,225 @@
 {
-  "updatedAt": "2026-12-18T06:25:34+00:00",
-  "attemptedAt": "2026-12-18T06:25:34+00:00",
-  "lastSuccessfulAt": "2026-12-18T06:25:34+00:00",
+  "updatedAt": "2026-12-19T06:02:43+00:00",
+  "attemptedAt": "2026-12-19T06:02:43+00:00",
+  "lastSuccessfulAt": "2026-12-19T06:02:43+00:00",
   "health": [
     {
       "id": "mlsys",
-      "status": "ok",
-      "count": 0,
-      "method": "Crossref fallback",
-      "checkedAt": "2026-12-18T06:25:20+00:00"
-    },
-    {
-      "id": "nips",
       "status": "error",
       "count": 0,
       "error": "HTTPError",
-      "checkedAt": "2026-12-18T06:25:21+00:00"
+      "checkedAt": "2026-12-19T06:02:35+00:00"
+    },
+    {
+      "id": "nips",
+      "status": "ok",
+      "count": 6,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-19T06:02:35+00:00"
     },
     {
       "id": "icml",
       "status": "ok",
       "count": 3,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-18T06:25:19+00:00"
+      "checkedAt": "2026-12-19T06:02:33+00:00"
     },
     {
       "id": "iclr",
       "status": "ok",
       "count": 206,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-18T06:25:17+00:00"
+      "checkedAt": "2026-12-19T06:02:32+00:00"
     },
     {
       "id": "sosp",
       "status": "ok",
       "count": 20,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-18T06:25:23+00:00"
+      "checkedAt": "2026-12-19T06:02:34+00:00"
     },
     {
       "id": "osdi",
       "status": "ok",
       "count": 25,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-18T06:25:29+00:00"
+      "checkedAt": "2026-12-19T06:02:41+00:00"
     },
     {
       "id": "nsdi",
       "status": "ok",
       "count": 18,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-18T06:25:28+00:00"
+      "checkedAt": "2026-12-19T06:02:42+00:00"
     },
     {
       "id": "eurosys",
-      "status": "error",
-      "count": 0,
-      "error": "HTTPError",
-      "checkedAt": "2026-12-18T06:25:24+00:00"
+      "status": "ok",
+      "count": 19,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-19T06:02:36+00:00"
     },
     {
       "id": "usenix",
       "status": "ok",
-      "count": 11,
+      "count": 6,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-18T06:25:27+00:00"
+      "checkedAt": "2026-12-19T06:02:38+00:00"
     },
     {
       "id": "asplos",
       "status": "ok",
-      "count": 14,
+      "count": 13,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-18T06:25:28+00:00"
+      "checkedAt": "2026-12-19T06:02:37+00:00"
     },
     {
       "id": "isca",
       "status": "ok",
-      "count": 6,
+      "count": 5,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-18T06:25:29+00:00"
+      "checkedAt": "2026-12-19T06:02:38+00:00"
     },
     {
       "id": "micro",
       "status": "ok",
-      "count": 22,
+      "count": 21,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-18T06:25:33+00:00"
+      "checkedAt": "2026-12-19T06:02:39+00:00"
     },
     {
       "id": "hpca",
       "status": "ok",
-      "count": 18,
+      "count": 17,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-18T06:25:34+00:00"
+      "checkedAt": "2026-12-19T06:02:40+00:00"
     },
     {
       "id": "arxiv",
       "status": "ok",
       "count": 130,
       "method": "feed",
-      "checkedAt": "2026-12-18T06:25:31+00:00"
+      "checkedAt": "2026-12-19T06:02:42+00:00"
     },
     {
       "id": "nvidia",
       "status": "ok",
       "count": 38,
       "method": "feed",
-      "checkedAt": "2026-12-18T06:25:29+00:00"
+      "checkedAt": "2026-12-19T06:02:40+00:00"
     },
     {
       "id": "meta",
       "status": "ok",
       "count": 2,
       "method": "feed",
-      "checkedAt": "2026-12-18T06:25:30+00:00"
+      "checkedAt": "2026-12-19T06:02:40+00:00"
     },
     {
       "id": "google",
       "status": "ok",
       "count": 1,
       "method": "feed",
-      "checkedAt": "2026-12-18T06:25:30+00:00"
+      "checkedAt": "2026-12-19T06:02:40+00:00"
     },
     {
       "id": "pytorch",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "method": "feed",
-      "checkedAt": "2026-12-18T06:25:31+00:00"
+      "checkedAt": "2026-12-19T06:02:41+00:00"
     },
     {
       "id": "huggingface",
       "status": "ok",
-      "count": 12,
+      "count": 2,
       "method": "feed",
-      "checkedAt": "2026-12-18T06:25:31+00:00"
+      "checkedAt": "2026-12-19T06:02:41+00:00"
     },
     {
       "id": "vllm-blog",
       "status": "ok",
       "count": 8,
       "method": "blog",
-      "checkedAt": "2026-12-18T06:25:33+00:00"
+      "checkedAt": "2026-12-19T06:02:43+00:00"
     },
     {
       "id": "sglang-blog",
       "status": "error",
       "count": 0,
       "error": "ValueError",
-      "checkedAt": "2026-12-18T06:25:32+00:00"
+      "checkedAt": "2026-12-19T06:02:42+00:00"
     },
     {
       "id": "vllm-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-18T06:25:32+00:00"
+      "checkedAt": "2026-12-19T06:02:42+00:00"
     },
     {
       "id": "sglang-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-18T06:25:33+00:00"
+      "checkedAt": "2026-12-19T06:02:42+00:00"
     },
     {
       "id": "pytorch-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-18T06:25:33+00:00"
+      "checkedAt": "2026-12-19T06:02:42+00:00"
     },
     {
       "id": "triton-releases",
       "status": "ok",
       "count": 8,
       "method": "release",
-      "checkedAt": "2026-12-18T06:25:33+00:00"
+      "checkedAt": "2026-12-19T06:02:43+00:00"
     },
     {
       "id": "transformers-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-18T06:25:33+00:00"
+      "checkedAt": "2026-12-19T06:02:43+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "c8b0e8da07442fab",
+      "title": "Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs",
+      "url": "https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41",
+      "publishedAt": "2026-12-18",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-19T06:02:42+00:00",
+      "source": "vLLM Blog",
+      "sourceId": "vllm-blog",
+      "type": "blog",
+      "topics": [
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "We map Tensor Core (8 GPUs, 7 SM archs) and SFU (8 SM archs) bitwise parity, evaluate GB200 ↔ H200 and H20-3e ↔ H200 on 552B DeepSeek-V4.1-Flash, and test 6.33×",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "194963e06a4e8d97",
+      "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
+      "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
+      "publishedAt": "2026-12-18",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-19T06:02:41+00:00",
+      "source": "PyTorch Blog",
+      "sourceId": "pytorch",
+      "type": "blog",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads.... The post Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service appeared first on PyTorch .",
+      "summaryOrigin": "source_excerpt"
+    },
     {
       "id": "9f7b80310d688c7a",
       "title": "Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB",
@@ -28303,6 +28336,103 @@
       "type": "blog",
       "topics": [
         "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "d384ef2d26500a43",
+      "title": "MUSTAFAR: Promoting Unstructured Sparsity for KV Cache Pruning in LLM Inference",
+      "url": "https://doi.org/10.52202/085713-2564",
+      "publishedAt": "2025",
+      "datePrecision": "year",
+      "discoveredAt": "2026-12-19T06:02:35+00:00",
+      "source": "NeurIPS",
+      "sourceId": "nips",
+      "type": "paper",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "43bfd8753ffe76f0",
+      "title": "Provable Sample-Efficient Transfer Learning Conditional Diffusion Models via Representation Learning",
+      "url": "https://doi.org/10.52202/085713-2655",
+      "publishedAt": "2025",
+      "datePrecision": "year",
+      "discoveredAt": "2026-12-19T06:02:35+00:00",
+      "source": "NeurIPS",
+      "sourceId": "nips",
+      "type": "paper",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "7c8c6fc09e68709d",
+      "title": "An Information-theoretical Framework for Understanding Out-of-distribution Detection with Pretrained Vision-Language Models",
+      "url": "https://doi.org/10.52202/085713-0071",
+      "publishedAt": "2025",
+      "datePrecision": "year",
+      "discoveredAt": "2026-12-19T06:02:35+00:00",
+      "source": "NeurIPS",
+      "sourceId": "nips",
+      "type": "paper",
+      "topics": [
+        "分布式训练",
+        "集群与网络"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "233b5793faeb69f0",
+      "title": "Distribution Learning Meets Graph Structure Sampling",
+      "url": "https://doi.org/10.52202/085713-0722",
+      "publishedAt": "2025",
+      "datePrecision": "year",
+      "discoveredAt": "2026-12-19T06:02:35+00:00",
+      "source": "NeurIPS",
+      "sourceId": "nips",
+      "type": "paper",
+      "topics": [
+        "集群与网络"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "891cd06ff2401f01",
+      "title": "Breaking AR’s Sampling Bottleneck: Provable Acceleration via Diffusion Language Models",
+      "url": "https://doi.org/10.52202/085713-0392",
+      "publishedAt": "2025",
+      "datePrecision": "year",
+      "discoveredAt": "2026-12-19T06:02:35+00:00",
+      "source": "NeurIPS",
+      "sourceId": "nips",
+      "type": "paper",
+      "topics": [
+        "编译器与算子"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "3a5e2b0d86b1f69b",
+      "title": "ReplaceMe: Network Simplification via Depth Pruning and Transformer Block Linearization",
+      "url": "https://doi.org/10.52202/085713-0655",
+      "publishedAt": "2025",
+      "datePrecision": "year",
+      "discoveredAt": "2026-12-19T06:02:35+00:00",
+      "source": "NeurIPS",
+      "sourceId": "nips",
+      "type": "paper",
+      "topics": [
+        "集群与网络"
       ],
       "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
       "summaryOrigin": "metadata"
