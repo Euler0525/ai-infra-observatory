@@ -1,189 +1,189 @@
 {
-  "updatedAt": "2026-12-26T07:07:31+00:00",
-  "attemptedAt": "2026-12-26T07:07:31+00:00",
-  "lastSuccessfulAt": "2026-12-26T07:07:31+00:00",
+  "updatedAt": "2026-12-27T06:59:28+00:00",
+  "attemptedAt": "2026-12-27T06:59:28+00:00",
+  "lastSuccessfulAt": "2026-12-27T06:59:28+00:00",
   "health": [
     {
       "id": "mlsys",
       "status": "ok",
       "count": 0,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-26T07:07:16+00:00"
+      "checkedAt": "2026-12-27T06:59:11+00:00"
     },
     {
       "id": "nips",
-      "status": "error",
-      "count": 0,
-      "error": "HTTPError",
-      "checkedAt": "2026-12-26T07:07:16+00:00"
+      "status": "ok",
+      "count": 1,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-27T06:59:15+00:00"
     },
     {
       "id": "icml",
       "status": "ok",
       "count": 2,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-26T07:07:17+00:00"
+      "checkedAt": "2026-12-27T06:59:13+00:00"
     },
     {
       "id": "iclr",
       "status": "ok",
       "count": 206,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-26T07:07:13+00:00"
+      "checkedAt": "2026-12-27T06:59:07+00:00"
     },
     {
       "id": "sosp",
-      "status": "error",
-      "count": 0,
-      "error": "HTTPError",
-      "checkedAt": "2026-12-26T07:07:15+00:00"
+      "status": "ok",
+      "count": 19,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-27T06:59:13+00:00"
     },
     {
       "id": "osdi",
       "status": "ok",
       "count": 25,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-26T07:07:22+00:00"
+      "checkedAt": "2026-12-27T06:59:19+00:00"
     },
     {
       "id": "nsdi",
       "status": "ok",
       "count": 18,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-26T07:07:24+00:00"
+      "checkedAt": "2026-12-27T06:59:21+00:00"
     },
     {
       "id": "eurosys",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-26T07:07:25+00:00"
+      "checkedAt": "2026-12-27T06:59:17+00:00"
     },
     {
       "id": "usenix",
-      "status": "ok",
-      "count": 4,
-      "method": "Crossref fallback",
-      "checkedAt": "2026-12-26T07:07:22+00:00"
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-27T06:59:18+00:00"
     },
     {
       "id": "asplos",
       "status": "ok",
-      "count": 13,
+      "count": 14,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-26T07:07:30+00:00"
+      "checkedAt": "2026-12-27T06:59:20+00:00"
     },
     {
       "id": "isca",
       "status": "ok",
       "count": 9,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-26T07:07:28+00:00"
+      "checkedAt": "2026-12-27T06:59:22+00:00"
     },
     {
       "id": "micro",
-      "status": "error",
-      "count": 0,
-      "error": "HTTPError",
-      "checkedAt": "2026-12-26T07:07:26+00:00"
+      "status": "ok",
+      "count": 21,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-27T06:59:28+00:00"
     },
     {
       "id": "hpca",
       "status": "ok",
-      "count": 15,
+      "count": 17,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-26T07:07:30+00:00"
+      "checkedAt": "2026-12-27T06:59:23+00:00"
     },
     {
       "id": "arxiv",
       "status": "ok",
       "count": 140,
       "method": "feed",
-      "checkedAt": "2026-12-26T07:07:29+00:00"
+      "checkedAt": "2026-12-27T06:59:24+00:00"
     },
     {
       "id": "nvidia",
       "status": "ok",
       "count": 38,
       "method": "feed",
-      "checkedAt": "2026-12-26T07:07:28+00:00"
+      "checkedAt": "2026-12-27T06:59:22+00:00"
     },
     {
       "id": "meta",
       "status": "ok",
       "count": 2,
       "method": "feed",
-      "checkedAt": "2026-12-26T07:07:28+00:00"
+      "checkedAt": "2026-12-27T06:59:23+00:00"
     },
     {
       "id": "google",
       "status": "ok",
       "count": 1,
       "method": "feed",
-      "checkedAt": "2026-12-26T07:07:29+00:00"
+      "checkedAt": "2026-12-27T06:59:23+00:00"
     },
     {
       "id": "pytorch",
       "status": "ok",
       "count": 6,
       "method": "feed",
-      "checkedAt": "2026-12-26T07:07:30+00:00"
+      "checkedAt": "2026-12-27T06:59:24+00:00"
     },
     {
       "id": "huggingface",
       "status": "ok",
       "count": 2,
       "method": "feed",
-      "checkedAt": "2026-12-26T07:07:29+00:00"
+      "checkedAt": "2026-12-27T06:59:23+00:00"
     },
     {
       "id": "vllm-blog",
       "status": "ok",
       "count": 8,
       "method": "blog",
-      "checkedAt": "2026-12-26T07:07:31+00:00"
+      "checkedAt": "2026-12-27T06:59:26+00:00"
     },
     {
       "id": "sglang-blog",
       "status": "error",
       "count": 0,
       "error": "ValueError",
-      "checkedAt": "2026-12-26T07:07:30+00:00"
+      "checkedAt": "2026-12-27T06:59:24+00:00"
     },
     {
       "id": "vllm-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-26T07:07:30+00:00"
+      "checkedAt": "2026-12-27T06:59:24+00:00"
     },
     {
       "id": "sglang-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-26T07:07:31+00:00"
+      "checkedAt": "2026-12-27T06:59:25+00:00"
     },
     {
       "id": "pytorch-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-26T07:07:31+00:00"
+      "checkedAt": "2026-12-27T06:59:25+00:00"
     },
     {
       "id": "triton-releases",
       "status": "ok",
       "count": 8,
       "method": "release",
-      "checkedAt": "2026-12-26T07:07:31+00:00"
+      "checkedAt": "2026-12-27T06:59:25+00:00"
     },
     {
       "id": "transformers-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-26T07:07:31+00:00"
+      "checkedAt": "2026-12-27T06:59:25+00:00"
     }
   ],
   "articles": [
@@ -28147,6 +28147,22 @@
       "summaryOrigin": "source_excerpt"
     },
     {
+      "id": "169789b33a3aab3f",
+      "title": "LEGO: Supporting LLM-Enhanced Games with One Gaming GPU",
+      "url": "https://doi.org/10.1109/hpca68181.2026.11408477",
+      "publishedAt": "2026-01-31",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-27T06:59:23+00:00",
+      "source": "HPCA",
+      "sourceId": "hpca",
+      "type": "paper",
+      "topics": [
+        "硬件架构"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
       "id": "5ae5421ff7122aed",
       "title": "MoEntwine: Unleashing the Potential of Wafer-Scale Chips for Large-Scale Expert Parallel Inference",
       "url": "https://doi.org/10.1109/hpca68181.2026.11408594",
@@ -35703,6 +35719,22 @@
       "type": "blog",
       "topics": [
         "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "c200e8e115de1d9b",
+      "title": "DS-TPU: Dynamical System for on-Device Lifelong Graph Learning with Nonlinear Node Interaction",
+      "url": "https://doi.org/10.1145/3695053.3731091",
+      "publishedAt": "2025-06-20",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-27T06:59:22+00:00",
+      "source": "ISCA",
+      "sourceId": "isca",
+      "type": "paper",
+      "topics": [
+        "硬件架构"
       ],
       "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
       "summaryOrigin": "metadata"
