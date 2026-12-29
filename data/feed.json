@@ -1,192 +1,260 @@
 {
-  "updatedAt": "2026-12-28T07:56:21+00:00",
-  "attemptedAt": "2026-12-28T07:56:21+00:00",
-  "lastSuccessfulAt": "2026-12-28T07:56:21+00:00",
+  "updatedAt": "2026-12-29T08:03:06+00:00",
+  "attemptedAt": "2026-12-29T08:03:06+00:00",
+  "lastSuccessfulAt": "2026-12-29T08:03:06+00:00",
   "health": [
     {
       "id": "mlsys",
       "status": "ok",
       "count": 0,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-28T07:55:53+00:00"
+      "checkedAt": "2026-12-29T08:01:57+00:00"
     },
     {
       "id": "nips",
       "status": "ok",
-      "count": 1,
+      "count": 6,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-28T07:56:07+00:00"
+      "checkedAt": "2026-12-29T08:02:20+00:00"
     },
     {
       "id": "icml",
       "status": "ok",
       "count": 2,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-28T07:55:47+00:00"
+      "checkedAt": "2026-12-29T08:01:59+00:00"
     },
     {
       "id": "iclr",
       "status": "ok",
       "count": 206,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-28T07:55:42+00:00"
+      "checkedAt": "2026-12-29T08:01:50+00:00"
     },
     {
       "id": "sosp",
       "status": "ok",
       "count": 19,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-28T07:56:06+00:00"
+      "checkedAt": "2026-12-29T08:02:05+00:00"
     },
     {
       "id": "osdi",
       "status": "ok",
       "count": 25,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-28T07:55:55+00:00"
+      "checkedAt": "2026-12-29T08:01:57+00:00"
     },
     {
       "id": "nsdi",
       "status": "ok",
       "count": 18,
       "method": "Official proceedings",
-      "checkedAt": "2026-12-28T07:56:01+00:00"
+      "checkedAt": "2026-12-29T08:02:03+00:00"
     },
     {
       "id": "eurosys",
       "status": "ok",
       "count": 21,
       "method": "Crossref fallback",
-      "checkedAt": "2026-12-28T07:56:06+00:00"
+      "checkedAt": "2026-12-29T08:02:14+00:00"
     },
     {
       "id": "usenix",
       "status": "error",
       "count": 0,
       "error": "HTTPError",
-      "checkedAt": "2026-12-28T07:56:04+00:00"
+      "checkedAt": "2026-12-29T08:02:06+00:00"
     },
     {
       "id": "asplos",
-      "status": "error",
-      "count": 0,
-      "error": "HTTPError",
-      "checkedAt": "2026-12-28T07:56:07+00:00"
+      "status": "ok",
+      "count": 12,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-29T08:02:11+00:00"
     },
     {
       "id": "isca",
-      "status": "ok",
-      "count": 8,
-      "method": "Crossref fallback",
-      "checkedAt": "2026-12-28T07:56:20+00:00"
-    },
-    {
-      "id": "micro",
       "status": "error",
       "count": 0,
       "error": "HTTPError",
-      "checkedAt": "2026-12-28T07:56:11+00:00"
+      "checkedAt": "2026-12-29T08:02:08+00:00"
+    },
+    {
+      "id": "micro",
+      "status": "ok",
+      "count": 20,
+      "method": "Crossref fallback",
+      "checkedAt": "2026-12-29T08:02:20+00:00"
     },
     {
       "id": "hpca",
-      "status": "ok",
-      "count": 17,
-      "method": "Crossref fallback",
-      "checkedAt": "2026-12-28T07:56:21+00:00"
+      "status": "error",
+      "count": 0,
+      "error": "HTTPError",
+      "checkedAt": "2026-12-29T08:02:14+00:00"
     },
     {
       "id": "arxiv",
-      "status": "ok",
-      "count": 140,
-      "method": "feed",
-      "checkedAt": "2026-12-28T07:56:10+00:00"
+      "status": "error",
+      "count": 0,
+      "error": "TimeoutError",
+      "checkedAt": "2026-12-29T08:03:06+00:00"
     },
     {
       "id": "nvidia",
       "status": "ok",
       "count": 38,
       "method": "feed",
-      "checkedAt": "2026-12-28T07:56:10+00:00"
+      "checkedAt": "2026-12-29T08:02:14+00:00"
     },
     {
       "id": "meta",
       "status": "ok",
       "count": 2,
       "method": "feed",
-      "checkedAt": "2026-12-28T07:56:10+00:00"
+      "checkedAt": "2026-12-29T08:02:14+00:00"
     },
     {
       "id": "google",
       "status": "ok",
       "count": 1,
       "method": "feed",
-      "checkedAt": "2026-12-28T07:56:11+00:00"
+      "checkedAt": "2026-12-29T08:02:15+00:00"
     },
     {
       "id": "pytorch",
       "status": "ok",
       "count": 6,
       "method": "feed",
-      "checkedAt": "2026-12-28T07:56:12+00:00"
+      "checkedAt": "2026-12-29T08:02:16+00:00"
     },
     {
       "id": "huggingface",
       "status": "ok",
       "count": 2,
       "method": "feed",
-      "checkedAt": "2026-12-28T07:56:12+00:00"
+      "checkedAt": "2026-12-29T08:02:16+00:00"
     },
     {
       "id": "vllm-blog",
       "status": "ok",
       "count": 8,
       "method": "blog",
-      "checkedAt": "2026-12-28T07:56:12+00:00"
+      "checkedAt": "2026-12-29T08:02:17+00:00"
     },
     {
       "id": "sglang-blog",
       "status": "error",
       "count": 0,
       "error": "ValueError",
-      "checkedAt": "2026-12-28T07:56:12+00:00"
+      "checkedAt": "2026-12-29T08:02:17+00:00"
     },
     {
       "id": "vllm-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-28T07:56:12+00:00"
+      "checkedAt": "2026-12-29T08:02:17+00:00"
     },
     {
       "id": "sglang-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-28T07:56:13+00:00"
+      "checkedAt": "2026-12-29T08:02:18+00:00"
     },
     {
       "id": "pytorch-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-28T07:56:13+00:00"
+      "checkedAt": "2026-12-29T08:02:18+00:00"
     },
     {
       "id": "triton-releases",
       "status": "ok",
       "count": 8,
       "method": "release",
-      "checkedAt": "2026-12-28T07:56:13+00:00"
+      "checkedAt": "2026-12-29T08:02:19+00:00"
     },
     {
       "id": "transformers-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2026-12-28T07:56:13+00:00"
+      "checkedAt": "2026-12-29T08:02:19+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "d3399889981d47a8",
+      "title": "vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms",
+      "url": "https://vllm.ai/blog/2026-12-29-vime-v0-4-0",
+      "publishedAt": "2026-12-29",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-29T08:02:16+00:00",
+      "source": "vLLM Blog",
+      "sourceId": "vllm-blog",
+      "type": "blog",
+      "topics": [
+        "分布式训练",
+        "硬件架构"
+      ],
+      "summary": "Faster rollouts, sparse weight sync, and Ascend support in vime v0.4.0.",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "3ee7af849234569c",
+      "title": "MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
+      "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+      "publishedAt": "2026-12-29",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-29T08:02:16+00:00",
+      "source": "vLLM Blog",
+      "sourceId": "vllm-blog",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "编译器与算子"
+      ],
+      "summary": "Serving MAGI-2 on vLLM-Omni. We measured how expert precision, sparse attention and weight prefetching affect memory use and generation time.",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "6432631544f09168",
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "publishedAt": "2026-12-28",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-29T08:02:16+00:00",
+      "source": "vLLM Blog",
+      "sourceId": "vllm-blog",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "集群与网络"
+      ],
+      "summary": "How vLLM-Router optimizes throughput and latency for multi-turn agent inference by balancing cluster load and reusing cached work across turns. AgentX results o",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "c4a5622fce681274",
+      "title": "From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin",
+      "publishedAt": "2026-12-28",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-29T08:02:16+00:00",
+      "source": "vLLM Blog",
+      "sourceId": "vllm-blog",
+      "type": "blog",
+      "topics": [
+        "推理与服务",
+        "硬件架构"
+      ],
+      "summary": "Two years after vLLM's hardware plugin RFC, here is how vLLM Ascend evolved across multi-process hooks, CustomOp and PluggableLayer dispatch, customized KV cach",
+      "summaryOrigin": "source_excerpt"
+    },
     {
       "id": "c65fdced01abb526",
       "title": "vLLM · v0.36.0",
@@ -37287,6 +37355,103 @@
       "source": "Hugging Face",
       "sourceId": "huggingface",
       "type": "blog",
+      "topics": [
+        "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "56c0a53072617436",
+      "title": "Theoretically Grounded Framework for LLM Watermarking: A Distribution-Adaptive Approach",
+      "url": "https://doi.org/10.52202/085713-3456",
+      "publishedAt": "2025",
+      "datePrecision": "year",
+      "discoveredAt": "2026-12-29T08:02:20+00:00",
+      "source": "NeurIPS",
+      "sourceId": "nips",
+      "type": "paper",
+      "topics": [
+        "集群与网络"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "c7a007735cb26892",
+      "title": "EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test",
+      "url": "https://doi.org/10.52202/085713-4562",
+      "publishedAt": "2025",
+      "datePrecision": "year",
+      "discoveredAt": "2026-12-29T08:02:20+00:00",
+      "source": "NeurIPS",
+      "sourceId": "nips",
+      "type": "paper",
+      "topics": [
+        "推理与服务",
+        "分布式训练"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "34737ba951ab6f41",
+      "title": "Distribution-Aware Tensor Decomposition for Compression of Convolutional Neural Networks",
+      "url": "https://doi.org/10.52202/085713-2942",
+      "publishedAt": "2025",
+      "datePrecision": "year",
+      "discoveredAt": "2026-12-29T08:02:20+00:00",
+      "source": "NeurIPS",
+      "sourceId": "nips",
+      "type": "paper",
+      "topics": [
+        "集群与网络"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "57adda79a389f96b",
+      "title": "ProxySPEX: Inference-Efficient Interpretability via Sparse Feature Interactions in LLMs",
+      "url": "https://doi.org/10.52202/085713-2426",
+      "publishedAt": "2025",
+      "datePrecision": "year",
+      "discoveredAt": "2026-12-29T08:02:20+00:00",
+      "source": "NeurIPS",
+      "sourceId": "nips",
+      "type": "paper",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "6055d372ad973ea9",
+      "title": "MPCache: MPC-Friendly KV Cache Eviction for Efficient Private LLM Inference",
+      "url": "https://doi.org/10.52202/085713-3251",
+      "publishedAt": "2025",
+      "datePrecision": "year",
+      "discoveredAt": "2026-12-29T08:02:20+00:00",
+      "source": "NeurIPS",
+      "sourceId": "nips",
+      "type": "paper",
+      "topics": [
+        "推理与服务"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
+      "id": "8bddc2121dcf857c",
+      "title": "Multiverse: Your Language Models Secretly Decide How to Parallelize and Merge Generation",
+      "url": "https://doi.org/10.52202/085713-3371",
+      "publishedAt": "2025",
+      "datePrecision": "year",
+      "discoveredAt": "2026-12-29T08:02:20+00:00",
+      "source": "NeurIPS",
+      "sourceId": "nips",
+      "type": "paper",
       "topics": [
         "分布式训练"
       ],
