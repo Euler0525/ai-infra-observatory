@@ -1,189 +1,189 @@
 {
-  "updatedAt": "2027-01-01T08:00:25+00:00",
-  "attemptedAt": "2027-01-01T08:00:25+00:00",
-  "lastSuccessfulAt": "2027-01-01T08:00:25+00:00",
+  "updatedAt": "2027-01-02T07:42:51+00:00",
+  "attemptedAt": "2027-01-02T07:42:51+00:00",
+  "lastSuccessfulAt": "2027-01-02T07:42:51+00:00",
   "health": [
     {
       "id": "mlsys",
       "status": "ok",
       "count": 0,
       "method": "Crossref fallback",
-      "checkedAt": "2027-01-01T08:00:10+00:00"
+      "checkedAt": "2027-01-02T07:40:07+00:00"
     },
     {
       "id": "nips",
       "status": "ok",
       "count": 0,
       "method": "Crossref fallback",
-      "checkedAt": "2027-01-01T08:00:13+00:00"
+      "checkedAt": "2027-01-02T07:40:08+00:00"
     },
     {
       "id": "icml",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "method": "Crossref fallback",
-      "checkedAt": "2027-01-01T08:00:10+00:00"
+      "checkedAt": "2027-01-02T07:40:06+00:00"
     },
     {
       "id": "iclr",
       "status": "ok",
       "count": 0,
       "method": "Crossref fallback",
-      "checkedAt": "2027-01-01T08:00:10+00:00"
+      "checkedAt": "2027-01-02T07:40:07+00:00"
     },
     {
       "id": "sosp",
       "status": "ok",
       "count": 13,
       "method": "Crossref fallback",
-      "checkedAt": "2027-01-01T08:00:13+00:00"
+      "checkedAt": "2027-01-02T07:41:02+00:00"
     },
     {
       "id": "osdi",
       "status": "ok",
       "count": 0,
       "method": "Crossref fallback",
-      "checkedAt": "2027-01-01T08:00:15+00:00"
+      "checkedAt": "2027-01-02T07:41:05+00:00"
     },
     {
       "id": "nsdi",
       "status": "ok",
       "count": 0,
       "method": "Crossref fallback",
-      "checkedAt": "2027-01-01T08:00:18+00:00"
+      "checkedAt": "2027-01-02T07:41:05+00:00"
     },
     {
       "id": "eurosys",
       "status": "ok",
-      "count": 24,
+      "count": 20,
       "method": "Crossref fallback",
-      "checkedAt": "2027-01-01T08:00:19+00:00"
+      "checkedAt": "2027-01-02T07:41:04+00:00"
     },
     {
       "id": "usenix",
       "status": "ok",
-      "count": 11,
+      "count": 8,
       "method": "Crossref fallback",
-      "checkedAt": "2027-01-01T08:00:15+00:00"
+      "checkedAt": "2027-01-02T07:41:57+00:00"
     },
     {
       "id": "asplos",
       "status": "ok",
       "count": 12,
       "method": "Crossref fallback",
-      "checkedAt": "2027-01-01T08:00:21+00:00"
+      "checkedAt": "2027-01-02T07:42:01+00:00"
     },
     {
       "id": "isca",
       "status": "ok",
       "count": 0,
       "method": "Crossref fallback",
-      "checkedAt": "2027-01-01T08:00:21+00:00"
+      "checkedAt": "2027-01-02T07:41:59+00:00"
     },
     {
       "id": "micro",
       "status": "ok",
-      "count": 27,
+      "count": 23,
       "method": "Crossref fallback",
-      "checkedAt": "2027-01-01T08:00:25+00:00"
+      "checkedAt": "2027-01-02T07:42:02+00:00"
     },
     {
       "id": "hpca",
       "status": "ok",
-      "count": 18,
+      "count": 17,
       "method": "Crossref fallback",
-      "checkedAt": "2027-01-01T08:00:22+00:00"
+      "checkedAt": "2027-01-02T07:42:51+00:00"
     },
     {
       "id": "arxiv",
       "status": "ok",
       "count": 136,
       "method": "feed",
-      "checkedAt": "2027-01-01T08:00:25+00:00"
+      "checkedAt": "2027-01-02T07:42:04+00:00"
     },
     {
       "id": "nvidia",
       "status": "ok",
       "count": 38,
       "method": "feed",
-      "checkedAt": "2027-01-01T08:00:21+00:00"
+      "checkedAt": "2027-01-02T07:42:01+00:00"
     },
     {
       "id": "meta",
       "status": "ok",
       "count": 2,
       "method": "feed",
-      "checkedAt": "2027-01-01T08:00:22+00:00"
+      "checkedAt": "2027-01-02T07:42:01+00:00"
     },
     {
       "id": "google",
       "status": "ok",
       "count": 1,
       "method": "feed",
-      "checkedAt": "2027-01-01T08:00:22+00:00"
+      "checkedAt": "2027-01-02T07:42:01+00:00"
     },
     {
       "id": "pytorch",
       "status": "ok",
       "count": 6,
       "method": "feed",
-      "checkedAt": "2027-01-01T08:00:23+00:00"
+      "checkedAt": "2027-01-02T07:42:02+00:00"
     },
     {
       "id": "huggingface",
       "status": "ok",
       "count": 2,
       "method": "feed",
-      "checkedAt": "2027-01-01T08:00:23+00:00"
+      "checkedAt": "2027-01-02T07:42:02+00:00"
     },
     {
       "id": "vllm-blog",
       "status": "ok",
       "count": 8,
       "method": "blog",
-      "checkedAt": "2027-01-01T08:00:24+00:00"
+      "checkedAt": "2027-01-02T07:42:04+00:00"
     },
     {
       "id": "sglang-blog",
       "status": "error",
       "count": 0,
       "error": "ValueError",
-      "checkedAt": "2027-01-01T08:00:23+00:00"
+      "checkedAt": "2027-01-02T07:42:02+00:00"
     },
     {
       "id": "vllm-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2027-01-01T08:00:24+00:00"
+      "checkedAt": "2027-01-02T07:42:03+00:00"
     },
     {
       "id": "sglang-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2027-01-01T08:00:25+00:00"
+      "checkedAt": "2027-01-02T07:42:04+00:00"
     },
     {
       "id": "pytorch-releases",
       "status": "ok",
       "count": 9,
       "method": "release",
-      "checkedAt": "2027-01-01T08:00:25+00:00"
+      "checkedAt": "2027-01-02T07:42:05+00:00"
     },
     {
       "id": "triton-releases",
       "status": "ok",
       "count": 5,
       "method": "release",
-      "checkedAt": "2027-01-01T08:00:25+00:00"
+      "checkedAt": "2027-01-02T07:42:05+00:00"
     },
     {
       "id": "transformers-releases",
       "status": "ok",
       "count": 15,
       "method": "release",
-      "checkedAt": "2027-01-01T08:00:25+00:00"
+      "checkedAt": "2027-01-02T07:42:05+00:00"
     }
   ],
   "articles": [
@@ -30738,6 +30738,24 @@
       "summaryOrigin": "source_excerpt"
     },
     {
+      "id": "633b97ac295e06f1",
+      "title": "Rapid Prediction of Hydraulic Fracture Geometry in Horizontal Wells Using a Convolutional Neural Network Proxy Model",
+      "url": "https://doi.org/10.2118/233997-ms",
+      "publishedAt": "2026-10-14",
+      "datePrecision": "day",
+      "discoveredAt": "2027-01-02T07:41:57+00:00",
+      "source": "ATC",
+      "sourceId": "usenix",
+      "type": "paper",
+      "topics": [
+        "分布式训练",
+        "编译器与算子",
+        "集群与网络"
+      ],
+      "summary": "Abstract Hydraulic fracture geometry is commonly predicted using numerical simulators, and multi‑stage, multi‑well models are essential to guide and optimize field practices. However, these simulations require significant computational time and resources. The objective of this study is to develop a machine‑learning proxy model that can quickly predict key hydraulic‑fracture parameters for horizontal wells. The goal is to provide a faster tool tha",
+      "summaryOrigin": "source_excerpt"
+    },
+    {
       "id": "53ebca3a2418a0b9",
       "title": "Accelerating Field Development Planning with Generative AI: A Transformer-Based Framework",
       "url": "https://doi.org/10.2118/234057-ms",
@@ -33303,6 +33321,22 @@
       "summaryOrigin": "source_excerpt"
     },
     {
+      "id": "55794a6c41e74928",
+      "title": "SCALE: Tackling Communication Bottlenecks in Confidential Distributed Machine Learning",
+      "url": "https://doi.org/10.1109/hpca68181.2026.11408582",
+      "publishedAt": "2026-01-31",
+      "datePrecision": "day",
+      "discoveredAt": "2027-01-02T07:42:51+00:00",
+      "source": "HPCA",
+      "sourceId": "hpca",
+      "type": "paper",
+      "topics": [
+        "集群与网络"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
+    },
+    {
       "id": "1117dde78d570261",
       "title": "ARIADNE: Adaptive UVM Management for Efficient GPU Memory Oversubscription",
       "url": "https://doi.org/10.1109/hpca68181.2026.11408564",
@@ -33663,6 +33697,24 @@
       ],
       "summary": "Triton 3.6 Release Notes Table of Contents - [Dialect & Frontend](dialect--frontend) - [Backend & Compiler](backend--compiler) - [AMD/HIP Backend](amdhip-backend) - [NVIDIA Backend](nvidia-backend) - [Gluon & Layout Improvements](gluon--layout-improvements) - [Kernels & Benchmarks](kernels--benchmarks) - [Proton Profiling](proton-profiling) - [Testing & CI](testing--ci) - [Build & Infrastructure](build--infrastructure) - [Documentation](documenta",
       "summaryOrigin": "source_excerpt"
+    },
+    {
+      "id": "8e0816a0730e5355",
+      "title": "DeepStack: Facilitating Co-Design Exploration of 3D DRAM-Stacked Accelerators for Distributed LLM Inference",
+      "url": "https://doi.org/10.1109/micro67795.2026.00164",
+      "publishedAt": "2026",
+      "datePrecision": "year",
+      "discoveredAt": "2027-01-02T07:42:02+00:00",
+      "source": "MICRO",
+      "sourceId": "micro",
+      "type": "paper",
+      "topics": [
+        "推理与服务",
+        "集群与网络",
+        "硬件架构"
+      ],
+      "summary": "新收录的研究条目。请查看原始论文，了解方法、实验设置与适用条件。",
+      "summaryOrigin": "metadata"
     },
     {
       "id": "bd7e68662e70237c",
